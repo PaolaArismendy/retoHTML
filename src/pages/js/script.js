@@ -1,28 +1,28 @@
 ( () => {
-    var qv = Object.create;
-    var Hi = Object.defineProperty;
-    var $v = Object.getOwnPropertyDescriptor;
-    var Lv = Object.getOwnPropertyNames;
-    var Mv = Object.getPrototypeOf
+    let qv = Object.create;
+    let Hi = Object.defineProperty;
+    let $v = Object.getOwnPropertyDescriptor;
+    let Lv = Object.getOwnPropertyNames;
+    let Mv = Object.getPrototypeOf
       , Nv = Object.prototype.hasOwnProperty;
-    var df = r => Hi(r, "__esModule", {
+    let df = r => Hi(r, "__esModule", {
         value: !0
     });
-    var hf = r => {
+    let hf = r => {
         if (typeof require != "undefined")
             return require(r);
         throw new Error('Dynamic require of "' + r + '" is not supported')
     }
     ;
-    var P = (r, e) => () => (r && (e = r(r = 0)),
+    let P = (r, e) => () => (r && (e = r(r = 0)),
     e);
-    var x = (r, e) => () => (e || r((e = {
+    let x = (r, e) => () => (e || r((e = {
         exports: {}
     }).exports, e),
     e.exports)
       , Ge = (r, e) => {
         df(r);
-        for (var t in e)
+        for (let t in e)
             Hi(r, t, {
                 get: e[t],
                 enumerable: !0
@@ -44,7 +44,7 @@
         value: r,
         enumerable: !0
     })), r);
-    var m, u = P( () => {
+    let m, u = P( () => {
         m = {
             platform: "",
             env: {},
@@ -54,7 +54,7 @@
         }
     }
     );
-    var Fv, be, ft = P( () => {
+    let Fv, be, ft = P( () => {
         u();
         Fv = 0,
         be = {
@@ -68,10 +68,10 @@
         }
     }
     );
-    var Fs = x( (oP, gf) => {
+    let Fs = x( (oP, gf) => {
         u();
         "use strict";
-        var mf = class {
+        let mf = class {
             constructor(e={}) {
                 if (!(e.maxSize && e.maxSize > 0))
                     throw new TypeError("`maxSize` must be a number greater than 0");
@@ -228,7 +228,7 @@
         gf.exports = mf
     }
     );
-    var yf, bf = P( () => {
+    let yf, bf = P( () => {
         u();
         yf = r => r && r._hash
     }
@@ -238,7 +238,7 @@
             ignoreUnknown: !0
         })
     }
-    var wf = P( () => {
+    let wf = P( () => {
         u();
         bf()
     }
@@ -249,32 +249,32 @@
             return "0";
         if (/^[+-]?(\d+|\d*\.\d+)(e[+-]?\d+)?(%|\w+)?$/.test(r))
             return r.replace(/^[+-]?/, t => t === "-" ? "" : "-");
-        let e = ["var", "calc", "min", "max", "clamp"];
+        let e = ["let", "calc", "min", "max", "clamp"];
         for (let t of e)
             if (r.includes(`${t}(`))
                 return `calc(${r} * -1)`
     }
-    var Gi = P( () => {
+    let Gi = P( () => {
         u()
     }
     );
-    var vf, xf = P( () => {
+    let vf, xf = P( () => {
         u();
-        vf = ["preflight", "container", "accessibility", "pointerEvents", "visibility", "position", "inset", "isolation", "zIndex", "order", "gridColumn", "gridColumnStart", "gridColumnEnd", "gridRow", "gridRowStart", "gridRowEnd", "float", "clear", "margin", "boxSizing", "lineClamp", "display", "aspectRatio", "size", "height", "maxHeight", "minHeight", "width", "minWidth", "maxWidth", "flex", "flexShrink", "flexGrow", "flexBasis", "tableLayout", "captionSide", "borderCollapse", "borderSpacing", "transformOrigin", "translate", "rotate", "skew", "scale", "transform", "animation", "cursor", "touchAction", "userSelect", "resize", "scrollSnapType", "scrollSnapAlign", "scrollSnapStop", "scrollMargin", "scrollPadding", "listStylePosition", "listStyleType", "listStyleImage", "appearance", "columns", "breakBefore", "breakInside", "breakAfter", "gridAutoColumns", "gridAutoFlow", "gridAutoRows", "gridTemplateColumns", "gridTemplateRows", "flexDirection", "flexWrap", "placeContent", "placeItems", "alignContent", "alignItems", "justifyContent", "justifyItems", "gap", "space", "divideWidth", "divideStyle", "divideColor", "divideOpacity", "placeSelf", "alignSelf", "justifySelf", "overflow", "overscrollBehavior", "scrollBehavior", "textOverflow", "hyphens", "whitespace", "textWrap", "wordBreak", "borderRadius", "borderWidth", "borderStyle", "borderColor", "borderOpacity", "backgroundColor", "backgroundOpacity", "backgroundImage", "gradientColorStops", "boxDecorationBreak", "backgroundSize", "backgroundAttachment", "backgroundClip", "backgroundPosition", "backgroundRepeat", "backgroundOrigin", "fill", "stroke", "strokeWidth", "objectFit", "objectPosition", "padding", "textAlign", "textIndent", "verticalAlign", "fontFamily", "fontSize", "fontWeight", "textTransform", "fontStyle", "fontVariantNumeric", "lineHeight", "letterSpacing", "textColor", "textOpacity", "textDecoration", "textDecorationColor", "textDecorationStyle", "textDecorationThickness", "textUnderlineOffset", "fontSmoothing", "placeholderColor", "placeholderOpacity", "caretColor", "accentColor", "opacity", "backgroundBlendMode", "mixBlendMode", "boxShadow", "boxShadowColor", "outlineStyle", "outlineWidth", "outlineOffset", "outlineColor", "ringWidth", "ringColor", "ringOpacity", "ringOffsetWidth", "ringOffsetColor", "blur", "brightness", "contrast", "dropShadow", "grayscale", "hueRotate", "invert", "saturate", "sepia", "filter", "backdropBlur", "backdropBrightness", "backdropContrast", "backdropGrayscale", "backdropHueRotate", "backdropInvert", "backdropOpacity", "backdropSaturate", "backdropSepia", "backdropFilter", "transitionProperty", "transitionDelay", "transitionDuration", "transitionTimingFunction", "willChange", "contain", "content", "forcedColorAdjust"]
+        vf = ["preflight", "container", "accessibility", "pointerEvents", "visibility", "position", "inset", "isolation", "zIndex", "order", "gridColumn", "gridColumnStart", "gridColumnEnd", "gridRow", "gridRowStart", "gridRowEnd", "float", "clear", "margin", "boxSizing", "lineClamp", "display", "aspectRatio", "size", "height", "maxHeight", "minHeight", "width", "minWidth", "maxWidth", "flex", "flexShrink", "flexGrow", "flexBasis", "tableLayout", "captionSide", "borderCollapse", "borderSpacing", "transformOrigin", "translate", "rotate", "skew", "scale", "transform", "animation", "cursor", "touchAction", "userSelect", "resize", "scrollSnapType", "scrollSnapAlign", "scrollSnapStop", "scrollMargin", "scrollPadding", "listStylePosition", "listStyleType", "listStyleImage", "appearance", "columns", "breakBefore", "breakInside", "breakAfter", "gridAutoColumns", "gridAutoFlow", "gridAutoRows", "gridTemplateColumns", "gridTemplateRows", "flexDirection", "flexWrap", "placeContent", "placeItems", "alignContent", "alignItems", "justifyContent", "justifyItems", "gap", "space", "divideWidth", "divideStyle", "divideColor", "divideOpacity", "placeSelf", "alignSelf", "justifySelf", "overflow", "overscrollBehavior", "scrollBehavior", "textOverflow", "hyphens", "whitespace", "textWrap", "wordBreak", "borderRadius", "borderWidth", "borderStyle", "borderColor", "borderOpacity", "backgroundColor", "backgroundOpacity", "backgroundImage", "gradientColorStops", "boxDecorationBreak", "backgroundSize", "backgroundAttachment", "backgroundClip", "backgroundPosition", "backgroundRepeat", "backgroundOrigin", "fill", "stroke", "strokeWidth", "objectFit", "objectPosition", "padding", "textAlign", "textIndent", "verticalAlign", "fontFamily", "fontSize", "fontWeight", "textTransform", "fontStyle", "fontletiantNumeric", "lineHeight", "letterSpacing", "textColor", "textOpacity", "textDecoration", "textDecorationColor", "textDecorationStyle", "textDecorationThickness", "textUnderlineOffset", "fontSmoothing", "placeholderColor", "placeholderOpacity", "caretColor", "accentColor", "opacity", "backgroundBlendMode", "mixBlendMode", "boxShadow", "boxShadowColor", "outlineStyle", "outlineWidth", "outlineOffset", "outlineColor", "ringWidth", "ringColor", "ringOpacity", "ringOffsetWidth", "ringOffsetColor", "blur", "brightness", "contrast", "dropShadow", "grayscale", "hueRotate", "invert", "saturate", "sepia", "filter", "backdropBlur", "backdropBrightness", "backdropContrast", "backdropGrayscale", "backdropHueRotate", "backdropInvert", "backdropOpacity", "backdropSaturate", "backdropSepia", "backdropFilter", "transitionProperty", "transitionDelay", "transitionDuration", "transitionTimingFunction", "willChange", "contain", "content", "forcedColorAdjust"]
     }
     );
     function kf(r, e) {
         return r === void 0 ? e : Array.isArray(r) ? r : [...new Set(e.filter(i => r !== !1 && r[i] !== !1).concat(Object.keys(r).filter(i => r[i] !== !1)))]
     }
-    var Sf = P( () => {
+    let Sf = P( () => {
         u()
     }
     );
-    var Af = {};
+    let Af = {};
     Ge(Af, {
         default: () => Qe
     });
-    var Qe, Qi = P( () => {
+    let Qe, Qi = P( () => {
         u();
         Qe = new Proxy({},{
             get: () => String
@@ -289,7 +289,7 @@
     function zs(r) {
         return Qe.dim(r)
     }
-    var Cf, G, Be = P( () => {
+    let Cf, G, Be = P( () => {
         u();
         Qi();
         Cf = new Set;
@@ -306,14 +306,14 @@
         }
     }
     );
-    var _f = {};
+    let _f = {};
     Ge(_f, {
         default: () => Us
     });
     function qr({version: r, from: e, to: t}) {
         G.warn(`${e}-color-renamed`, [`As of Tailwind CSS ${r}, \`${e}\` has been renamed to \`${t}\`.`, "Update your configuration file to silence this warning."])
     }
-    var Us, Vs = P( () => {
+    let Us, Vs = P( () => {
         u();
         Be();
         Us = {
@@ -660,7 +660,7 @@
         }
         return r
     }
-    var Ef = P( () => {
+    let Ef = P( () => {
         u()
     }
     );
@@ -673,7 +673,7 @@
             throw new Error(`Path is invalid. Has unbalanced brackets: ${r}`);
         return r.split(/\.(?![^\[]*\])|[\[\]]/g).filter(Boolean)
     }
-    var Yi = P( () => {
+    let Yi = P( () => {
         u()
     }
     );
@@ -689,7 +689,7 @@
             G.warn("experimental-flags-enabled", [`You have enabled experimental features: ${e}`, "Experimental features in Tailwind CSS are not covered by semver, may introduce breaking changes, and can change at any time."])
         }
     }
-    var Of, Ki, ct = P( () => {
+    let Of, Ki, ct = P( () => {
         u();
         Qi();
         Be();
@@ -802,7 +802,7 @@
             }
         return r
     }
-    var If = P( () => {
+    let If = P( () => {
         u();
         ct();
         Be()
@@ -814,25 +814,25 @@
         let e = Object.getPrototypeOf(r);
         return e === null || Object.getPrototypeOf(e) === null
     }
-    var Kt = P( () => {
+    let Kt = P( () => {
         u()
     }
     );
     function St(r) {
         return Array.isArray(r) ? r.map(e => St(e)) : typeof r == "object" && r !== null ? Object.fromEntries(Object.entries(r).map( ([e,t]) => [e, St(t)])) : r
     }
-    var Xi = P( () => {
+    let Xi = P( () => {
         u()
     }
     );
     function jt(r) {
         return r.replace(/\\,/g, "\\2c ")
     }
-    var Zi = P( () => {
+    let Zi = P( () => {
         u()
     }
     );
-    var Ws, Df = P( () => {
+    let Ws, Df = P( () => {
         u();
         Ws = {
             aliceblue: [240, 248, 255],
@@ -1012,11 +1012,11 @@
         if (i === null)
             return null;
         let n = [i[2], i[3], i[4]].filter(Boolean).map(s => s.toString());
-        return n.length === 2 && n[0].startsWith("var(") ? {
+        return n.length === 2 && n[0].startsWith("let(") ? {
             mode: i[1],
             color: [n[0]],
             alpha: n[1]
-        } : !e && n.length !== 3 || n.length < 3 && !n.some(s => /^var\(.*?\)$/.test(s)) ? null : {
+        } : !e && n.length !== 3 || n.length < 3 && !n.some(s => /^let\(.*?\)$/.test(s)) ? null : {
             mode: i[1],
             color: n,
             alpha: i[5]?.toString?.()
@@ -1026,7 +1026,7 @@
         let i = t !== void 0;
         return r === "rgba" || r === "hsla" ? `${r}(${e.join(", ")}${i ? `, ${t}` : ""})` : `${r}(${e.join(" ")}${i ? ` / ${t}` : ""})`
     }
-    var jv, zv, At, Ji, qf, Ct, Uv, Vv, Qs = P( () => {
+    let jv, zv, At, Ji, qf, Ct, Uv, Vv, Qs = P( () => {
         u();
         Df();
         jv = /^#([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})?$/i,
@@ -1034,7 +1034,7 @@
         At = /(?:\d+|\d*\.\d+)%?/,
         Ji = /(?:\s*,\s*|\s+)/,
         qf = /\s*[,/]\s*/,
-        Ct = /var\(--(?:[^ )]*?)(?:,(?:[^ )]*?|var\(--[^ )]*?\)))?\)/,
+        Ct = /let\(--(?:[^ )]*?)(?:,(?:[^ )]*?|let\(--[^ )]*?\)))?\)/,
         Uv = new RegExp(`^(rgba?)\\(\\s*(${At.source}|${Ct.source})(?:${Ji.source}(${At.source}|${Ct.source}))?(?:${Ji.source}(${At.source}|${Ct.source}))?(?:${qf.source}(${At.source}|${Ct.source}))?\\s*\\)$`),
         Vv = new RegExp(`^(hsla?)\\(\\s*((?:${At.source})(?:deg|rad|grad|turn)?|${Ct.source})(?:${Ji.source}(${At.source}|${Ct.source}))?(?:${Ji.source}(${At.source}|${Ct.source}))?(?:${qf.source}(${At.source}|${Ct.source}))?\\s*\\)$`)
     }
@@ -1052,14 +1052,14 @@
             alpha: e
         })
     }
-    function Ae({color: r, property: e, variable: t}) {
+    function Ae({color: r, property: e, letiable: t}) {
         let i = [].concat(e);
         if (typeof r == "function")
             return {
                 [t]: "1",
                 ...Object.fromEntries(i.map(s => [s, r({
-                    opacityVariable: t,
-                    opacityValue: `var(${t}, 1)`
+                    opacityletiable: t,
+                    opacityValue: `let(${t}, 1)`
                 })]))
             };
         let n = $r(r);
@@ -1067,11 +1067,11 @@
             [t]: "1",
             ...Object.fromEntries(i.map(s => [s, Gs({
                 ...n,
-                alpha: `var(${t}, 1)`
+                alpha: `let(${t}, 1)`
             })]))
         }
     }
-    var Lr = P( () => {
+    let Lr = P( () => {
         u();
         Qs()
     }
@@ -1091,7 +1091,7 @@
         return i.push(r.slice(n)),
         i
     }
-    var zt = P( () => {
+    let zt = P( () => {
         u()
     }
     );
@@ -1120,7 +1120,7 @@
     function Lf(r) {
         return r.map(e => e.valid ? [e.keyword, e.x, e.y, e.blur, e.spread, e.color].filter(Boolean).join(" ") : e.raw).join(", ")
     }
-    var Hv, Wv, $f, Ys = P( () => {
+    let Hv, Wv, $f, Ys = P( () => {
         u();
         zt();
         Hv = new Set(["inset", "inherit", "initial", "revert", "unset"]),
@@ -1133,7 +1133,7 @@
     }
     function K(r, e=null, t=!0) {
         let i = e && Qv.has(e.property);
-        return r.startsWith("--") && !i ? `var(${r})` : r.includes("url(") ? r.split(/(url\(.*?\))/g).filter(Boolean).map(n => /^url\(.*?\)$/.test(n) ? n : K(n, e, !1)).join("") : (r = r.replace(/([^\\])_+/g, (n, s) => s + " ".repeat(n.length - 1)).replace(/^_/g, " ").replace(/\\_/g, "_"),
+        return r.startsWith("--") && !i ? `let(${r})` : r.includes("url(") ? r.split(/(url\(.*?\))/g).filter(Boolean).map(n => /^url\(.*?\)$/.test(n) ? n : K(n, e, !1)).join("") : (r = r.replace(/([^\\])_+/g, (n, s) => s + " ".repeat(n.length - 1)).replace(/^_/g, " ").replace(/\\_/g, "_"),
         t && (r = r.trim()),
         r = Yv(r),
         r)
@@ -1176,7 +1176,7 @@
                     p
                 }
                   , c = i[a];
-                if (o("var"))
+                if (o("let"))
                     n += l([")", ","]);
                 else if (t.some(f => o(f))) {
                     let f = t.find(d => o(d));
@@ -1214,7 +1214,7 @@
     function Bf(r) {
         let e = 0;
         return ve(r, "_").every(i => (i = K(i),
-        i.startsWith("var(") ? !0 : $r(i, {
+        i.startsWith("let(") ? !0 : $r(i, {
             loose: !0
         }) !== null ? (e++,
         !0) : !1)) ? e > 0 : !1
@@ -1222,7 +1222,7 @@
     function Ff(r) {
         let e = 0;
         return ve(r, ",").every(i => (i = K(i),
-        i.startsWith("var(") ? !0 : Xs(i) || ex(i) || ["element(", "image(", "cross-fade(", "image-set("].some(n => i.startsWith(n)) ? (e++,
+        i.startsWith("let(") ? !0 : Xs(i) || ex(i) || ["element(", "image(", "cross-fade(", "image-set("].some(n => i.startsWith(n)) ? (e++,
         !0) : !1)) ? e > 0 : !1
     }
     function ex(r) {
@@ -1235,13 +1235,13 @@
     function jf(r) {
         let e = 0;
         return ve(r, "_").every(i => (i = K(i),
-        i.startsWith("var(") ? !0 : tx.has(i) || Nr(i) || Mr(i) ? (e++,
+        i.startsWith("let(") ? !0 : tx.has(i) || Nr(i) || Mr(i) ? (e++,
         !0) : !1)) ? e > 0 : !1
     }
     function zf(r) {
         let e = 0;
         return ve(r, ",").every(i => (i = K(i),
-        i.startsWith("var(") ? !0 : i.includes(" ") && !/(['"])([^"']+)\1/g.test(i) || /^\d/g.test(i) ? !1 : (e++,
+        i.startsWith("let(") ? !0 : i.includes(" ") && !/(['"])([^"']+)\1/g.test(i) || /^\d/g.test(i) ? !1 : (e++,
         !0))) ? e > 0 : !1
     }
     function Uf(r) {
@@ -1253,7 +1253,7 @@
     function Hf(r) {
         return nx.has(r)
     }
-    var Gv, Qv, Kv, Xv, Zv, Jv, tx, rx, ix, nx, Br = P( () => {
+    let Gv, Qv, Kv, Xv, Zv, Jv, tx, rx, ix, nx, Br = P( () => {
         u();
         Qs();
         Ys();
@@ -1278,7 +1278,7 @@
         }
         )
     }
-    var Gf = P( () => {
+    let Gf = P( () => {
         u();
         Br();
         zt()
@@ -1397,7 +1397,7 @@
             c !== void 0 && (yield[c, l, a ?? null])
         }
     }
-    var Js, Zf, Fr = P( () => {
+    let Js, Zf, Fr = P( () => {
         u();
         Zi();
         Lr();
@@ -1429,7 +1429,7 @@
     function X(r) {
         return typeof r == "function" ? r({}) : r
     }
-    var ra = P( () => {
+    let ra = P( () => {
         u()
     }
     );
@@ -1542,7 +1542,7 @@
             plugins: gx(r.map(t => t?.plugins ?? []))
         }, ...e))
     }
-    var ia, tc = P( () => {
+    let ia, tc = P( () => {
         u();
         Gi();
         xf();
@@ -1575,7 +1575,7 @@
         }
     }
     );
-    var rn = x( (f3, rc) => {
+    let rn = x( (f3, rc) => {
         u();
         rc.exports = {
             content: [],
@@ -1621,14 +1621,14 @@
                 backgroundColor: ({theme: r}) => r("colors"),
                 backgroundImage: {
                     none: "none",
-                    "gradient-to-t": "linear-gradient(to top, var(--tw-gradient-stops))",
-                    "gradient-to-tr": "linear-gradient(to top right, var(--tw-gradient-stops))",
-                    "gradient-to-r": "linear-gradient(to right, var(--tw-gradient-stops))",
-                    "gradient-to-br": "linear-gradient(to bottom right, var(--tw-gradient-stops))",
-                    "gradient-to-b": "linear-gradient(to bottom, var(--tw-gradient-stops))",
-                    "gradient-to-bl": "linear-gradient(to bottom left, var(--tw-gradient-stops))",
-                    "gradient-to-l": "linear-gradient(to left, var(--tw-gradient-stops))",
-                    "gradient-to-tl": "linear-gradient(to top left, var(--tw-gradient-stops))"
+                    "gradient-to-t": "linear-gradient(to top, let(--tw-gradient-stops))",
+                    "gradient-to-tr": "linear-gradient(to top right, let(--tw-gradient-stops))",
+                    "gradient-to-r": "linear-gradient(to right, let(--tw-gradient-stops))",
+                    "gradient-to-br": "linear-gradient(to bottom right, let(--tw-gradient-stops))",
+                    "gradient-to-b": "linear-gradient(to bottom, let(--tw-gradient-stops))",
+                    "gradient-to-bl": "linear-gradient(to bottom left, let(--tw-gradient-stops))",
+                    "gradient-to-l": "linear-gradient(to left, let(--tw-gradient-stops))",
+                    "gradient-to-tl": "linear-gradient(to top left, let(--tw-gradient-stops))"
                 },
                 backgroundOpacity: ({theme: r}) => r("opacity"),
                 backgroundPosition: {
@@ -2674,13 +2674,13 @@
           , i = Object.keys(t).filter(n => we(r, n)).map(n => t[n]);
         return [r, ...i, ...e]
     }
-    var ic, nc = P( () => {
+    let ic, nc = P( () => {
         u();
         ic = pe(rn());
         ct()
     }
     );
-    var sc = {};
+    let sc = {};
     Ge(sc, {
         default: () => zr
     });
@@ -2688,17 +2688,17 @@
         let[,...e] = nn(r[0]);
         return na([...r, ...e])
     }
-    var sa = P( () => {
+    let sa = P( () => {
         u();
         tc();
         nc()
     }
     );
-    var Ur = {};
+    let Ur = {};
     Ge(Ur, {
         default: () => me
     });
-    var me, et = P( () => {
+    let me, et = P( () => {
         u();
         me = {
             resolve: r => r,
@@ -2727,18 +2727,18 @@
             } catch (e) {}
         return null
     }
-    var yx, oc = P( () => {
+    let yx, oc = P( () => {
         u();
         ft();
         et();
         yx = ["./tailwind.config.js", "./tailwind.config.cjs", "./tailwind.config.mjs", "./tailwind.config.ts", "./tailwind.config.cts", "./tailwind.config.mts"]
     }
     );
-    var lc = {};
+    let lc = {};
     Ge(lc, {
         default: () => oa
     });
-    var oa, la = P( () => {
+    let oa, la = P( () => {
         u();
         oa = {
             parse: r => ({
@@ -2747,14 +2747,14 @@
         }
     }
     );
-    var ua = x( () => {
+    let ua = x( () => {
         u()
     }
     );
-    var an = x( (v3, cc) => {
+    let an = x( (v3, cc) => {
         u();
         "use strict";
-        var uc = (Qi(),
+        let uc = (Qi(),
         Af)
           , fc = ua()
           , Jt = class extends Error {
@@ -2833,10 +2833,10 @@
         Jt.default = Jt
     }
     );
-    var fa = x( (x3, dc) => {
+    let fa = x( (x3, dc) => {
         u();
         "use strict";
-        var pc = {
+        let pc = {
             after: `
 `,
             beforeClose: `
@@ -2858,7 +2858,7 @@
         function vx(r) {
             return r[0].toUpperCase() + r.slice(1)
         }
-        var on = class {
+        let on = class {
             constructor(e) {
                 this.builder = e
             }
@@ -3089,10 +3089,10 @@
         on.default = on
     }
     );
-    var Vr = x( (k3, hc) => {
+    let Vr = x( (k3, hc) => {
         u();
         "use strict";
-        var xx = fa();
+        let xx = fa();
         function ca(r, e) {
             new xx(e).stringify(r)
         }
@@ -3100,17 +3100,17 @@
         ca.default = ca
     }
     );
-    var ln = x( (S3, pa) => {
+    let ln = x( (S3, pa) => {
         u();
         "use strict";
         pa.exports.isClean = Symbol("isClean");
         pa.exports.my = Symbol("my")
     }
     );
-    var Gr = x( (A3, mc) => {
+    let Gr = x( (A3, mc) => {
         u();
         "use strict";
-        var kx = an()
+        let kx = an()
           , Sx = fa()
           , Ax = Vr()
           , {isClean: Hr, my: Cx} = ln();
@@ -3143,7 +3143,7 @@
             }
             return n
         }
-        var un = class {
+        let un = class {
             constructor(e={}) {
                 this.raws = {},
                 this[Hr] = !1,
@@ -3388,10 +3388,10 @@
         un.default = un
     }
     );
-    var Qr = x( (C3, gc) => {
+    let Qr = x( (C3, gc) => {
         u();
         "use strict";
-        var _x = Gr()
+        let _x = Gr()
           , fn = class extends _x {
             constructor(e) {
                 super(e);
@@ -3403,10 +3403,10 @@
         fn.default = fn
     }
     );
-    var Yr = x( (_3, yc) => {
+    let Yr = x( (_3, yc) => {
         u();
         "use strict";
-        var Ex = Gr()
+        let Ex = Gr()
           , cn = class extends Ex {
             constructor(e) {
                 e && typeof e.value != "undefined" && typeof e.value != "string" && (e = {
@@ -3416,7 +3416,7 @@
                 super(e);
                 this.type = "decl"
             }
-            get variable() {
+            get letiable() {
                 return this.prop.startsWith("--") || this.prop[0] === "$"
             }
         }
@@ -3425,10 +3425,10 @@
         cn.default = cn
     }
     );
-    var Et = x( (E3, _c) => {
+    let Et = x( (E3, _c) => {
         u();
         "use strict";
-        var bc = Qr(), wc = Yr(), Ox = Gr(), {isClean: vc, my: xc} = ln(), ha, kc, Sc, ma;
+        let bc = Qr(), wc = Yr(), Ox = Gr(), {isClean: vc, my: xc} = ln(), ha, kc, Sc, ma;
         function Ac(r) {
             return r.map(e => (e.nodes && (e.nodes = Ac(e.nodes)),
             delete e.source,
@@ -3440,7 +3440,7 @@
                 for (let e of r.proxyOf.nodes)
                     Cc(e)
         }
-        var Fe = class extends Ox {
+        let Fe = class extends Ox {
             append(...e) {
                 for (let t of e) {
                     let i = this.normalize(t, this.last);
@@ -3712,10 +3712,10 @@
         }
     }
     );
-    var pn = x( (O3, Oc) => {
+    let pn = x( (O3, Oc) => {
         u();
         "use strict";
-        var Ec = Et()
+        let Ec = Et()
           , Kr = class extends Ec {
             constructor(e) {
                 super(e);
@@ -3736,10 +3736,10 @@
         Ec.registerAtRule(Kr)
     }
     );
-    var dn = x( (T3, Pc) => {
+    let dn = x( (T3, Pc) => {
         u();
         "use strict";
-        var Tx = Et(), Tc, Rc, er = class extends Tx {
+        let Tx = Et(), Tc, Rc, er = class extends Tx {
             constructor(e) {
                 super({
                     type: "document",
@@ -3764,9 +3764,9 @@
         er.default = er
     }
     );
-    var Dc = x( (R3, Ic) => {
+    let Dc = x( (R3, Ic) => {
         u();
-        var Rx = "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict"
+        let Rx = "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict"
           , Px = (r, e=21) => (t=e) => {
             let i = ""
               , n = t;
@@ -3788,19 +3788,19 @@
         }
     }
     );
-    var qc = x( () => {
+    let qc = x( () => {
         u()
     }
     );
-    var ga = x( (D3, $c) => {
+    let ga = x( (D3, $c) => {
         u();
         $c.exports = {}
     }
     );
-    var mn = x( (q3, Bc) => {
+    let mn = x( (q3, Bc) => {
         u();
         "use strict";
-        var {nanoid: Dx} = Dc()
+        let {nanoid: Dx} = Dc()
           , {isAbsolute: ya, resolve: ba} = (et(),
         Ur)
           , {SourceMapConsumer: qx, SourceMapGenerator: $x} = qc()
@@ -3972,10 +3972,10 @@
         wa && wa.registerInput && wa.registerInput(Xr)
     }
     );
-    var tr = x( ($3, Uc) => {
+    let tr = x( ($3, Uc) => {
         u();
         "use strict";
-        var Fc = Et(), jc, zc, Ut = class extends Fc {
+        let Fc = Et(), jc, zc, Ut = class extends Fc {
             constructor(e) {
                 super(e);
                 this.type = "root",
@@ -4015,10 +4015,10 @@
         Fc.registerRoot(Ut)
     }
     );
-    var xa = x( (L3, Vc) => {
+    let xa = x( (L3, Vc) => {
         u();
         "use strict";
-        var Zr = {
+        let Zr = {
             comma(r) {
                 return Zr.split(r, [","], !0)
             },
@@ -4049,10 +4049,10 @@
         Zr.default = Zr
     }
     );
-    var gn = x( (M3, Wc) => {
+    let gn = x( (M3, Wc) => {
         u();
         "use strict";
-        var Hc = Et()
+        let Hc = Et()
           , Nx = xa()
           , Jr = class extends Hc {
             constructor(e) {
@@ -4075,10 +4075,10 @@
         Hc.registerRule(Jr)
     }
     );
-    var Qc = x( (N3, Gc) => {
+    let Qc = x( (N3, Gc) => {
         u();
         "use strict";
-        var Bx = pn()
+        let Bx = pn()
           , Fx = Qr()
           , jx = Yr()
           , zx = mn()
@@ -4125,7 +4125,7 @@
         ei.default = ei
     }
     );
-    var ka = x( (B3, Yc) => {
+    let ka = x( (B3, Yc) => {
         u();
         Yc.exports = function(r, e) {
             return {
@@ -4141,10 +4141,10 @@
         }
     }
     );
-    var ep = x( (F3, Jc) => {
+    let ep = x( (F3, Jc) => {
         u();
         "use strict";
-        var Sa = "'".charCodeAt(0)
+        let Sa = "'".charCodeAt(0)
           , Kc = '"'.charCodeAt(0)
           , yn = "\\".charCodeAt(0)
           , Xc = "/".charCodeAt(0)
@@ -4319,10 +4319,10 @@
         }
     }
     );
-    var sp = x( (j3, np) => {
+    let sp = x( (j3, np) => {
         u();
         "use strict";
-        var i1 = pn()
+        let i1 = pn()
           , n1 = Qr()
           , s1 = Yr()
           , a1 = tr()
@@ -4340,7 +4340,7 @@
                     return i
             }
         }
-        var ip = class {
+        let ip = class {
             constructor(e) {
                 this.input = e,
                 this.root = new a1,
@@ -4745,10 +4745,10 @@
         np.exports = ip
     }
     );
-    var Cn = x( (z3, ap) => {
+    let Cn = x( (z3, ap) => {
         u();
         "use strict";
-        var u1 = Et()
+        let u1 = Et()
           , f1 = mn()
           , c1 = sp();
         function An(r, e) {
@@ -4766,10 +4766,10 @@
         u1.registerParse(An)
     }
     );
-    var Aa = x( (U3, op) => {
+    let Aa = x( (U3, op) => {
         u();
         "use strict";
-        var _n = class {
+        let _n = class {
             constructor(e, t={}) {
                 if (this.type = "warning",
                 this.text = e,
@@ -4796,10 +4796,10 @@
         _n.default = _n
     }
     );
-    var On = x( (V3, lp) => {
+    let On = x( (V3, lp) => {
         u();
         "use strict";
-        var p1 = Aa()
+        let p1 = Aa()
           , En = class {
             constructor(e, t, i) {
                 this.processor = e,
@@ -4830,20 +4830,20 @@
         En.default = En
     }
     );
-    var Ca = x( (H3, fp) => {
+    let Ca = x( (H3, fp) => {
         u();
         "use strict";
-        var up = {};
+        let up = {};
         fp.exports = function(e) {
             up[e] || (up[e] = !0,
             typeof console != "undefined" && console.warn && console.warn(e))
         }
     }
     );
-    var Oa = x( (G3, hp) => {
+    let Oa = x( (G3, hp) => {
         u();
         "use strict";
-        var d1 = Et()
+        let d1 = Et()
           , h1 = dn()
           , m1 = ka()
           , g1 = Cn()
@@ -4910,7 +4910,7 @@
             r.nodes && r.nodes.forEach(e => _a(e)),
             r
         }
-        var Ea = {}
+        let Ea = {}
           , pt = class {
             constructor(e, t, i) {
                 this.stringified = !1,
@@ -5220,10 +5220,10 @@
         h1.registerLazyResult(pt)
     }
     );
-    var gp = x( (Y3, mp) => {
+    let gp = x( (Y3, mp) => {
         u();
         "use strict";
-        var S1 = ka()
+        let S1 = ka()
           , A1 = Cn()
           , C1 = On()
           , _1 = Vr()
@@ -5318,10 +5318,10 @@
         Tn.default = Tn
     }
     );
-    var bp = x( (K3, yp) => {
+    let bp = x( (K3, yp) => {
         u();
         "use strict";
-        var E1 = dn()
+        let E1 = dn()
           , O1 = Oa()
           , T1 = gp()
           , R1 = tr()
@@ -5359,10 +5359,10 @@
         E1.registerProcessor(ir)
     }
     );
-    var $e = x( (X3, Cp) => {
+    let $e = x( (X3, Cp) => {
         u();
         "use strict";
-        var wp = pn()
+        let wp = pn()
           , vp = Qr()
           , P1 = Et()
           , I1 = an()
@@ -5439,7 +5439,7 @@ https://www.w3ctech.com/topic/2226`));
         J.default = J
     }
     );
-    var re, ee, Z3, J3, eI, tI, rI, iI, nI, sI, aI, oI, lI, uI, fI, cI, pI, dI, hI, mI, gI, yI, bI, wI, vI, xI, Ot = P( () => {
+    let re, ee, Z3, J3, eI, tI, rI, iI, nI, sI, aI, oI, lI, uI, fI, cI, pI, dI, hI, mI, gI, yI, bI, wI, vI, xI, Ot = P( () => {
         u();
         re = pe($e()),
         ee = re.default,
@@ -5469,7 +5469,7 @@ https://www.w3ctech.com/topic/2226`));
         xI = re.default.Node
     }
     );
-    var Ra = x( (SI, _p) => {
+    let Ra = x( (SI, _p) => {
         u();
         _p.exports = function(r, e, t, i, n) {
             for (e = e.split ? e.split(".") : e,
@@ -5479,14 +5479,14 @@ https://www.w3ctech.com/topic/2226`));
         }
     }
     );
-    var Pn = x( (Rn, Ep) => {
+    let Pn = x( (Rn, Ep) => {
         u();
         "use strict";
         Rn.__esModule = !0;
         Rn.default = V1;
         function z1(r) {
-            for (var e = r.toLowerCase(), t = "", i = !1, n = 0; n < 6 && e[n] !== void 0; n++) {
-                var s = e.charCodeAt(n)
+            for (let e = r.toLowerCase(), t = "", i = !1, n = 0; n < 6 && e[n] !== void 0; n++) {
+                let s = e.charCodeAt(n)
                   , a = s >= 97 && s <= 102 || s >= 48 && s <= 57;
                 if (i = s === 32,
                 !a)
@@ -5494,19 +5494,19 @@ https://www.w3ctech.com/topic/2226`));
                 t += e[n]
             }
             if (t.length !== 0) {
-                var o = parseInt(t, 16)
+                let o = parseInt(t, 16)
                   , l = o >= 55296 && o <= 57343;
                 return l || o === 0 || o > 1114111 ? ["\uFFFD", t.length + (i ? 1 : 0)] : [String.fromCodePoint(o), t.length + (i ? 1 : 0)]
             }
         }
-        var U1 = /\\/;
+        let U1 = /\\/;
         function V1(r) {
-            var e = U1.test(r);
+            let e = U1.test(r);
             if (!e)
                 return r;
-            for (var t = "", i = 0; i < r.length; i++) {
+            for (let t = "", i = 0; i < r.length; i++) {
                 if (r[i] === "\\") {
-                    var n = z1(r.slice(i + 1, i + 7));
+                    let n = z1(r.slice(i + 1, i + 7));
                     if (n !== void 0) {
                         t += n[0],
                         i += n[1];
@@ -5527,16 +5527,16 @@ https://www.w3ctech.com/topic/2226`));
         Ep.exports = Rn.default
     }
     );
-    var Tp = x( (In, Op) => {
+    let Tp = x( (In, Op) => {
         u();
         "use strict";
         In.__esModule = !0;
         In.default = H1;
         function H1(r) {
-            for (var e = arguments.length, t = new Array(e > 1 ? e - 1 : 0), i = 1; i < e; i++)
+            for (let e = arguments.length, t = new Array(e > 1 ? e - 1 : 0), i = 1; i < e; i++)
                 t[i - 1] = arguments[i];
             for (; t.length > 0; ) {
-                var n = t.shift();
+                let n = t.shift();
                 if (!r[n])
                     return;
                 r = r[n]
@@ -5546,16 +5546,16 @@ https://www.w3ctech.com/topic/2226`));
         Op.exports = In.default
     }
     );
-    var Pp = x( (Dn, Rp) => {
+    let Pp = x( (Dn, Rp) => {
         u();
         "use strict";
         Dn.__esModule = !0;
         Dn.default = W1;
         function W1(r) {
-            for (var e = arguments.length, t = new Array(e > 1 ? e - 1 : 0), i = 1; i < e; i++)
+            for (let e = arguments.length, t = new Array(e > 1 ? e - 1 : 0), i = 1; i < e; i++)
                 t[i - 1] = arguments[i];
             for (; t.length > 0; ) {
-                var n = t.shift();
+                let n = t.shift();
                 r[n] || (r[n] = {}),
                 r = r[n]
             }
@@ -5563,15 +5563,15 @@ https://www.w3ctech.com/topic/2226`));
         Rp.exports = Dn.default
     }
     );
-    var Dp = x( (qn, Ip) => {
+    let Dp = x( (qn, Ip) => {
         u();
         "use strict";
         qn.__esModule = !0;
         qn.default = G1;
         function G1(r) {
-            for (var e = "", t = r.indexOf("/*"), i = 0; t >= 0; ) {
+            for (let e = "", t = r.indexOf("/*"), i = 0; t >= 0; ) {
                 e = e + r.slice(i, t);
-                var n = r.indexOf("*/", t + 2);
+                let n = r.indexOf("*/", t + 2);
                 if (n < 0)
                     return e;
                 i = n + 2,
@@ -5583,18 +5583,18 @@ https://www.w3ctech.com/topic/2226`));
         Ip.exports = qn.default
     }
     );
-    var ii = x(rt => {
+    let ii = x(rt => {
         u();
         "use strict";
         rt.__esModule = !0;
         rt.unesc = rt.stripComments = rt.getProp = rt.ensureObject = void 0;
-        var Q1 = $n(Pn());
+        let Q1 = $n(Pn());
         rt.unesc = Q1.default;
-        var Y1 = $n(Tp());
+        let Y1 = $n(Tp());
         rt.getProp = Y1.default;
-        var K1 = $n(Pp());
+        let K1 = $n(Pp());
         rt.ensureObject = K1.default;
-        var X1 = $n(Dp());
+        let X1 = $n(Dp());
         rt.stripComments = X1.default;
         function $n(r) {
             return r && r.__esModule ? r : {
@@ -5603,15 +5603,15 @@ https://www.w3ctech.com/topic/2226`));
         }
     }
     );
-    var dt = x( (ni, Lp) => {
+    let dt = x( (ni, Lp) => {
         u();
         "use strict";
         ni.__esModule = !0;
         ni.default = void 0;
-        var qp = ii();
+        let qp = ii();
         function $p(r, e) {
-            for (var t = 0; t < e.length; t++) {
-                var i = e[t];
+            for (let t = 0; t < e.length; t++) {
+                let i = e[t];
                 i.enumerable = i.enumerable || !1,
                 i.configurable = !0,
                 "value"in i && (i.writable = !0),
@@ -5626,13 +5626,13 @@ https://www.w3ctech.com/topic/2226`));
             }),
             r
         }
-        var J1 = function r(e, t) {
+        let J1 = function r(e, t) {
             if (typeof e != "object" || e === null)
                 return e;
-            var i = new e.constructor;
-            for (var n in e)
+            let i = new e.constructor;
+            for (let n in e)
                 if (!!e.hasOwnProperty(n)) {
-                    var s = e[n]
+                    let s = e[n]
                       , a = typeof s;
                     n === "parent" && a === "object" ? t && (i[n] = t) : s instanceof Array ? i[n] = s.map(function(o) {
                         return r(o, i)
@@ -5648,7 +5648,7 @@ https://www.w3ctech.com/topic/2226`));
                 this.spaces.before = this.spaces.before || "",
                 this.spaces.after = this.spaces.after || ""
             }
-            var e = r.prototype;
+            let e = r.prototype;
             return e.remove = function() {
                 return this.parent && this.parent.removeChild(this),
                 this.parent = void 0,
@@ -5657,7 +5657,7 @@ https://www.w3ctech.com/topic/2226`));
             ,
             e.replaceWith = function() {
                 if (this.parent) {
-                    for (var i in arguments)
+                    for (let i in arguments)
                         this.parent.insertBefore(this, arguments[i]);
                     this.remove()
                 }
@@ -5674,15 +5674,15 @@ https://www.w3ctech.com/topic/2226`));
             ,
             e.clone = function(i) {
                 i === void 0 && (i = {});
-                var n = J1(this);
-                for (var s in i)
+                let n = J1(this);
+                for (let s in i)
                     n[s] = i[s];
                 return n
             }
             ,
             e.appendToPropertyAndEscape = function(i, n, s) {
                 this.raws || (this.raws = {});
-                var a = this[i]
+                let a = this[i]
                   , o = this.raws[i];
                 this[i] = a + n,
                 o || s !== n ? this.raws[i] = (o || a) + s : delete this.raws[i]
@@ -5719,7 +5719,7 @@ https://www.w3ctech.com/topic/2226`));
             Z1(r, [{
                 key: "rawSpaceBefore",
                 get: function() {
-                    var i = this.raws && this.raws.spaces && this.raws.spaces.before;
+                    let i = this.raws && this.raws.spaces && this.raws.spaces.before;
                     return i === void 0 && (i = this.spaces && this.spaces.before),
                     i || ""
                 },
@@ -5731,7 +5731,7 @@ https://www.w3ctech.com/topic/2226`));
             }, {
                 key: "rawSpaceAfter",
                 get: function() {
-                    var i = this.raws && this.raws.spaces && this.raws.spaces.after;
+                    let i = this.raws && this.raws.spaces && this.raws.spaces.after;
                     return i === void 0 && (i = this.spaces.after),
                     i || ""
                 },
@@ -5747,48 +5747,48 @@ https://www.w3ctech.com/topic/2226`));
         Lp.exports = ni.default
     }
     );
-    var Se = x(ie => {
+    let Se = x(ie => {
         u();
         "use strict";
         ie.__esModule = !0;
         ie.UNIVERSAL = ie.TAG = ie.STRING = ie.SELECTOR = ie.ROOT = ie.PSEUDO = ie.NESTING = ie.ID = ie.COMMENT = ie.COMBINATOR = ie.CLASS = ie.ATTRIBUTE = void 0;
-        var tk = "tag";
+        let tk = "tag";
         ie.TAG = tk;
-        var rk = "string";
+        let rk = "string";
         ie.STRING = rk;
-        var ik = "selector";
+        let ik = "selector";
         ie.SELECTOR = ik;
-        var nk = "root";
+        let nk = "root";
         ie.ROOT = nk;
-        var sk = "pseudo";
+        let sk = "pseudo";
         ie.PSEUDO = sk;
-        var ak = "nesting";
+        let ak = "nesting";
         ie.NESTING = ak;
-        var ok = "id";
+        let ok = "id";
         ie.ID = ok;
-        var lk = "comment";
+        let lk = "comment";
         ie.COMMENT = lk;
-        var uk = "combinator";
+        let uk = "combinator";
         ie.COMBINATOR = uk;
-        var fk = "class";
+        let fk = "class";
         ie.CLASS = fk;
-        var ck = "attribute";
+        let ck = "attribute";
         ie.ATTRIBUTE = ck;
-        var pk = "universal";
+        let pk = "universal";
         ie.UNIVERSAL = pk
     }
     );
-    var Ln = x( (si, Fp) => {
+    let Ln = x( (si, Fp) => {
         u();
         "use strict";
         si.__esModule = !0;
         si.default = void 0;
-        var dk = mk(dt())
+        let dk = mk(dt())
           , ht = hk(Se());
         function Mp(r) {
             if (typeof WeakMap != "function")
                 return null;
-            var e = new WeakMap
+            let e = new WeakMap
               , t = new WeakMap;
             return (Mp = function(n) {
                 return n ? t : e
@@ -5802,14 +5802,14 @@ https://www.w3ctech.com/topic/2226`));
                 return {
                     default: r
                 };
-            var t = Mp(e);
+            let t = Mp(e);
             if (t && t.has(r))
                 return t.get(r);
-            var i = {}
+            let i = {}
               , n = Object.defineProperty && Object.getOwnPropertyDescriptor;
-            for (var s in r)
+            for (let s in r)
                 if (s !== "default" && Object.prototype.hasOwnProperty.call(r, s)) {
-                    var a = n ? Object.getOwnPropertyDescriptor(r, s) : null;
+                    let a = n ? Object.getOwnPropertyDescriptor(r, s) : null;
                     a && (a.get || a.set) ? Object.defineProperty(i, s, a) : i[s] = r[s]
                 }
             return i.default = r,
@@ -5822,12 +5822,12 @@ https://www.w3ctech.com/topic/2226`));
             }
         }
         function gk(r, e) {
-            var t = typeof Symbol != "undefined" && r[Symbol.iterator] || r["@@iterator"];
+            let t = typeof Symbol != "undefined" && r[Symbol.iterator] || r["@@iterator"];
             if (t)
                 return (t = t.call(r)).next.bind(t);
             if (Array.isArray(r) || (t = yk(r)) || e && r && typeof r.length == "number") {
                 t && (r = t);
-                var i = 0;
+                let i = 0;
                 return function() {
                     return i >= r.length ? {
                         done: !0
@@ -5844,7 +5844,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             if (!!r) {
                 if (typeof r == "string")
                     return Np(r, e);
-                var t = Object.prototype.toString.call(r).slice(8, -1);
+                let t = Object.prototype.toString.call(r).slice(8, -1);
                 if (t === "Object" && r.constructor && (t = r.constructor.name),
                 t === "Map" || t === "Set")
                     return Array.from(r);
@@ -5854,13 +5854,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
         function Np(r, e) {
             (e == null || e > r.length) && (e = r.length);
-            for (var t = 0, i = new Array(e); t < e; t++)
+            for (let t = 0, i = new Array(e); t < e; t++)
                 i[t] = r[t];
             return i
         }
         function Bp(r, e) {
-            for (var t = 0; t < e.length; t++) {
-                var i = e[t];
+            for (let t = 0; t < e.length; t++) {
+                let i = e[t];
                 i.enumerable = i.enumerable || !1,
                 i.configurable = !0,
                 "value"in i && (i.writable = !0),
@@ -5888,15 +5888,15 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             Pa(r, e)
         }
-        var vk = function(r) {
+        let vk = function(r) {
             wk(e, r);
             function e(i) {
-                var n;
+                let n;
                 return n = r.call(this, i) || this,
                 n.nodes || (n.nodes = []),
                 n
             }
-            var t = e.prototype;
+            let t = e.prototype;
             return t.append = function(n) {
                 return n.parent = this,
                 this.nodes.push(n),
@@ -5921,16 +5921,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 n = this.index(n),
                 this.at(n).parent = void 0,
                 this.nodes.splice(n, 1);
-                var s;
-                for (var a in this.indexes)
+                let s;
+                for (let a in this.indexes)
                     s = this.indexes[a],
                     s >= n && (this.indexes[a] = s - 1);
                 return this
             }
             ,
             t.removeAll = function() {
-                for (var n = gk(this.nodes), s; !(s = n()).done; ) {
-                    var a = s.value;
+                for (let n = gk(this.nodes), s; !(s = n()).done; ) {
+                    let a = s.value;
                     a.parent = void 0
                 }
                 return this.nodes = [],
@@ -5943,11 +5943,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             t.insertAfter = function(n, s) {
                 s.parent = this;
-                var a = this.index(n);
+                let a = this.index(n);
                 this.nodes.splice(a + 1, 0, s),
                 s.parent = this;
-                var o;
-                for (var l in this.indexes)
+                let o;
+                for (let l in this.indexes)
                     o = this.indexes[l],
                     a <= o && (this.indexes[l] = o + 1);
                 return this
@@ -5955,21 +5955,21 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             t.insertBefore = function(n, s) {
                 s.parent = this;
-                var a = this.index(n);
+                let a = this.index(n);
                 this.nodes.splice(a, 0, s),
                 s.parent = this;
-                var o;
-                for (var l in this.indexes)
+                let o;
+                for (let l in this.indexes)
                     o = this.indexes[l],
                     o <= a && (this.indexes[l] = o + 1);
                 return this
             }
             ,
             t._findChildAtPosition = function(n, s) {
-                var a = void 0;
+                let a = void 0;
                 return this.each(function(o) {
                     if (o.atPosition) {
-                        var l = o.atPosition(n, s);
+                        let l = o.atPosition(n, s);
                         if (l)
                             return a = l,
                             !1
@@ -5995,10 +5995,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 this.lastEach || (this.lastEach = 0),
                 this.indexes || (this.indexes = {}),
                 this.lastEach++;
-                var s = this.lastEach;
+                let s = this.lastEach;
                 if (this.indexes[s] = 0,
                 !!this.length) {
-                    for (var a, o; this.indexes[s] < this.length && (a = this.indexes[s],
+                    for (let a, o; this.indexes[s] < this.length && (a = this.indexes[s],
                     o = n(this.at(a), a),
                     o !== !1); )
                         this.indexes[s] += 1;
@@ -6010,7 +6010,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             t.walk = function(n) {
                 return this.each(function(s, a) {
-                    var o = n(s, a);
+                    let o = n(s, a);
                     if (o !== !1 && s.length && (o = s.walk(n)),
                     o === !1)
                         return !1
@@ -6018,7 +6018,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.walkAttributes = function(n) {
-                var s = this;
+                let s = this;
                 return this.walk(function(a) {
                     if (a.type === ht.ATTRIBUTE)
                         return n.call(s, a)
@@ -6026,7 +6026,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.walkClasses = function(n) {
-                var s = this;
+                let s = this;
                 return this.walk(function(a) {
                     if (a.type === ht.CLASS)
                         return n.call(s, a)
@@ -6034,7 +6034,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.walkCombinators = function(n) {
-                var s = this;
+                let s = this;
                 return this.walk(function(a) {
                     if (a.type === ht.COMBINATOR)
                         return n.call(s, a)
@@ -6042,7 +6042,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.walkComments = function(n) {
-                var s = this;
+                let s = this;
                 return this.walk(function(a) {
                     if (a.type === ht.COMMENT)
                         return n.call(s, a)
@@ -6050,7 +6050,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.walkIds = function(n) {
-                var s = this;
+                let s = this;
                 return this.walk(function(a) {
                     if (a.type === ht.ID)
                         return n.call(s, a)
@@ -6058,7 +6058,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.walkNesting = function(n) {
-                var s = this;
+                let s = this;
                 return this.walk(function(a) {
                     if (a.type === ht.NESTING)
                         return n.call(s, a)
@@ -6066,7 +6066,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.walkPseudos = function(n) {
-                var s = this;
+                let s = this;
                 return this.walk(function(a) {
                     if (a.type === ht.PSEUDO)
                         return n.call(s, a)
@@ -6074,7 +6074,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.walkTags = function(n) {
-                var s = this;
+                let s = this;
                 return this.walk(function(a) {
                     if (a.type === ht.TAG)
                         return n.call(s, a)
@@ -6082,7 +6082,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.walkUniversals = function(n) {
-                var s = this;
+                let s = this;
                 return this.walk(function(a) {
                     if (a.type === ht.UNIVERSAL)
                         return n.call(s, a)
@@ -6090,10 +6090,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.split = function(n) {
-                var s = this
+                let s = this
                   , a = [];
                 return this.reduce(function(o, l, c) {
-                    var f = n.call(s, l);
+                    let f = n.call(s, l);
                     return a.push(l),
                     f ? (o.push(a),
                     a = []) : c === s.length - 1 && o.push(a),
@@ -6151,12 +6151,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Fp.exports = si.default
     }
     );
-    var Da = x( (ai, zp) => {
+    let Da = x( (ai, zp) => {
         u();
         "use strict";
         ai.__esModule = !0;
         ai.default = void 0;
-        var xk = Sk(Ln())
+        let xk = Sk(Ln())
           , kk = Se();
         function Sk(r) {
             return r && r.__esModule ? r : {
@@ -6164,8 +6164,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
         }
         function jp(r, e) {
-            for (var t = 0; t < e.length; t++) {
-                var i = e[t];
+            for (let t = 0; t < e.length; t++) {
+                let i = e[t];
                 i.enumerable = i.enumerable || !1,
                 i.configurable = !0,
                 "value"in i && (i.writable = !0),
@@ -6193,17 +6193,17 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             Ia(r, e)
         }
-        var _k = function(r) {
+        let _k = function(r) {
             Ck(e, r);
             function e(i) {
-                var n;
+                let n;
                 return n = r.call(this, i) || this,
                 n.type = kk.ROOT,
                 n
             }
-            var t = e.prototype;
+            let t = e.prototype;
             return t.toString = function() {
-                var n = this.reduce(function(s, a) {
+                let n = this.reduce(function(s, a) {
                     return s.push(String(a)),
                     s
                 }, []).join(",");
@@ -6226,12 +6226,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         zp.exports = ai.default
     }
     );
-    var $a = x( (oi, Up) => {
+    let $a = x( (oi, Up) => {
         u();
         "use strict";
         oi.__esModule = !0;
         oi.default = void 0;
-        var Ek = Tk(Ln())
+        let Ek = Tk(Ln())
           , Ok = Se();
         function Tk(r) {
             return r && r.__esModule ? r : {
@@ -6251,10 +6251,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             qa(r, e)
         }
-        var Pk = function(r) {
+        let Pk = function(r) {
             Rk(e, r);
             function e(t) {
-                var i;
+                let i;
                 return i = r.call(this, t) || this,
                 i.type = Ok.SELECTOR,
                 i
@@ -6265,16 +6265,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Up.exports = oi.default
     }
     );
-    var Mn = x( (_I, Vp) => {
+    let Mn = x( (_I, Vp) => {
         u();
         "use strict";
-        var Ik = {}
+        let Ik = {}
           , Dk = Ik.hasOwnProperty
           , qk = function(e, t) {
             if (!e)
                 return t;
-            var i = {};
-            for (var n in t)
+            let i = {};
+            for (let n in t)
                 i[n] = Dk.call(e, n) ? e[n] : t[n];
             return i
         }
@@ -6284,13 +6284,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           , La = function r(e, t) {
             t = qk(t, r.options),
             t.quotes != "single" && t.quotes != "double" && (t.quotes = "single");
-            for (var i = t.quotes == "double" ? '"' : "'", n = t.isIdentifier, s = e.charAt(0), a = "", o = 0, l = e.length; o < l; ) {
-                var c = e.charAt(o++)
+            for (let i = t.quotes == "double" ? '"' : "'", n = t.isIdentifier, s = e.charAt(0), a = "", o = 0, l = e.length; o < l; ) {
+                let c = e.charAt(o++)
                   , f = c.charCodeAt()
                   , d = void 0;
                 if (f < 32 || f > 126) {
                     if (f >= 55296 && f <= 56319 && o < l) {
-                        var p = e.charCodeAt(o++);
+                        let p = e.charCodeAt(o++);
                         (p & 64512) == 56320 ? f = ((f & 1023) << 10) + (p & 1023) + 65536 : o--
                     }
                     d = "\\" + f.toString(16).toUpperCase() + " "
@@ -6314,12 +6314,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Vp.exports = La
     }
     );
-    var Na = x( (li, Gp) => {
+    let Na = x( (li, Gp) => {
         u();
         "use strict";
         li.__esModule = !0;
         li.default = void 0;
-        var Nk = Hp(Mn())
+        let Nk = Hp(Mn())
           , Bk = ii()
           , Fk = Hp(dt())
           , jk = Se();
@@ -6329,8 +6329,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
         }
         function Wp(r, e) {
-            for (var t = 0; t < e.length; t++) {
-                var i = e[t];
+            for (let t = 0; t < e.length; t++) {
+                let i = e[t];
                 i.enumerable = i.enumerable || !1,
                 i.configurable = !0,
                 "value"in i && (i.writable = !0),
@@ -6358,16 +6358,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             Ma(r, e)
         }
-        var Vk = function(r) {
+        let Vk = function(r) {
             Uk(e, r);
             function e(i) {
-                var n;
+                let n;
                 return n = r.call(this, i) || this,
                 n.type = jk.CLASS,
                 n._constructed = !0,
                 n
             }
-            var t = e.prototype;
+            let t = e.prototype;
             return t.valueToString = function() {
                 return "." + r.prototype.valueToString.call(this)
             }
@@ -6379,7 +6379,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 },
                 set: function(n) {
                     if (this._constructed) {
-                        var s = (0,
+                        let s = (0,
                         Nk.default)(n, {
                             isIdentifier: !0
                         });
@@ -6396,12 +6396,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Gp.exports = li.default
     }
     );
-    var Fa = x( (ui, Qp) => {
+    let Fa = x( (ui, Qp) => {
         u();
         "use strict";
         ui.__esModule = !0;
         ui.default = void 0;
-        var Hk = Gk(dt())
+        let Hk = Gk(dt())
           , Wk = Se();
         function Gk(r) {
             return r && r.__esModule ? r : {
@@ -6421,10 +6421,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             Ba(r, e)
         }
-        var Yk = function(r) {
+        let Yk = function(r) {
             Qk(e, r);
             function e(t) {
-                var i;
+                let i;
                 return i = r.call(this, t) || this,
                 i.type = Wk.COMMENT,
                 i
@@ -6435,12 +6435,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Qp.exports = ui.default
     }
     );
-    var za = x( (fi, Yp) => {
+    let za = x( (fi, Yp) => {
         u();
         "use strict";
         fi.__esModule = !0;
         fi.default = void 0;
-        var Kk = Zk(dt())
+        let Kk = Zk(dt())
           , Xk = Se();
         function Zk(r) {
             return r && r.__esModule ? r : {
@@ -6460,15 +6460,15 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             ja(r, e)
         }
-        var eS = function(r) {
+        let eS = function(r) {
             Jk(e, r);
             function e(i) {
-                var n;
+                let n;
                 return n = r.call(this, i) || this,
                 n.type = Xk.ID,
                 n
             }
-            var t = e.prototype;
+            let t = e.prototype;
             return t.valueToString = function() {
                 return "#" + r.prototype.valueToString.call(this)
             }
@@ -6479,12 +6479,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Yp.exports = fi.default
     }
     );
-    var Nn = x( (ci, Zp) => {
+    let Nn = x( (ci, Zp) => {
         u();
         "use strict";
         ci.__esModule = !0;
         ci.default = void 0;
-        var tS = Kp(Mn())
+        let tS = Kp(Mn())
           , rS = ii()
           , iS = Kp(dt());
         function Kp(r) {
@@ -6493,8 +6493,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
         }
         function Xp(r, e) {
-            for (var t = 0; t < e.length; t++) {
-                var i = e[t];
+            for (let t = 0; t < e.length; t++) {
+                let i = e[t];
                 i.enumerable = i.enumerable || !1,
                 i.configurable = !0,
                 "value"in i && (i.writable = !0),
@@ -6522,12 +6522,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             Ua(r, e)
         }
-        var aS = function(r) {
+        let aS = function(r) {
             sS(e, r);
             function e() {
                 return r.apply(this, arguments) || this
             }
-            var t = e.prototype;
+            let t = e.prototype;
             return t.qualifiedName = function(n) {
                 return this.namespace ? this.namespaceString + "|" + n : n
             }
@@ -6547,7 +6547,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         this.raws && delete this.raws.namespace;
                         return
                     }
-                    var s = (0,
+                    let s = (0,
                     tS.default)(n, {
                         isIdentifier: !0
                     });
@@ -6568,7 +6568,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 key: "namespaceString",
                 get: function() {
                     if (this.namespace) {
-                        var n = this.stringifyProperty("namespace");
+                        let n = this.stringifyProperty("namespace");
                         return n === !0 ? "" : n
                     } else
                         return ""
@@ -6580,12 +6580,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Zp.exports = ci.default
     }
     );
-    var Ha = x( (pi, Jp) => {
+    let Ha = x( (pi, Jp) => {
         u();
         "use strict";
         pi.__esModule = !0;
         pi.default = void 0;
-        var oS = uS(Nn())
+        let oS = uS(Nn())
           , lS = Se();
         function uS(r) {
             return r && r.__esModule ? r : {
@@ -6605,10 +6605,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             Va(r, e)
         }
-        var cS = function(r) {
+        let cS = function(r) {
             fS(e, r);
             function e(t) {
-                var i;
+                let i;
                 return i = r.call(this, t) || this,
                 i.type = lS.TAG,
                 i
@@ -6619,12 +6619,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Jp.exports = pi.default
     }
     );
-    var Ga = x( (di, ed) => {
+    let Ga = x( (di, ed) => {
         u();
         "use strict";
         di.__esModule = !0;
         di.default = void 0;
-        var pS = hS(dt())
+        let pS = hS(dt())
           , dS = Se();
         function hS(r) {
             return r && r.__esModule ? r : {
@@ -6644,10 +6644,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             Wa(r, e)
         }
-        var gS = function(r) {
+        let gS = function(r) {
             mS(e, r);
             function e(t) {
-                var i;
+                let i;
                 return i = r.call(this, t) || this,
                 i.type = dS.STRING,
                 i
@@ -6658,12 +6658,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ed.exports = di.default
     }
     );
-    var Ya = x( (hi, td) => {
+    let Ya = x( (hi, td) => {
         u();
         "use strict";
         hi.__esModule = !0;
         hi.default = void 0;
-        var yS = wS(Ln())
+        let yS = wS(Ln())
           , bS = Se();
         function wS(r) {
             return r && r.__esModule ? r : {
@@ -6683,17 +6683,17 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             Qa(r, e)
         }
-        var xS = function(r) {
+        let xS = function(r) {
             vS(e, r);
             function e(i) {
-                var n;
+                let n;
                 return n = r.call(this, i) || this,
                 n.type = bS.PSEUDO,
                 n
             }
-            var t = e.prototype;
+            let t = e.prototype;
             return t.toString = function() {
-                var n = this.length ? "(" + this.map(String).join(",") + ")" : "";
+                let n = this.length ? "(" + this.map(String).join(",") + ")" : "";
                 return [this.rawSpaceBefore, this.stringifyProperty("value"), n, this.rawSpaceAfter].join("")
             }
             ,
@@ -6703,38 +6703,38 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         td.exports = hi.default
     }
     );
-    var Bn = {};
+    let Bn = {};
     Ge(Bn, {
         deprecate: () => kS
     });
     function kS(r) {
         return r
     }
-    var Fn = P( () => {
+    let Fn = P( () => {
         u()
     }
     );
-    var id = x( (EI, rd) => {
+    let id = x( (EI, rd) => {
         u();
         rd.exports = (Fn(),
         Bn).deprecate
     }
     );
-    var to = x(yi => {
+    let to = x(yi => {
         u();
         "use strict";
         yi.__esModule = !0;
         yi.default = void 0;
         yi.unescapeValue = Ja;
-        var mi = Xa(Mn()), SS = Xa(Pn()), AS = Xa(Nn()), CS = Se(), Ka;
+        let mi = Xa(Mn()), SS = Xa(Pn()), AS = Xa(Nn()), CS = Se(), Ka;
         function Xa(r) {
             return r && r.__esModule ? r : {
                 default: r
             }
         }
         function nd(r, e) {
-            for (var t = 0; t < e.length; t++) {
-                var i = e[t];
+            for (let t = 0; t < e.length; t++) {
+                let i = e[t];
                 i.enumerable = i.enumerable || !1,
                 i.configurable = !0,
                 "value"in i && (i.writable = !0),
@@ -6762,13 +6762,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             Za(r, e)
         }
-        var gi = id()
+        let gi = id()
           , OS = /^('|")([^]*)\1$/
           , TS = gi(function() {}, "Assigning an attribute a value containing characters that might need to be escaped is deprecated. Call attribute.setValue() instead.")
           , RS = gi(function() {}, "Assigning attr.quoted is deprecated and has no effect. Assign to attr.quoteMark instead.")
           , PS = gi(function() {}, "Constructing an Attribute selector with a value without specifying quoteMark is deprecated. Note: The value should be unescaped now.");
         function Ja(r) {
-            var e = !1
+            let e = !1
               , t = null
               , i = r
               , n = i.match(OS);
@@ -6787,7 +6787,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             if (r.quoteMark !== void 0 || r.value === void 0)
                 return r;
             PS();
-            var e = Ja(r.value)
+            let e = Ja(r.value)
               , t = e.quoteMark
               , i = e.unescaped;
             return r.raws || (r.raws = {}),
@@ -6796,10 +6796,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             r.quoteMark = t,
             r
         }
-        var jn = function(r) {
+        let jn = function(r) {
             ES(e, r);
             function e(i) {
-                var n;
+                let n;
                 return i === void 0 && (i = {}),
                 n = r.call(this, IS(i)) || this,
                 n.type = CS.ATTRIBUTE,
@@ -6815,10 +6815,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 n._constructed = !0,
                 n
             }
-            var t = e.prototype;
+            let t = e.prototype;
             return t.getQuotedValue = function(n) {
                 n === void 0 && (n = {});
-                var s = this._determineQuoteMark(n)
+                let s = this._determineQuoteMark(n)
                   , a = eo[s]
                   , o = (0,
                 mi.default)(this._value, a);
@@ -6837,19 +6837,19 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.smartQuoteMark = function(n) {
-                var s = this.value
+                let s = this.value
                   , a = s.replace(/[^']/g, "").length
                   , o = s.replace(/[^"]/g, "").length;
                 if (a + o === 0) {
-                    var l = (0,
+                    let l = (0,
                     mi.default)(s, {
                         isIdentifier: !0
                     });
                     if (l === s)
                         return e.NO_QUOTE;
-                    var c = this.preferredQuoteMark(n);
+                    let c = this.preferredQuoteMark(n);
                     if (c === e.NO_QUOTE) {
-                        var f = this.quoteMark || n.quoteMark || e.DOUBLE_QUOTE
+                        let f = this.quoteMark || n.quoteMark || e.DOUBLE_QUOTE
                           , d = eo[f]
                           , p = (0,
                         mi.default)(s, d);
@@ -6862,21 +6862,21 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t.preferredQuoteMark = function(n) {
-                var s = n.preferCurrentQuoteMark ? this.quoteMark : n.quoteMark;
+                let s = n.preferCurrentQuoteMark ? this.quoteMark : n.quoteMark;
                 return s === void 0 && (s = n.preferCurrentQuoteMark ? n.quoteMark : this.quoteMark),
                 s === void 0 && (s = e.DOUBLE_QUOTE),
                 s
             }
             ,
             t._syncRawValue = function() {
-                var n = (0,
+                let n = (0,
                 mi.default)(this._value, eo[this.quoteMark]);
                 n === this._value ? this.raws && delete this.raws.value : this.raws.value = n
             }
             ,
             t._handleEscapes = function(n, s) {
                 if (this._constructed) {
-                    var a = (0,
+                    let a = (0,
                     mi.default)(s, {
                         isIdentifier: !0
                     });
@@ -6885,7 +6885,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             t._spacesFor = function(n) {
-                var s = {
+                let s = {
                     before: "",
                     after: ""
                 }
@@ -6897,12 +6897,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             t._stringFor = function(n, s, a) {
                 s === void 0 && (s = n),
                 a === void 0 && (a = sd);
-                var o = this._spacesFor(s);
+                let o = this._spacesFor(s);
                 return a(this.stringifyProperty(n), o)
             }
             ,
             t.offsetOf = function(n) {
-                var s = 1
+                let s = 1
                   , a = this._spacesFor("attribute");
                 if (s += a.before.length,
                 n === "namespace" || n === "ns")
@@ -6913,27 +6913,27 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     return s;
                 s += this.stringifyProperty("attribute").length,
                 s += a.after.length;
-                var o = this._spacesFor("operator");
+                let o = this._spacesFor("operator");
                 s += o.before.length;
-                var l = this.stringifyProperty("operator");
+                let l = this.stringifyProperty("operator");
                 if (n === "operator")
                     return l ? s : -1;
                 s += l.length,
                 s += o.after.length;
-                var c = this._spacesFor("value");
+                let c = this._spacesFor("value");
                 s += c.before.length;
-                var f = this.stringifyProperty("value");
+                let f = this.stringifyProperty("value");
                 if (n === "value")
                     return f ? s : -1;
                 s += f.length,
                 s += c.after.length;
-                var d = this._spacesFor("insensitive");
+                let d = this._spacesFor("insensitive");
                 return s += d.before.length,
                 n === "insensitive" && this.insensitive ? s : -1
             }
             ,
             t.toString = function() {
-                var n = this
+                let n = this
                   , s = [this.rawSpaceBefore, "["];
                 return s.push(this._stringFor("qualifiedAttribute", "attribute")),
                 this.operator && (this.value || this.value === "") && (s.push(this._stringFor("operator")),
@@ -6950,7 +6950,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             _S(e, [{
                 key: "quoted",
                 get: function() {
-                    var n = this.quoteMark;
+                    let n = this.quoteMark;
                     return n === "'" || n === '"'
                 },
                 set: function(n) {
@@ -6986,7 +6986,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 },
                 set: function(n) {
                     if (this._constructed) {
-                        var s = Ja(n)
+                        let s = Ja(n)
                           , a = s.deprecatedUsage
                           , o = s.unescaped
                           , l = s.quoteMark;
@@ -7025,7 +7025,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         jn.NO_QUOTE = null;
         jn.SINGLE_QUOTE = "'";
         jn.DOUBLE_QUOTE = '"';
-        var eo = (Ka = {
+        let eo = (Ka = {
             "'": {
                 quotes: "single",
                 wrap: !0
@@ -7044,12 +7044,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var io = x( (bi, ad) => {
+    let io = x( (bi, ad) => {
         u();
         "use strict";
         bi.__esModule = !0;
         bi.default = void 0;
-        var DS = $S(Nn())
+        let DS = $S(Nn())
           , qS = Se();
         function $S(r) {
             return r && r.__esModule ? r : {
@@ -7069,10 +7069,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             ro(r, e)
         }
-        var MS = function(r) {
+        let MS = function(r) {
             LS(e, r);
             function e(t) {
-                var i;
+                let i;
                 return i = r.call(this, t) || this,
                 i.type = qS.UNIVERSAL,
                 i.value = "*",
@@ -7084,12 +7084,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ad.exports = bi.default
     }
     );
-    var so = x( (wi, od) => {
+    let so = x( (wi, od) => {
         u();
         "use strict";
         wi.__esModule = !0;
         wi.default = void 0;
-        var NS = FS(dt())
+        let NS = FS(dt())
           , BS = Se();
         function FS(r) {
             return r && r.__esModule ? r : {
@@ -7109,10 +7109,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             no(r, e)
         }
-        var zS = function(r) {
+        let zS = function(r) {
             jS(e, r);
             function e(t) {
-                var i;
+                let i;
                 return i = r.call(this, t) || this,
                 i.type = BS.COMBINATOR,
                 i
@@ -7123,12 +7123,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         od.exports = wi.default
     }
     );
-    var oo = x( (vi, ld) => {
+    let oo = x( (vi, ld) => {
         u();
         "use strict";
         vi.__esModule = !0;
         vi.default = void 0;
-        var US = HS(dt())
+        let US = HS(dt())
           , VS = Se();
         function HS(r) {
             return r && r.__esModule ? r : {
@@ -7148,10 +7148,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             ao(r, e)
         }
-        var GS = function(r) {
+        let GS = function(r) {
             WS(e, r);
             function e(t) {
-                var i;
+                let i;
                 return i = r.call(this, t) || this,
                 i.type = VS.NESTING,
                 i.value = "&",
@@ -7163,7 +7163,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ld.exports = vi.default
     }
     );
-    var fd = x( (zn, ud) => {
+    let fd = x( (zn, ud) => {
         u();
         "use strict";
         zn.__esModule = !0;
@@ -7176,86 +7176,86 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ud.exports = zn.default
     }
     );
-    var lo = x(M => {
+    let lo = x(M => {
         u();
         "use strict";
         M.__esModule = !0;
         M.word = M.tilde = M.tab = M.str = M.space = M.slash = M.singleQuote = M.semicolon = M.plus = M.pipe = M.openSquare = M.openParenthesis = M.newline = M.greaterThan = M.feed = M.equals = M.doubleQuote = M.dollar = M.cr = M.comment = M.comma = M.combinator = M.colon = M.closeSquare = M.closeParenthesis = M.caret = M.bang = M.backslash = M.at = M.asterisk = M.ampersand = void 0;
-        var YS = 38;
+        let YS = 38;
         M.ampersand = YS;
-        var KS = 42;
+        let KS = 42;
         M.asterisk = KS;
-        var XS = 64;
+        let XS = 64;
         M.at = XS;
-        var ZS = 44;
+        let ZS = 44;
         M.comma = ZS;
-        var JS = 58;
+        let JS = 58;
         M.colon = JS;
-        var eA = 59;
+        let eA = 59;
         M.semicolon = eA;
-        var tA = 40;
+        let tA = 40;
         M.openParenthesis = tA;
-        var rA = 41;
+        let rA = 41;
         M.closeParenthesis = rA;
-        var iA = 91;
+        let iA = 91;
         M.openSquare = iA;
-        var nA = 93;
+        let nA = 93;
         M.closeSquare = nA;
-        var sA = 36;
+        let sA = 36;
         M.dollar = sA;
-        var aA = 126;
+        let aA = 126;
         M.tilde = aA;
-        var oA = 94;
+        let oA = 94;
         M.caret = oA;
-        var lA = 43;
+        let lA = 43;
         M.plus = lA;
-        var uA = 61;
+        let uA = 61;
         M.equals = uA;
-        var fA = 124;
+        let fA = 124;
         M.pipe = fA;
-        var cA = 62;
+        let cA = 62;
         M.greaterThan = cA;
-        var pA = 32;
+        let pA = 32;
         M.space = pA;
-        var cd = 39;
+        let cd = 39;
         M.singleQuote = cd;
-        var dA = 34;
+        let dA = 34;
         M.doubleQuote = dA;
-        var hA = 47;
+        let hA = 47;
         M.slash = hA;
-        var mA = 33;
+        let mA = 33;
         M.bang = mA;
-        var gA = 92;
+        let gA = 92;
         M.backslash = gA;
-        var yA = 13;
+        let yA = 13;
         M.cr = yA;
-        var bA = 12;
+        let bA = 12;
         M.feed = bA;
-        var wA = 10;
+        let wA = 10;
         M.newline = wA;
-        var vA = 9;
+        let vA = 9;
         M.tab = vA;
-        var xA = cd;
+        let xA = cd;
         M.str = xA;
-        var kA = -1;
+        let kA = -1;
         M.comment = kA;
-        var SA = -2;
+        let SA = -2;
         M.word = SA;
-        var AA = -3;
+        let AA = -3;
         M.combinator = AA
     }
     );
-    var hd = x(xi => {
+    let hd = x(xi => {
         u();
         "use strict";
         xi.__esModule = !0;
         xi.FIELDS = void 0;
         xi.default = PA;
-        var D = CA(lo()), nr, te;
+        let D = CA(lo()), nr, te;
         function pd(r) {
             if (typeof WeakMap != "function")
                 return null;
-            var e = new WeakMap
+            let e = new WeakMap
               , t = new WeakMap;
             return (pd = function(n) {
                 return n ? t : e
@@ -7269,21 +7269,21 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 return {
                     default: r
                 };
-            var t = pd(e);
+            let t = pd(e);
             if (t && t.has(r))
                 return t.get(r);
-            var i = {}
+            let i = {}
               , n = Object.defineProperty && Object.getOwnPropertyDescriptor;
-            for (var s in r)
+            for (let s in r)
                 if (s !== "default" && Object.prototype.hasOwnProperty.call(r, s)) {
-                    var a = n ? Object.getOwnPropertyDescriptor(r, s) : null;
+                    let a = n ? Object.getOwnPropertyDescriptor(r, s) : null;
                     a && (a.get || a.set) ? Object.defineProperty(i, s, a) : i[s] = r[s]
                 }
             return i.default = r,
             t && t.set(r, i),
             i
         }
-        var _A = (nr = {},
+        let _A = (nr = {},
         nr[D.tab] = !0,
         nr[D.newline] = !0,
         nr[D.cr] = !0,
@@ -7320,9 +7320,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           , dd = "0123456789abcdefABCDEF";
         for (Un = 0; Un < dd.length; Un++)
             uo[dd.charCodeAt(Un)] = !0;
-        var Un;
+        let Un;
         function OA(r, e) {
-            var t = e, i;
+            let t = e, i;
             do {
                 if (i = r.charCodeAt(t),
                 EA[i])
@@ -7332,11 +7332,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             return t - 1
         }
         function TA(r, e) {
-            var t = e
+            let t = e
               , i = r.charCodeAt(t + 1);
             if (!_A[i])
                 if (uo[i]) {
-                    var n = 0;
+                    let n = 0;
                     do
                         t++,
                         n++,
@@ -7347,7 +7347,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     t++;
             return t
         }
-        var RA = {
+        let RA = {
             TYPE: 0,
             START_LINE: 1,
             START_COL: 2,
@@ -7358,7 +7358,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         };
         xi.FIELDS = RA;
         function PA(r) {
-            var e = [], t = r.css.valueOf(), i = t, n = i.length, s = -1, a = 1, o = 0, l = 0, c, f, d, p, h, b, v, y, w, k, S, E, T;
+            let e = [], t = r.css.valueOf(), i = t, n = i.length, s = -1, a = 1, o = 0, l = 0, c, f, d, p, h, b, v, y, w, k, S, E, T;
             function B(N, R) {
                 if (r.safe)
                     t += R,
@@ -7471,16 +7471,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var kd = x( (ki, xd) => {
+    let kd = x( (ki, xd) => {
         u();
         "use strict";
         ki.__esModule = !0;
         ki.default = void 0;
-        var IA = je(Da()), fo = je($a()), DA = je(Na()), md = je(Fa()), qA = je(za()), $A = je(Ha()), co = je(Ga()), LA = je(Ya()), gd = Vn(to()), MA = je(io()), po = je(so()), NA = je(oo()), BA = je(fd()), O = Vn(hd()), q = Vn(lo()), FA = Vn(Se()), ue = ii(), Vt, ho;
+        let IA = je(Da()), fo = je($a()), DA = je(Na()), md = je(Fa()), qA = je(za()), $A = je(Ha()), co = je(Ga()), LA = je(Ya()), gd = Vn(to()), MA = je(io()), po = je(so()), NA = je(oo()), BA = je(fd()), O = Vn(hd()), q = Vn(lo()), FA = Vn(Se()), ue = ii(), Vt, ho;
         function yd(r) {
             if (typeof WeakMap != "function")
                 return null;
-            var e = new WeakMap
+            let e = new WeakMap
               , t = new WeakMap;
             return (yd = function(n) {
                 return n ? t : e
@@ -7494,14 +7494,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 return {
                     default: r
                 };
-            var t = yd(e);
+            let t = yd(e);
             if (t && t.has(r))
                 return t.get(r);
-            var i = {}
+            let i = {}
               , n = Object.defineProperty && Object.getOwnPropertyDescriptor;
-            for (var s in r)
+            for (let s in r)
                 if (s !== "default" && Object.prototype.hasOwnProperty.call(r, s)) {
-                    var a = n ? Object.getOwnPropertyDescriptor(r, s) : null;
+                    let a = n ? Object.getOwnPropertyDescriptor(r, s) : null;
                     a && (a.get || a.set) ? Object.defineProperty(i, s, a) : i[s] = r[s]
                 }
             return i.default = r,
@@ -7514,8 +7514,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
         }
         function bd(r, e) {
-            for (var t = 0; t < e.length; t++) {
-                var i = e[t];
+            for (let t = 0; t < e.length; t++) {
+                let i = e[t];
                 i.enumerable = i.enumerable || !1,
                 i.configurable = !0,
                 "value"in i && (i.writable = !0),
@@ -7530,7 +7530,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }),
             r
         }
-        var mo = (Vt = {},
+        let mo = (Vt = {},
         Vt[q.space] = !0,
         Vt[q.cr] = !0,
         Vt[q.feed] = !0,
@@ -7572,7 +7572,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 return Ht(r[O.FIELDS.START_LINE], r[O.FIELDS.START_COL], e[O.FIELDS.END_LINE], e[O.FIELDS.END_COL])
         }
         function ar(r, e) {
-            var t = r[e];
+            let t = r[e];
             if (typeof t == "string")
                 return t.indexOf("\\") !== -1 && ((0,
                 ue.ensureObject)(r, "raws"),
@@ -7582,17 +7582,17 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 r
         }
         function yo(r, e) {
-            for (var t = -1, i = []; (t = r.indexOf(e, t + 1)) !== -1; )
+            for (let t = -1, i = []; (t = r.indexOf(e, t + 1)) !== -1; )
                 i.push(t);
             return i
         }
         function UA() {
-            var r = Array.prototype.concat.apply([], arguments);
+            let r = Array.prototype.concat.apply([], arguments);
             return r.filter(function(e, t) {
                 return t === r.indexOf(e)
             })
         }
-        var VA = function() {
+        let VA = function() {
             function r(t, i) {
                 i === void 0 && (i = {}),
                 this.rule = t,
@@ -7608,12 +7608,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     error: this._errorGenerator(),
                     safe: this.options.safe
                 });
-                var n = go(this.tokens[0], this.tokens[this.tokens.length - 1]);
+                let n = go(this.tokens[0], this.tokens[this.tokens.length - 1]);
                 this.root = new IA.default({
                     source: n
                 }),
                 this.root.errorGenerator = this._errorGenerator();
-                var s = new fo.default({
+                let s = new fo.default({
                     source: {
                         start: {
                             line: 1,
@@ -7626,31 +7626,31 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 this.current = s,
                 this.loop()
             }
-            var e = r.prototype;
+            let e = r.prototype;
             return e._errorGenerator = function() {
-                var i = this;
+                let i = this;
                 return function(n, s) {
                     return typeof i.rule == "string" ? new Error(n) : i.rule.error(n, s)
                 }
             }
             ,
             e.attribute = function() {
-                var i = []
+                let i = []
                   , n = this.currToken;
                 for (this.position++; this.position < this.tokens.length && this.currToken[O.FIELDS.TYPE] !== q.closeSquare; )
                     i.push(this.currToken),
                     this.position++;
                 if (this.currToken[O.FIELDS.TYPE] !== q.closeSquare)
                     return this.expected("closing square bracket", this.currToken[O.FIELDS.START_POS]);
-                var s = i.length
+                let s = i.length
                   , a = {
                     source: Ht(n[1], n[2], this.currToken[3], this.currToken[4]),
                     sourceIndex: n[O.FIELDS.START_POS]
                 };
                 if (s === 1 && !~[q.word].indexOf(i[0][O.FIELDS.TYPE]))
                     return this.expected("attribute", i[0][O.FIELDS.START_POS]);
-                for (var o = 0, l = "", c = "", f = null, d = !1; o < s; ) {
-                    var p = i[o]
+                for (let o = 0, l = "", c = "", f = null, d = !1; o < s; ) {
+                    let p = i[o]
                       , h = this.content(p)
                       , b = i[o + 1];
                     switch (p[O.FIELDS.TYPE]) {
@@ -7661,9 +7661,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         if (f) {
                             (0,
                             ue.ensureObject)(a, "spaces", f);
-                            var v = a.spaces[f].after || "";
+                            let v = a.spaces[f].after || "";
                             a.spaces[f].after = v + h;
-                            var y = (0,
+                            let y = (0,
                             ue.getProp)(a, "raws", "spaces", f, "after") || null;
                             y && (a.raws.spaces[f].after = y + h)
                         } else
@@ -7684,7 +7684,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                             a.raws.spaces.attribute.before = l,
                             c = ""),
                             a.namespace = (a.namespace || "") + h;
-                            var w = (0,
+                            let w = (0,
                             ue.getProp)(a, "raws", "namespace") || null;
                             w && (a.raws.namespace += h),
                             f = "namespace"
@@ -7693,7 +7693,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         break;
                     case q.dollar:
                         if (f === "value") {
-                            var k = (0,
+                            let k = (0,
                             ue.getProp)(a, "raws", "value");
                             a.value += "$",
                             k && (a.raws.value = k + "$");
@@ -7729,12 +7729,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                             a.raws.spaces.attribute.before = c,
                             c = ""),
                             a.attribute = (a.attribute || "") + h;
-                            var S = (0,
+                            let S = (0,
                             ue.getProp)(a, "raws", "attribute") || null;
                             S && (a.raws.attribute += h),
                             f = "attribute"
                         } else if (!a.value && a.value !== "" || f === "value" && !(d || a.quoteMark)) {
-                            var E = (0,
+                            let E = (0,
                             ue.unesc)(h)
                               , T = (0,
                             ue.getProp)(a, "raws", "value") || ""
@@ -7746,7 +7746,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                             a.raws.value = (T || B) + h),
                             f = "value"
                         } else {
-                            var N = h === "i" || h === "I";
+                            let N = h === "i" || h === "I";
                             (a.value || a.value === "") && (a.quoteMark || d) ? (a.insensitive = N,
                             (!N || h === "I") && ((0,
                             ue.ensureObject)(a, "raws"),
@@ -7770,7 +7770,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                             return this.error("Expected an attribute followed by an operator preceding the string.", {
                                 index: p[O.FIELDS.START_POS]
                             });
-                        var R = (0,
+                        let R = (0,
                         gd.unescapeValue)(h)
                           , F = R.unescaped
                           , Y = R.quoteMark;
@@ -7796,7 +7796,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     case q.comment:
                         if (f)
                             if (d || b && b[O.FIELDS.TYPE] === q.space || f === "insensitive") {
-                                var _ = (0,
+                                let _ = (0,
                                 ue.getProp)(a, "spaces", f, "after") || ""
                                   , Q = (0,
                                 ue.getProp)(a, "raws", "spaces", f, "after") || _;
@@ -7804,7 +7804,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                                 ue.ensureObject)(a, "raws", "spaces", f),
                                 a.raws.spaces[f].after = Q + h
                             } else {
-                                var U = a[f] || ""
+                                let U = a[f] || ""
                                   , le = (0,
                                 ue.getProp)(a, "raws", f) || U;
                                 (0,
@@ -7829,7 +7829,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             e.parseWhitespaceEquivalentTokens = function(i) {
                 i < 0 && (i = this.tokens.length);
-                var n = this.position
+                let n = this.position
                   , s = []
                   , a = ""
                   , o = void 0;
@@ -7837,7 +7837,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     if (mo[this.currToken[O.FIELDS.TYPE]])
                         this.options.lossy || (a += this.content());
                     else if (this.currToken[O.FIELDS.TYPE] === q.comment) {
-                        var l = {};
+                        let l = {};
                         a && (l.before = a,
                         a = ""),
                         o = new md.default({
@@ -7853,7 +7853,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     if (o)
                         o.spaces.after = a;
                     else if (!this.options.lossy) {
-                        var c = this.tokens[n]
+                        let c = this.tokens[n]
                           , f = this.tokens[this.position - 1];
                         s.push(new co.default({
                             value: "",
@@ -7870,18 +7870,18 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.convertWhitespaceNodesToSpace = function(i, n) {
-                var s = this;
+                let s = this;
                 n === void 0 && (n = !1);
-                var a = ""
+                let a = ""
                   , o = "";
                 i.forEach(function(c) {
-                    var f = s.lossySpace(c.spaces.before, n)
+                    let f = s.lossySpace(c.spaces.before, n)
                       , d = s.lossySpace(c.rawSpaceBefore, n);
                     a += f + s.lossySpace(c.spaces.after, n && f.length === 0),
                     o += f + c.value + s.lossySpace(c.rawSpaceAfter, n && d.length === 0)
                 }),
                 o === a && (o = void 0);
-                var l = {
+                let l = {
                     space: a,
                     rawSpace: o
                 };
@@ -7895,12 +7895,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             e.namedCombinator = function() {
                 if (this.isNamedCombinator()) {
-                    var i = this.content(this.tokens[this.position + 1])
+                    let i = this.content(this.tokens[this.position + 1])
                       , n = (0,
                     ue.unesc)(i).toLowerCase()
                       , s = {};
                     n !== i && (s.value = "/" + i + "/");
-                    var a = new po.default({
+                    let a = new po.default({
                         value: "/" + n + "/",
                         source: Ht(this.currToken[O.FIELDS.START_LINE], this.currToken[O.FIELDS.START_COL], this.tokens[this.position + 2][O.FIELDS.END_LINE], this.tokens[this.position + 2][O.FIELDS.END_COL]),
                         sourceIndex: this.currToken[O.FIELDS.START_POS],
@@ -7913,16 +7913,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.combinator = function() {
-                var i = this;
+                let i = this;
                 if (this.content() === "|")
                     return this.namespace();
-                var n = this.locateNextMeaningfulToken(this.position);
+                let n = this.locateNextMeaningfulToken(this.position);
                 if (n < 0 || this.tokens[n][O.FIELDS.TYPE] === q.comma || this.tokens[n][O.FIELDS.TYPE] === q.closeParenthesis) {
-                    var s = this.parseWhitespaceEquivalentTokens(n);
+                    let s = this.parseWhitespaceEquivalentTokens(n);
                     if (s.length > 0) {
-                        var a = this.current.last;
+                        let a = this.current.last;
                         if (a) {
-                            var o = this.convertWhitespaceNodesToSpace(s)
+                            let o = this.convertWhitespaceNodesToSpace(s)
                               , l = o.space
                               , c = o.rawSpace;
                             c !== void 0 && (a.rawSpaceAfter += c),
@@ -7934,10 +7934,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     }
                     return
                 }
-                var f = this.currToken
+                let f = this.currToken
                   , d = void 0;
                 n > this.position && (d = this.parseWhitespaceEquivalentTokens(n));
-                var p;
+                let p;
                 if (this.isNamedCombinator() ? p = this.namedCombinator() : this.currToken[O.FIELDS.TYPE] === q.combinator ? (p = new po.default({
                     value: this.content(),
                     source: sr(this.currToken),
@@ -7946,18 +7946,18 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 this.position++) : mo[this.currToken[O.FIELDS.TYPE]] || d || this.unexpected(),
                 p) {
                     if (d) {
-                        var h = this.convertWhitespaceNodesToSpace(d)
+                        let h = this.convertWhitespaceNodesToSpace(d)
                           , b = h.space
                           , v = h.rawSpace;
                         p.spaces.before = b,
                         p.rawSpaceBefore = v
                     }
                 } else {
-                    var y = this.convertWhitespaceNodesToSpace(d, !0)
+                    let y = this.convertWhitespaceNodesToSpace(d, !0)
                       , w = y.space
                       , k = y.rawSpace;
                     k || (k = w);
-                    var S = {}
+                    let S = {}
                       , E = {
                         spaces: {}
                     };
@@ -7984,7 +7984,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     return
                 }
                 this.current._inferEndPosition();
-                var i = new fo.default({
+                let i = new fo.default({
                     source: {
                         start: wd(this.tokens[this.position + 1])
                     },
@@ -7996,7 +7996,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.comment = function() {
-                var i = this.currToken;
+                let i = this.currToken;
                 this.newNode(new md.default({
                     value: this.content(),
                     source: sr(i),
@@ -8032,7 +8032,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.namespace = function() {
-                var i = this.prevToken && this.content(this.prevToken) || !0;
+                let i = this.prevToken && this.content(this.prevToken) || !0;
                 if (this.nextToken[O.FIELDS.TYPE] === q.word)
                     return this.position++,
                     this.word(i);
@@ -8044,13 +8044,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             e.nesting = function() {
                 if (this.nextToken) {
-                    var i = this.content(this.nextToken);
+                    let i = this.content(this.nextToken);
                     if (i === "|") {
                         this.position++;
                         return
                     }
                 }
-                var n = this.currToken;
+                let n = this.currToken;
                 this.newNode(new NA.default({
                     value: this.content(),
                     source: sr(n),
@@ -8060,11 +8060,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.parentheses = function() {
-                var i = this.current.last
+                let i = this.current.last
                   , n = 1;
                 if (this.position++,
                 i && i.type === FA.PSEUDO) {
-                    var s = new fo.default({
+                    let s = new fo.default({
                         source: {
                             start: wd(this.tokens[this.position])
                         },
@@ -8080,7 +8080,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         this.position++);
                     this.current = a
                 } else {
-                    for (var o = this.currToken, l = "(", c; this.position < this.tokens.length && n; )
+                    for (let o = this.currToken, l = "(", c; this.position < this.tokens.length && n; )
                         this.currToken[O.FIELDS.TYPE] === q.openParenthesis && n++,
                         this.currToken[O.FIELDS.TYPE] === q.closeParenthesis && n--,
                         c = this.currToken,
@@ -8097,7 +8097,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.pseudo = function() {
-                for (var i = this, n = "", s = this.currToken; this.currToken && this.currToken[O.FIELDS.TYPE] === q.colon; )
+                for (let i = this, n = "", s = this.currToken; this.currToken && this.currToken[O.FIELDS.TYPE] === q.colon; )
                     n += this.content(),
                     this.position++;
                 if (!this.currToken)
@@ -8119,7 +8119,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.space = function() {
-                var i = this.content();
+                let i = this.content();
                 this.position === 0 || this.prevToken[O.FIELDS.TYPE] === q.comma || this.prevToken[O.FIELDS.TYPE] === q.openParenthesis || this.current.nodes.every(function(n) {
                     return n.type === "comment"
                 }) ? (this.spaces = this.optionalSpace(i),
@@ -8128,7 +8128,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.string = function() {
-                var i = this.currToken;
+                let i = this.currToken;
                 this.newNode(new co.default({
                     value: this.content(),
                     source: sr(i),
@@ -8138,11 +8138,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.universal = function(i) {
-                var n = this.nextToken;
+                let n = this.nextToken;
                 if (n && this.content(n) === "|")
                     return this.position++,
                     this.namespace();
-                var s = this.currToken;
+                let s = this.currToken;
                 this.newNode(new MA.default({
                     value: this.content(),
                     source: sr(s),
@@ -8152,19 +8152,19 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.splitWord = function(i, n) {
-                for (var s = this, a = this.nextToken, o = this.content(); a && ~[q.dollar, q.caret, q.equals, q.word].indexOf(a[O.FIELDS.TYPE]); ) {
+                for (let s = this, a = this.nextToken, o = this.content(); a && ~[q.dollar, q.caret, q.equals, q.word].indexOf(a[O.FIELDS.TYPE]); ) {
                     this.position++;
-                    var l = this.content();
+                    let l = this.content();
                     if (o += l,
                     l.lastIndexOf("\\") === l.length - 1) {
-                        var c = this.nextToken;
+                        let c = this.nextToken;
                         c && c[O.FIELDS.TYPE] === q.space && (o += this.requiredSpace(this.content(c)),
                         this.position++)
                     }
                     a = this.nextToken
                 }
-                var f = yo(o, ".").filter(function(b) {
-                    var v = o[b - 1] === "\\"
+                let f = yo(o, ".").filter(function(b) {
+                    let v = o[b - 1] === "\\"
                       , y = /^\d+\.\d+%$/.test(o);
                     return !v && !y
                 })
@@ -8175,30 +8175,30 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 p.length && (d = d.filter(function(b) {
                     return !~p.indexOf(b)
                 }));
-                var h = (0,
+                let h = (0,
                 BA.default)(UA([0].concat(f, d)));
                 h.forEach(function(b, v) {
-                    var y = h[v + 1] || o.length
+                    let y = h[v + 1] || o.length
                       , w = o.slice(b, y);
                     if (v === 0 && n)
                         return n.call(s, w, h.length);
-                    var k, S = s.currToken, E = S[O.FIELDS.START_POS] + h[v], T = Ht(S[1], S[2] + b, S[3], S[2] + (y - 1));
+                    let k, S = s.currToken, E = S[O.FIELDS.START_POS] + h[v], T = Ht(S[1], S[2] + b, S[3], S[2] + (y - 1));
                     if (~f.indexOf(b)) {
-                        var B = {
+                        let B = {
                             value: w.slice(1),
                             source: T,
                             sourceIndex: E
                         };
                         k = new DA.default(ar(B, "value"))
                     } else if (~d.indexOf(b)) {
-                        var N = {
+                        let N = {
                             value: w.slice(1),
                             source: T,
                             sourceIndex: E
                         };
                         k = new qA.default(ar(N, "value"))
                     } else {
-                        var R = {
+                        let R = {
                             value: w,
                             source: T,
                             sourceIndex: E
@@ -8213,7 +8213,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.word = function(i) {
-                var n = this.nextToken;
+                let n = this.nextToken;
                 return n && this.content(n) === "|" ? (this.position++,
                 this.namespace()) : this.splitWord(i)
             }
@@ -8278,10 +8278,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             e.expected = function(i, n, s) {
                 if (Array.isArray(i)) {
-                    var a = i.pop();
+                    let a = i.pop();
                     i = i.join(", ") + " or " + a
                 }
-                var o = /^[aeiou]/.test(i[0]) ? "an" : "a";
+                let o = /^[aeiou]/.test(i[0]) ? "an" : "a";
                 return s ? this.error("Expected " + o + " " + i + ', found "' + s + '" instead.', {
                     index: n
                 }) : this.error("Expected " + o + " " + i + ".", {
@@ -8302,7 +8302,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.parseParenthesisToken = function(i) {
-                var n = this.content(i);
+                let n = this.content(i);
                 return i[O.FIELDS.TYPE] === q.space ? this.requiredSpace(n) : n
             }
             ,
@@ -8323,7 +8323,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             e.locateNextMeaningfulToken = function(i) {
                 i === void 0 && (i = this.position + 1);
-                for (var n = i; n < this.tokens.length; )
+                for (let n = i; n < this.tokens.length; )
                     if (zA[this.tokens[n][O.FIELDS.TYPE]]) {
                         n++;
                         continue
@@ -8354,40 +8354,40 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         xd.exports = ki.default
     }
     );
-    var Ad = x( (Si, Sd) => {
+    let Ad = x( (Si, Sd) => {
         u();
         "use strict";
         Si.__esModule = !0;
         Si.default = void 0;
-        var HA = WA(kd());
+        let HA = WA(kd());
         function WA(r) {
             return r && r.__esModule ? r : {
                 default: r
             }
         }
-        var GA = function() {
+        let GA = function() {
             function r(t, i) {
                 this.func = t || function() {}
                 ,
                 this.funcRes = null,
                 this.options = i
             }
-            var e = r.prototype;
+            let e = r.prototype;
             return e._shouldUpdateSelector = function(i, n) {
                 n === void 0 && (n = {});
-                var s = Object.assign({}, this.options, n);
+                let s = Object.assign({}, this.options, n);
                 return s.updateSelector === !1 ? !1 : typeof i != "string"
             }
             ,
             e._isLossy = function(i) {
                 i === void 0 && (i = {});
-                var n = Object.assign({}, this.options, i);
+                let n = Object.assign({}, this.options, i);
                 return n.lossless === !1
             }
             ,
             e._root = function(i, n) {
                 n === void 0 && (n = {});
-                var s = new HA.default(i,this._parseOptions(n));
+                let s = new HA.default(i,this._parseOptions(n));
                 return s.root
             }
             ,
@@ -8398,13 +8398,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e._run = function(i, n) {
-                var s = this;
+                let s = this;
                 return n === void 0 && (n = {}),
                 new Promise(function(a, o) {
                     try {
-                        var l = s._root(i, n);
+                        let l = s._root(i, n);
                         Promise.resolve(s.func(l)).then(function(c) {
-                            var f = void 0;
+                            let f = void 0;
                             return s._shouldUpdateSelector(i, n) && (f = l.toString(),
                             i.selector = f),
                             {
@@ -8423,11 +8423,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             e._runSync = function(i, n) {
                 n === void 0 && (n = {});
-                var s = this._root(i, n)
+                let s = this._root(i, n)
                   , a = this.func(s);
                 if (a && typeof a.then == "function")
                     throw new Error("Selector processor returned a promise to a synchronous call.");
-                var o = void 0;
+                let o = void 0;
                 return n.updateSelector && typeof i != "string" && (o = s.toString(),
                 i.selector = o),
                 {
@@ -8464,7 +8464,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             ,
             e.processSync = function(i, n) {
-                var s = this._runSync(i, n);
+                let s = this._runSync(i, n);
                 return s.string || s.root.toString()
             }
             ,
@@ -8474,12 +8474,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Sd.exports = Si.default
     }
     );
-    var Cd = x(ne => {
+    let Cd = x(ne => {
         u();
         "use strict";
         ne.__esModule = !0;
         ne.universal = ne.tag = ne.string = ne.selector = ne.root = ne.pseudo = ne.nesting = ne.id = ne.comment = ne.combinator = ne.className = ne.attribute = void 0;
-        var QA = ze(to())
+        let QA = ze(to())
           , YA = ze(Na())
           , KA = ze(so())
           , XA = ze(Fa())
@@ -8496,57 +8496,57 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 default: r
             }
         }
-        var aC = function(e) {
+        let aC = function(e) {
             return new QA.default(e)
         };
         ne.attribute = aC;
-        var oC = function(e) {
+        let oC = function(e) {
             return new YA.default(e)
         };
         ne.className = oC;
-        var lC = function(e) {
+        let lC = function(e) {
             return new KA.default(e)
         };
         ne.combinator = lC;
-        var uC = function(e) {
+        let uC = function(e) {
             return new XA.default(e)
         };
         ne.comment = uC;
-        var fC = function(e) {
+        let fC = function(e) {
             return new ZA.default(e)
         };
         ne.id = fC;
-        var cC = function(e) {
+        let cC = function(e) {
             return new JA.default(e)
         };
         ne.nesting = cC;
-        var pC = function(e) {
+        let pC = function(e) {
             return new eC.default(e)
         };
         ne.pseudo = pC;
-        var dC = function(e) {
+        let dC = function(e) {
             return new tC.default(e)
         };
         ne.root = dC;
-        var hC = function(e) {
+        let hC = function(e) {
             return new rC.default(e)
         };
         ne.selector = hC;
-        var mC = function(e) {
+        let mC = function(e) {
             return new iC.default(e)
         };
         ne.string = mC;
-        var gC = function(e) {
+        let gC = function(e) {
             return new nC.default(e)
         };
         ne.tag = gC;
-        var yC = function(e) {
+        let yC = function(e) {
             return new sC.default(e)
         };
         ne.universal = yC
     }
     );
-    var Td = x(Z => {
+    let Td = x(Z => {
         u();
         "use strict";
         Z.__esModule = !0;
@@ -8560,7 +8560,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Z.isPseudoClass = OC;
         Z.isPseudoElement = Od;
         Z.isUniversal = Z.isTag = Z.isString = Z.isSelector = Z.isRoot = void 0;
-        var fe = Se(), Oe, bC = (Oe = {},
+        let fe = Se(), Oe, bC = (Oe = {},
         Oe[fe.ATTRIBUTE] = !0,
         Oe[fe.CLASS] = !0,
         Oe[fe.COMBINATOR] = !0,
@@ -8580,29 +8580,29 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         function Ue(r, e) {
             return bo(e) && e.type === r
         }
-        var _d = Ue.bind(null, fe.ATTRIBUTE);
+        let _d = Ue.bind(null, fe.ATTRIBUTE);
         Z.isAttribute = _d;
-        var wC = Ue.bind(null, fe.CLASS);
+        let wC = Ue.bind(null, fe.CLASS);
         Z.isClassName = wC;
-        var vC = Ue.bind(null, fe.COMBINATOR);
+        let vC = Ue.bind(null, fe.COMBINATOR);
         Z.isCombinator = vC;
-        var xC = Ue.bind(null, fe.COMMENT);
+        let xC = Ue.bind(null, fe.COMMENT);
         Z.isComment = xC;
-        var kC = Ue.bind(null, fe.ID);
+        let kC = Ue.bind(null, fe.ID);
         Z.isIdentifier = kC;
-        var SC = Ue.bind(null, fe.NESTING);
+        let SC = Ue.bind(null, fe.NESTING);
         Z.isNesting = SC;
-        var wo = Ue.bind(null, fe.PSEUDO);
+        let wo = Ue.bind(null, fe.PSEUDO);
         Z.isPseudo = wo;
-        var AC = Ue.bind(null, fe.ROOT);
+        let AC = Ue.bind(null, fe.ROOT);
         Z.isRoot = AC;
-        var CC = Ue.bind(null, fe.SELECTOR);
+        let CC = Ue.bind(null, fe.SELECTOR);
         Z.isSelector = CC;
-        var _C = Ue.bind(null, fe.STRING);
+        let _C = Ue.bind(null, fe.STRING);
         Z.isString = _C;
-        var Ed = Ue.bind(null, fe.TAG);
+        let Ed = Ue.bind(null, fe.TAG);
         Z.isTag = Ed;
-        var EC = Ue.bind(null, fe.UNIVERSAL);
+        let EC = Ue.bind(null, fe.UNIVERSAL);
         Z.isUniversal = EC;
         function Od(r) {
             return wo(r) && r.value && (r.value.startsWith("::") || r.value.toLowerCase() === ":before" || r.value.toLowerCase() === ":after" || r.value.toLowerCase() === ":first-letter" || r.value.toLowerCase() === ":first-line")
@@ -8618,35 +8618,35 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Rd = x(Ke => {
+    let Rd = x(Ke => {
         u();
         "use strict";
         Ke.__esModule = !0;
-        var vo = Se();
+        let vo = Se();
         Object.keys(vo).forEach(function(r) {
             r === "default" || r === "__esModule" || r in Ke && Ke[r] === vo[r] || (Ke[r] = vo[r])
         });
-        var xo = Cd();
+        let xo = Cd();
         Object.keys(xo).forEach(function(r) {
             r === "default" || r === "__esModule" || r in Ke && Ke[r] === xo[r] || (Ke[r] = xo[r])
         });
-        var ko = Td();
+        let ko = Td();
         Object.keys(ko).forEach(function(r) {
             r === "default" || r === "__esModule" || r in Ke && Ke[r] === ko[r] || (Ke[r] = ko[r])
         })
     }
     );
-    var it = x( (Ai, Id) => {
+    let it = x( (Ai, Id) => {
         u();
         "use strict";
         Ai.__esModule = !0;
         Ai.default = void 0;
-        var PC = qC(Ad())
+        let PC = qC(Ad())
           , IC = DC(Rd());
         function Pd(r) {
             if (typeof WeakMap != "function")
                 return null;
-            var e = new WeakMap
+            let e = new WeakMap
               , t = new WeakMap;
             return (Pd = function(n) {
                 return n ? t : e
@@ -8660,14 +8660,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 return {
                     default: r
                 };
-            var t = Pd(e);
+            let t = Pd(e);
             if (t && t.has(r))
                 return t.get(r);
-            var i = {}
+            let i = {}
               , n = Object.defineProperty && Object.getOwnPropertyDescriptor;
-            for (var s in r)
+            for (let s in r)
                 if (s !== "default" && Object.prototype.hasOwnProperty.call(r, s)) {
-                    var a = n ? Object.getOwnPropertyDescriptor(r, s) : null;
+                    let a = n ? Object.getOwnPropertyDescriptor(r, s) : null;
                     a && (a.get || a.set) ? Object.defineProperty(i, s, a) : i[s] = r[s]
                 }
             return i.default = r,
@@ -8679,12 +8679,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 default: r
             }
         }
-        var So = function(e) {
+        let So = function(e) {
             return new PC.default(e)
         };
         Object.assign(So, IC);
         delete So.__esModule;
-        var $C = So;
+        let $C = So;
         Ai.default = $C;
         Id.exports = Ai.default
     }
@@ -8704,15 +8704,15 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         e) : (e, t={}) => (typeof e == "function" && (e = e(t)),
         e)
     }
-    var Ci = P( () => {
+    let Ci = P( () => {
         u();
         Ot();
         Kt()
     }
     );
-    var Bd = x( (MI, Oo) => {
+    let Bd = x( (MI, Oo) => {
         u();
-        var {AtRule: LC, Rule: Dd} = $e()
+        let {AtRule: LC, Rule: Dd} = $e()
           , qd = it();
         function Ao(r, e) {
             let t;
@@ -8881,7 +8881,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             r.remove()
         }
-        var _o = Symbol("rootRuleMergeSel")
+        let _o = Symbol("rootRuleMergeSel")
           , Nd = Symbol("rootRuleEscapes");
         function jC(r) {
             let {params: e} = r
@@ -8899,7 +8899,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             r[Nd] = t,
             r[_o] = t ? !t("all") : n === "noop"
         }
-        var Eo = Symbol("hasRootRule");
+        let Eo = Symbol("hasRootRule");
         Oo.exports = (r={}) => {
             let e = Md(["media", "supports", "layer", "container", "starting-style"], r.bubble)
               , t = MC(e)
@@ -8953,19 +8953,19 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Oo.exports.postcss = !0
     }
     );
-    var Ud = x( (NI, zd) => {
+    let Ud = x( (NI, zd) => {
         u();
         "use strict";
-        var Fd = /-(\w|$)/g
+        let Fd = /-(\w|$)/g
           , jd = (r, e) => e.toUpperCase()
           , zC = r => (r = r.toLowerCase(),
         r === "float" ? "cssFloat" : r.startsWith("-ms-") ? r.substr(1).replace(Fd, jd) : r.replace(Fd, jd));
         zd.exports = zC
     }
     );
-    var Po = x( (BI, Vd) => {
+    let Po = x( (BI, Vd) => {
         u();
-        var UC = Ud()
+        let UC = Ud()
           , VC = {
             boxFlex: !0,
             boxFlexGroup: !0,
@@ -9021,9 +9021,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Vd.exports = Ro
     }
     );
-    var Wn = x( (FI, Qd) => {
+    let Wn = x( (FI, Qd) => {
         u();
-        var _i = $e()
+        let _i = $e()
           , Hd = /\s*!important\s*$/i
           , HC = {
             "box-flex": !0,
@@ -9104,9 +9104,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Do = x( (jI, Yd) => {
+    let Do = x( (jI, Yd) => {
         u();
-        var GC = Po();
+        let GC = Po();
         Yd.exports = function(e) {
             return console && console.warn && e.warnings().forEach(t => {
                 let i = t.plugin || "PostCSS";
@@ -9117,9 +9117,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Xd = x( (zI, Kd) => {
+    let Xd = x( (zI, Kd) => {
         u();
-        var QC = $e()
+        let QC = $e()
           , YC = Do()
           , KC = Wn();
         Kd.exports = function(e) {
@@ -9134,9 +9134,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Jd = x( (UI, Zd) => {
+    let Jd = x( (UI, Zd) => {
         u();
-        var XC = $e()
+        let XC = $e()
           , ZC = Do()
           , JC = Wn();
         Zd.exports = function(r) {
@@ -9151,9 +9151,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var th = x( (VI, eh) => {
+    let th = x( (VI, eh) => {
         u();
-        var e_ = Po()
+        let e_ = Po()
           , t_ = Wn()
           , r_ = Xd()
           , i_ = Jd();
@@ -9165,7 +9165,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var or, rh, HI, WI, GI, QI, ih = P( () => {
+    let or, rh, HI, WI, GI, QI, ih = P( () => {
         u();
         or = pe(th()),
         rh = or.default,
@@ -9183,7 +9183,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             parser: rh
         }).root.nodes) : lr([r])
     }
-    var nh, qo = P( () => {
+    let nh, qo = P( () => {
         u();
         Ot();
         nh = pe(Bd());
@@ -9203,7 +9203,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ),
         typeof e == "string" ? i.toString() : i
     }
-    var sh, Gn = P( () => {
+    let sh, Gn = P( () => {
         u();
         sh = pe(it())
     }
@@ -9213,7 +9213,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         return e.value = r,
         jt(e?.raws?.value ?? e.value)
     }
-    var ah, fr = P( () => {
+    let ah, fr = P( () => {
         u();
         ah = pe(it());
         Zi()
@@ -9228,7 +9228,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function Ei(r, e) {
         return e === "DEFAULT" ? r : e === "-" || e === "-DEFAULT" ? `-${r}` : e.startsWith("-") ? `-${r}${e}` : e.startsWith("/") ? `${r}${e}` : `${r}-${e}`
     }
-    var Lo = P( () => {
+    let Lo = P( () => {
         u();
         fr();
         Zi()
@@ -9252,7 +9252,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
         }
     }
-    var oh = P( () => {
+    let oh = P( () => {
         u();
         Ci()
     }
@@ -9265,7 +9265,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
         ).join(", ")
     }
-    var Yn = P( () => {
+    let Yn = P( () => {
         u()
     }
     );
@@ -9292,7 +9292,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
         )
     }
-    var n_, s_, a_, o_, l_, u_, f_, c_, lh, p_, uh = P( () => {
+    let n_, s_, a_, o_, l_, u_, f_, c_, lh, p_, uh = P( () => {
         u();
         n_ = new Set(["normal", "reverse", "alternate", "alternate-reverse"]),
         s_ = new Set(["running", "paused"]),
@@ -9306,7 +9306,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         p_ = /^(\d+)$/
     }
     );
-    var fh, xe, ch = P( () => {
+    let fh, xe, ch = P( () => {
         u();
         fh = r => Object.assign({}, ...Object.entries(r ?? {}).flatMap( ([e,t]) => typeof t == "object" ? Object.entries(fh(t)).map( ([i,n]) => ({
             [e + (i === "DEFAULT" ? "" : `-${i}`)]: n
@@ -9316,7 +9316,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         xe = fh
     }
     );
-    var dh, ph = P( () => {
+    let dh, ph = P( () => {
         dh = "3.4.17"
     }
     );
@@ -9406,7 +9406,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             raw: i
         }
     }
-    var Zn = P( () => {
+    let Zn = P( () => {
         u()
     }
     );
@@ -9417,15 +9417,15 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 return
             }
             for (let i of e)
-                t.value.includes(`/ var(${i})`) ? t.value = t.value.replace(`/ var(${i})`, "") : t.value.includes(`/ var(${i}, 1)`) && (t.value = t.value.replace(`/ var(${i}, 1)`, ""))
+                t.value.includes(`/ let(${i})`) ? t.value = t.value.replace(`/ let(${i})`, "") : t.value.includes(`/ let(${i}, 1)`) && (t.value = t.value.replace(`/ let(${i}, 1)`, ""))
         }
         )
     }
-    var gh = P( () => {
+    let gh = P( () => {
         u()
     }
     );
-    var se, Xe, nt, ge, yh, bh = P( () => {
+    let se, Xe, nt, ge, yh, bh = P( () => {
         u();
         ft();
         et();
@@ -9448,11 +9448,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Br();
         Oi();
         se = {
-            childVariant: ({addVariant: r}) => {
+            childletiant: ({addletiant: r}) => {
                 r("*", "& > *")
             }
             ,
-            pseudoElementVariants: ({addVariant: r}) => {
+            pseudoElementletiants: ({addletiant: r}) => {
                 r("first-letter", "&::first-letter"),
                 r("first-line", "&::first-line"),
                 r("marker", [ ({container: e}) => (Jn(e, ["--tw-text-opacity"]),
@@ -9470,7 +9470,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     ),
                     i || t.prepend(ee.decl({
                         prop: "content",
-                        value: "var(--tw-content)"
+                        value: "let(--tw-content)"
                     }))
                 }
                 ),
@@ -9483,14 +9483,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     ),
                     i || t.prepend(ee.decl({
                         prop: "content",
-                        value: "var(--tw-content)"
+                        value: "let(--tw-content)"
                     }))
                 }
                 ),
                 "&::after"))
             }
             ,
-            pseudoClassVariants: ({addVariant: r, matchVariant: e, config: t, prefix: i}) => {
+            pseudoClassletiants: ({addletiant: r, matchletiant: e, config: t, prefix: i}) => {
                 let n = [["first", "&:first-child"], ["last", "&:last-child"], ["only", "&:only-child"], ["odd", "&:nth-child(odd)"], ["even", "&:nth-child(even)"], "first-of-type", "last-of-type", "only-of-type", ["visited", ({container: a}) => (Jn(a, ["--tw-text-opacity", "--tw-border-opacity", "--tw-bg-opacity"]),
                 "&:visited")], "target", ["open", "&[open]"], "default", "checked", "indeterminate", "placeholder-shown", "autofill", "optional", "required", "valid", "invalid", "in-range", "out-of-range", "read-only", "empty", "focus-within", ["hover", we(t(), "hoverOnlyWhenSupported") ? "@media (hover: hover) and (pointer: fine) { &:hover }" : "&:hover"], "focus", "focus-visible", "active", "enabled", "disabled"].map(a => Array.isArray(a) ? a : [a, `&:${a}`]);
                 for (let[a,o] of n)
@@ -9522,38 +9522,38 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     })
             }
             ,
-            directionVariants: ({addVariant: r}) => {
+            directionletiants: ({addletiant: r}) => {
                 r("ltr", '&:where([dir="ltr"], [dir="ltr"] *)'),
                 r("rtl", '&:where([dir="rtl"], [dir="rtl"] *)')
             }
             ,
-            reducedMotionVariants: ({addVariant: r}) => {
+            reducedMotionletiants: ({addletiant: r}) => {
                 r("motion-safe", "@media (prefers-reduced-motion: no-preference)"),
                 r("motion-reduce", "@media (prefers-reduced-motion: reduce)")
             }
             ,
-            darkVariants: ({config: r, addVariant: e}) => {
+            darkletiants: ({config: r, addletiant: e}) => {
                 let[t,i=".dark"] = [].concat(r("darkMode", "media"));
                 if (t === !1 && (t = "media",
                 G.warn("darkmode-false", ["The `darkMode` option in your Tailwind CSS configuration is set to `false`, which now behaves the same as `media`.", "Change `darkMode` to `media` or remove it entirely.", "https://tailwindcss.com/docs/upgrade-guide#remove-dark-mode-configuration"])),
-                t === "variant") {
+                t === "letiant") {
                     let n;
                     if (Array.isArray(i) || typeof i == "function" ? n = i : typeof i == "string" && (n = [i]),
                     Array.isArray(n))
                         for (let s of n)
                             s === ".dark" ? (t = !1,
-                            G.warn("darkmode-variant-without-selector", ["When using `variant` for `darkMode`, you must provide a selector.", 'Example: `darkMode: ["variant", ".your-selector &"]`'])) : s.includes("&") || (t = !1,
-                            G.warn("darkmode-variant-without-ampersand", ["When using `variant` for `darkMode`, your selector must contain `&`.", 'Example `darkMode: ["variant", ".your-selector &"]`']));
+                            G.warn("darkmode-letiant-without-selector", ["When using `letiant` for `darkMode`, you must provide a selector.", 'Example: `darkMode: ["letiant", ".your-selector &"]`'])) : s.includes("&") || (t = !1,
+                            G.warn("darkmode-letiant-without-ampersand", ["When using `letiant` for `darkMode`, your selector must contain `&`.", 'Example `darkMode: ["letiant", ".your-selector &"]`']));
                     i = n
                 }
-                t === "selector" ? e("dark", `&:where(${i}, ${i} *)`) : t === "media" ? e("dark", "@media (prefers-color-scheme: dark)") : t === "variant" ? e("dark", i) : t === "class" && e("dark", `&:is(${i} *)`)
+                t === "selector" ? e("dark", `&:where(${i}, ${i} *)`) : t === "media" ? e("dark", "@media (prefers-color-scheme: dark)") : t === "letiant" ? e("dark", i) : t === "class" && e("dark", `&:is(${i} *)`)
             }
             ,
-            printVariant: ({addVariant: r}) => {
+            printletiant: ({addletiant: r}) => {
                 r("print", "@media print")
             }
             ,
-            screenVariants: ({theme: r, addVariant: e, matchVariant: t}) => {
+            screenletiants: ({theme: r, addletiant: e, matchletiant: t}) => {
                 let i = r("screens") ?? {}
                   , n = Object.values(i).every(w => typeof w == "string")
                   , s = Rt(r("screens"))
@@ -9603,13 +9603,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         if (n)
                             if (f) {
                                 if (typeof k == "string" && !c(k))
-                                    return G.warn("minmax-have-mixed-units", ["The `min-*` and `max-*` variants are not supported with a `screens` configuration containing mixed units."]),
+                                    return G.warn("minmax-have-mixed-units", ["The `min-*` and `max-*` letiants are not supported with a `screens` configuration containing mixed units."]),
                                     []
                             } else
-                                return G.warn("mixed-screen-units", ["The `min-*` and `max-*` variants are not supported with a `screens` configuration containing mixed units."]),
+                                return G.warn("mixed-screen-units", ["The `min-*` and `max-*` letiants are not supported with a `screens` configuration containing mixed units."]),
                                 [];
                         else
-                            return G.warn("complex-screen-config", ["The `min-*` and `max-*` variants are not supported with a `screens` configuration containing objects."]),
+                            return G.warn("complex-screen-config", ["The `min-*` and `max-*` letiants are not supported with a `screens` configuration containing objects."]),
                             [];
                         return [`@media ${Tt(Xn(k, w))}`]
                     }
@@ -9631,12 +9631,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 })
             }
             ,
-            supportsVariants: ({matchVariant: r, theme: e}) => {
+            supportsletiants: ({matchletiant: r, theme: e}) => {
                 r("supports", (t="") => {
                     let i = K(t)
                       , n = /^\w*\s*\(/.test(i);
                     return i = n ? i.replace(/\b(and|or|not)\b/g, " $1 ") : i,
-                    n ? `@supports ${i}` : (i.includes(":") || (i = `${i}: var(--tw)`),
+                    n ? `@supports ${i}` : (i.includes(":") || (i = `${i}: let(--tw)`),
                     i.startsWith("(") && i.endsWith(")") || (i = `(${i})`),
                     `@supports ${i}`)
                 }
@@ -9645,7 +9645,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 })
             }
             ,
-            hasVariants: ({matchVariant: r, prefix: e}) => {
+            hasletiants: ({matchletiant: r, prefix: e}) => {
                 r("has", t => `&:has(${K(t)})`, {
                     values: {},
                     [Pt]: {
@@ -9666,7 +9666,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 })
             }
             ,
-            ariaVariants: ({matchVariant: r, theme: e}) => {
+            arialetiants: ({matchletiant: r, theme: e}) => {
                 r("aria", t => `&[aria-${Ye(K(t))}]`, {
                     values: e("aria") ?? {}
                 }),
@@ -9678,7 +9678,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 })
             }
             ,
-            dataVariants: ({matchVariant: r, theme: e}) => {
+            dataletiants: ({matchletiant: r, theme: e}) => {
                 r("data", t => `&[data-${Ye(K(t))}]`, {
                     values: e("data") ?? {}
                 }),
@@ -9690,26 +9690,26 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 })
             }
             ,
-            orientationVariants: ({addVariant: r}) => {
+            orientationletiants: ({addletiant: r}) => {
                 r("portrait", "@media (orientation: portrait)"),
                 r("landscape", "@media (orientation: landscape)")
             }
             ,
-            prefersContrastVariants: ({addVariant: r}) => {
+            prefersContrastletiants: ({addletiant: r}) => {
                 r("contrast-more", "@media (prefers-contrast: more)"),
                 r("contrast-less", "@media (prefers-contrast: less)")
             }
             ,
-            forcedColorsVariants: ({addVariant: r}) => {
+            forcedColorsletiants: ({addletiant: r}) => {
                 r("forced-colors", "@media (forced-colors: active)")
             }
         },
-        Xe = ["translate(var(--tw-translate-x), var(--tw-translate-y))", "rotate(var(--tw-rotate))", "skewX(var(--tw-skew-x))", "skewY(var(--tw-skew-y))", "scaleX(var(--tw-scale-x))", "scaleY(var(--tw-scale-y))"].join(" "),
-        nt = ["var(--tw-blur)", "var(--tw-brightness)", "var(--tw-contrast)", "var(--tw-grayscale)", "var(--tw-hue-rotate)", "var(--tw-invert)", "var(--tw-saturate)", "var(--tw-sepia)", "var(--tw-drop-shadow)"].join(" "),
-        ge = ["var(--tw-backdrop-blur)", "var(--tw-backdrop-brightness)", "var(--tw-backdrop-contrast)", "var(--tw-backdrop-grayscale)", "var(--tw-backdrop-hue-rotate)", "var(--tw-backdrop-invert)", "var(--tw-backdrop-opacity)", "var(--tw-backdrop-saturate)", "var(--tw-backdrop-sepia)"].join(" "),
+        Xe = ["translate(let(--tw-translate-x), let(--tw-translate-y))", "rotate(let(--tw-rotate))", "skewX(let(--tw-skew-x))", "skewY(let(--tw-skew-y))", "scaleX(let(--tw-scale-x))", "scaleY(let(--tw-scale-y))"].join(" "),
+        nt = ["let(--tw-blur)", "let(--tw-brightness)", "let(--tw-contrast)", "let(--tw-grayscale)", "let(--tw-hue-rotate)", "let(--tw-invert)", "let(--tw-saturate)", "let(--tw-sepia)", "let(--tw-drop-shadow)"].join(" "),
+        ge = ["let(--tw-backdrop-blur)", "let(--tw-backdrop-brightness)", "let(--tw-backdrop-contrast)", "let(--tw-backdrop-grayscale)", "let(--tw-backdrop-hue-rotate)", "let(--tw-backdrop-invert)", "let(--tw-backdrop-opacity)", "let(--tw-backdrop-saturate)", "let(--tw-backdrop-sepia)"].join(" "),
         yh = {
             preflight: ({addBase: r}) => {
-                let e = ee.parse(`*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:theme('borderColor.DEFAULT', currentColor)}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:theme('fontFamily.sans', ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:theme('fontFamily.sans[1].fontFeatureSettings', normal);font-variation-settings:theme('fontFamily.sans[1].fontVariationSettings', normal);-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:theme('fontFamily.mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);font-feature-settings:theme('fontFamily.mono[1].fontFeatureSettings', normal);font-variation-settings:theme('fontFamily.mono[1].fontVariationSettings', normal);font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:theme('colors.gray.4', #9ca3af)}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}`);
+                let e = ee.parse(`*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:theme('borderColor.DEFAULT', currentColor)}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:theme('fontFamily.sans', ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:theme('fontFamily.sans[1].fontFeatureSettings', normal);font-letiation-settings:theme('fontFamily.sans[1].fontletiationSettings', normal);-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:theme('fontFamily.mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);font-feature-settings:theme('fontFamily.mono[1].fontFeatureSettings', normal);font-letiation-settings:theme('fontFamily.mono[1].fontletiationSettings', normal);font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-letiation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:theme('colors.gray.4', #9ca3af)}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}`);
                 r([ee.comment({
                     text: `! tailwindcss v${dh} | MIT License | https://tailwindcss.com`
                 }), ...e.nodes])
@@ -10079,17 +10079,17 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         "--tw-border-spacing-x": i,
                         "--tw-border-spacing-y": i,
                         "@defaults border-spacing": {},
-                        "border-spacing": "var(--tw-border-spacing-x) var(--tw-border-spacing-y)"
+                        "border-spacing": "let(--tw-border-spacing-x) let(--tw-border-spacing-y)"
                     }),
                     "border-spacing-x": i => ({
                         "--tw-border-spacing-x": i,
                         "@defaults border-spacing": {},
-                        "border-spacing": "var(--tw-border-spacing-x) var(--tw-border-spacing-y)"
+                        "border-spacing": "let(--tw-border-spacing-x) let(--tw-border-spacing-y)"
                     }),
                     "border-spacing-y": i => ({
                         "--tw-border-spacing-y": i,
                         "@defaults border-spacing": {},
-                        "border-spacing": "var(--tw-border-spacing-x) var(--tw-border-spacing-y)"
+                        "border-spacing": "let(--tw-border-spacing-x) let(--tw-border-spacing-y)"
                     })
                 }, {
                     values: t("borderSpacing")
@@ -10128,7 +10128,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         transform: Xe
                     },
                     ".transform-gpu": {
-                        transform: Xe.replace("translate(var(--tw-translate-x), var(--tw-translate-y))", "translate3d(var(--tw-translate-x), var(--tw-translate-y), 0)")
+                        transform: Xe.replace("translate(let(--tw-translate-x), let(--tw-translate-y))", "translate3d(let(--tw-translate-x), let(--tw-translate-y), 0)")
                     },
                     ".transform-none": {
                         transform: "none"
@@ -10160,7 +10160,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     "--tw-pan-y": " ",
                     "--tw-pinch-zoom": " "
                 });
-                let t = "var(--tw-pan-x) var(--tw-pan-y) var(--tw-pinch-zoom)";
+                let t = "let(--tw-pan-x) let(--tw-pan-y) let(--tw-pinch-zoom)";
                 e({
                     ".touch-auto": {
                         "touch-action": "auto"
@@ -10253,15 +10253,15 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     },
                     ".snap-x": {
                         "@defaults scroll-snap-type": {},
-                        "scroll-snap-type": "x var(--tw-scroll-snap-strictness)"
+                        "scroll-snap-type": "x let(--tw-scroll-snap-strictness)"
                     },
                     ".snap-y": {
                         "@defaults scroll-snap-type": {},
-                        "scroll-snap-type": "y var(--tw-scroll-snap-strictness)"
+                        "scroll-snap-type": "y let(--tw-scroll-snap-strictness)"
                     },
                     ".snap-both": {
                         "@defaults scroll-snap-type": {},
-                        "scroll-snap-type": "both var(--tw-scroll-snap-strictness)"
+                        "scroll-snap-type": "both let(--tw-scroll-snap-strictness)"
                     },
                     ".snap-mandatory": {
                         "--tw-scroll-snap-strictness": "mandatory"
@@ -10613,16 +10613,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     {
                         "& > :not([hidden]) ~ :not([hidden])": {
                             "--tw-space-x-reverse": "0",
-                            "margin-right": `calc(${i} * var(--tw-space-x-reverse))`,
-                            "margin-left": `calc(${i} * calc(1 - var(--tw-space-x-reverse)))`
+                            "margin-right": `calc(${i} * let(--tw-space-x-reverse))`,
+                            "margin-left": `calc(${i} * calc(1 - let(--tw-space-x-reverse)))`
                         }
                     }),
                     "space-y": i => (i = i === "0" ? "0px" : i,
                     {
                         "& > :not([hidden]) ~ :not([hidden])": {
                             "--tw-space-y-reverse": "0",
-                            "margin-top": `calc(${i} * calc(1 - var(--tw-space-y-reverse)))`,
-                            "margin-bottom": `calc(${i} * var(--tw-space-y-reverse))`
+                            "margin-top": `calc(${i} * calc(1 - let(--tw-space-y-reverse)))`,
+                            "margin-bottom": `calc(${i} * let(--tw-space-y-reverse))`
                         }
                     })
                 }, {
@@ -10646,8 +10646,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         "& > :not([hidden]) ~ :not([hidden])": {
                             "@defaults border-width": {},
                             "--tw-divide-x-reverse": "0",
-                            "border-right-width": `calc(${i} * var(--tw-divide-x-reverse))`,
-                            "border-left-width": `calc(${i} * calc(1 - var(--tw-divide-x-reverse)))`
+                            "border-right-width": `calc(${i} * let(--tw-divide-x-reverse))`,
+                            "border-left-width": `calc(${i} * calc(1 - let(--tw-divide-x-reverse)))`
                         }
                     }),
                     "divide-y": i => (i = i === "0" ? "0px" : i,
@@ -10655,8 +10655,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         "& > :not([hidden]) ~ :not([hidden])": {
                             "@defaults border-width": {},
                             "--tw-divide-y-reverse": "0",
-                            "border-top-width": `calc(${i} * calc(1 - var(--tw-divide-y-reverse)))`,
-                            "border-bottom-width": `calc(${i} * var(--tw-divide-y-reverse))`
+                            "border-top-width": `calc(${i} * calc(1 - let(--tw-divide-y-reverse)))`,
+                            "border-bottom-width": `calc(${i} * let(--tw-divide-y-reverse))`
                         }
                     })
                 }, {
@@ -10701,7 +10701,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         ["& > :not([hidden]) ~ :not([hidden])"]: Ae({
                             color: i,
                             property: "border-color",
-                            variable: "--tw-divide-opacity"
+                            letiable: "--tw-divide-opacity"
                         })
                     } : {
                         ["& > :not([hidden]) ~ :not([hidden])"]: {
@@ -11005,7 +11005,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     border: i => t("borderOpacity") ? Ae({
                         color: i,
                         property: "border-color",
-                        variable: "--tw-border-opacity"
+                        letiable: "--tw-border-opacity"
                     }) : {
                         "border-color": X(i)
                     }
@@ -11017,7 +11017,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     "border-x": i => t("borderOpacity") ? Ae({
                         color: i,
                         property: ["border-left-color", "border-right-color"],
-                        variable: "--tw-border-opacity"
+                        letiable: "--tw-border-opacity"
                     }) : {
                         "border-left-color": X(i),
                         "border-right-color": X(i)
@@ -11025,7 +11025,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     "border-y": i => t("borderOpacity") ? Ae({
                         color: i,
                         property: ["border-top-color", "border-bottom-color"],
-                        variable: "--tw-border-opacity"
+                        letiable: "--tw-border-opacity"
                     }) : {
                         "border-top-color": X(i),
                         "border-bottom-color": X(i)
@@ -11038,42 +11038,42 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     "border-s": i => t("borderOpacity") ? Ae({
                         color: i,
                         property: "border-inline-start-color",
-                        variable: "--tw-border-opacity"
+                        letiable: "--tw-border-opacity"
                     }) : {
                         "border-inline-start-color": X(i)
                     },
                     "border-e": i => t("borderOpacity") ? Ae({
                         color: i,
                         property: "border-inline-end-color",
-                        variable: "--tw-border-opacity"
+                        letiable: "--tw-border-opacity"
                     }) : {
                         "border-inline-end-color": X(i)
                     },
                     "border-t": i => t("borderOpacity") ? Ae({
                         color: i,
                         property: "border-top-color",
-                        variable: "--tw-border-opacity"
+                        letiable: "--tw-border-opacity"
                     }) : {
                         "border-top-color": X(i)
                     },
                     "border-r": i => t("borderOpacity") ? Ae({
                         color: i,
                         property: "border-right-color",
-                        variable: "--tw-border-opacity"
+                        letiable: "--tw-border-opacity"
                     }) : {
                         "border-right-color": X(i)
                     },
                     "border-b": i => t("borderOpacity") ? Ae({
                         color: i,
                         property: "border-bottom-color",
-                        variable: "--tw-border-opacity"
+                        letiable: "--tw-border-opacity"
                     }) : {
                         "border-bottom-color": X(i)
                     },
                     "border-l": i => t("borderOpacity") ? Ae({
                         color: i,
                         property: "border-left-color",
-                        variable: "--tw-border-opacity"
+                        letiable: "--tw-border-opacity"
                     }) : {
                         "border-left-color": X(i)
                     }
@@ -11089,7 +11089,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     bg: i => t("backgroundOpacity") ? Ae({
                         color: i,
                         property: "background-color",
-                        variable: "--tw-bg-opacity"
+                        letiable: "--tw-bg-opacity"
                     }) : {
                         "background-color": X(i)
                     }
@@ -11126,9 +11126,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                             let o = r(a);
                             return {
                                 "@defaults gradient-color-stops": {},
-                                "--tw-gradient-from": `${X(a)} var(--tw-gradient-from-position)`,
-                                "--tw-gradient-to": `${o} var(--tw-gradient-to-position)`,
-                                "--tw-gradient-stops": "var(--tw-gradient-from), var(--tw-gradient-to)"
+                                "--tw-gradient-from": `${X(a)} let(--tw-gradient-from-position)`,
+                                "--tw-gradient-to": `${o} let(--tw-gradient-to-position)`,
+                                "--tw-gradient-stops": "let(--tw-gradient-from), let(--tw-gradient-to)"
                             }
                         }
                     }, n),
@@ -11142,8 +11142,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                             let o = r(a);
                             return {
                                 "@defaults gradient-color-stops": {},
-                                "--tw-gradient-to": `${o}  var(--tw-gradient-to-position)`,
-                                "--tw-gradient-stops": `var(--tw-gradient-from), ${X(a)} var(--tw-gradient-via-position), var(--tw-gradient-to)`
+                                "--tw-gradient-to": `${o}  let(--tw-gradient-to-position)`,
+                                "--tw-gradient-stops": `let(--tw-gradient-from), ${X(a)} let(--tw-gradient-via-position), let(--tw-gradient-to)`
                             }
                         }
                     }, n),
@@ -11155,7 +11155,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     e({
                         to: a => ({
                             "@defaults gradient-color-stops": {},
-                            "--tw-gradient-to": `${X(a)} var(--tw-gradient-to-position)`
+                            "--tw-gradient-to": `${X(a)} let(--tw-gradient-to-position)`
                         })
                     }, n),
                     e({
@@ -11370,14 +11370,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 r({
                     font: t => {
                         let[i,n={}] = Array.isArray(t) && ke(t[1]) ? t : [t]
-                          , {fontFeatureSettings: s, fontVariationSettings: a} = n;
+                          , {fontFeatureSettings: s, fontletiationSettings: a} = n;
                         return {
                             "font-family": Array.isArray(i) ? i.join(", ") : i,
                             ...s === void 0 ? {} : {
                                 "font-feature-settings": s
                             },
                             ...a === void 0 ? {} : {
-                                "font-variation-settings": a
+                                "font-letiation-settings": a
                             }
                         }
                     }
@@ -11450,9 +11450,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 })
             }
             ,
-            fontVariantNumeric: ({addDefaults: r, addUtilities: e}) => {
-                let t = "var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)";
-                r("font-variant-numeric", {
+            fontletiantNumeric: ({addDefaults: r, addUtilities: e}) => {
+                let t = "let(--tw-ordinal) let(--tw-slashed-zero) let(--tw-numeric-figure) let(--tw-numeric-spacing) let(--tw-numeric-fraction)";
+                r("font-letiant-numeric", {
                     "--tw-ordinal": " ",
                     "--tw-slashed-zero": " ",
                     "--tw-numeric-figure": " ",
@@ -11461,47 +11461,47 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 }),
                 e({
                     ".normal-nums": {
-                        "font-variant-numeric": "normal"
+                        "font-letiant-numeric": "normal"
                     },
                     ".ordinal": {
-                        "@defaults font-variant-numeric": {},
+                        "@defaults font-letiant-numeric": {},
                         "--tw-ordinal": "ordinal",
-                        "font-variant-numeric": t
+                        "font-letiant-numeric": t
                     },
                     ".slashed-zero": {
-                        "@defaults font-variant-numeric": {},
+                        "@defaults font-letiant-numeric": {},
                         "--tw-slashed-zero": "slashed-zero",
-                        "font-variant-numeric": t
+                        "font-letiant-numeric": t
                     },
                     ".lining-nums": {
-                        "@defaults font-variant-numeric": {},
+                        "@defaults font-letiant-numeric": {},
                         "--tw-numeric-figure": "lining-nums",
-                        "font-variant-numeric": t
+                        "font-letiant-numeric": t
                     },
                     ".oldstyle-nums": {
-                        "@defaults font-variant-numeric": {},
+                        "@defaults font-letiant-numeric": {},
                         "--tw-numeric-figure": "oldstyle-nums",
-                        "font-variant-numeric": t
+                        "font-letiant-numeric": t
                     },
                     ".proportional-nums": {
-                        "@defaults font-variant-numeric": {},
+                        "@defaults font-letiant-numeric": {},
                         "--tw-numeric-spacing": "proportional-nums",
-                        "font-variant-numeric": t
+                        "font-letiant-numeric": t
                     },
                     ".tabular-nums": {
-                        "@defaults font-variant-numeric": {},
+                        "@defaults font-letiant-numeric": {},
                         "--tw-numeric-spacing": "tabular-nums",
-                        "font-variant-numeric": t
+                        "font-letiant-numeric": t
                     },
                     ".diagonal-fractions": {
-                        "@defaults font-variant-numeric": {},
+                        "@defaults font-letiant-numeric": {},
                         "--tw-numeric-fraction": "diagonal-fractions",
-                        "font-variant-numeric": t
+                        "font-letiant-numeric": t
                     },
                     ".stacked-fractions": {
-                        "@defaults font-variant-numeric": {},
+                        "@defaults font-letiant-numeric": {},
                         "--tw-numeric-fraction": "stacked-fractions",
-                        "font-variant-numeric": t
+                        "font-letiant-numeric": t
                     }
                 })
             }
@@ -11515,7 +11515,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     text: i => t("textOpacity") ? Ae({
                         color: i,
                         property: "color",
-                        variable: "--tw-text-opacity"
+                        letiable: "--tw-text-opacity"
                     }) : {
                         color: X(i)
                     }
@@ -11599,7 +11599,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         "&::placeholder": Ae({
                             color: i,
                             property: "color",
-                            variable: "--tw-placeholder-opacity"
+                            letiable: "--tw-placeholder-opacity"
                         })
                     } : {
                         "&::placeholder": {
@@ -11761,7 +11761,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             ,
             boxShadow: ( () => {
                 let r = mt("boxShadow")
-                  , e = ["var(--tw-ring-offset-shadow, 0 0 #0000)", "var(--tw-ring-shadow, 0 0 #0000)", "var(--tw-shadow)"].join(", ");
+                  , e = ["let(--tw-ring-offset-shadow, 0 0 #0000)", "let(--tw-ring-shadow, 0 0 #0000)", "let(--tw-shadow)"].join(", ");
                 return function({matchUtilities: t, addDefaults: i, theme: n}) {
                     i("box-shadow", {
                         "--tw-ring-offset-shadow": "0 0 #0000",
@@ -11774,7 +11774,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                             s = r(s);
                             let a = en(s);
                             for (let o of a)
-                                !o.valid || (o.color = "var(--tw-shadow-color)");
+                                !o.valid || (o.color = "let(--tw-shadow-color)");
                             return {
                                 "@defaults box-shadow": {},
                                 "--tw-shadow": s === "none" ? "0 0 #0000" : s,
@@ -11793,7 +11793,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 r({
                     shadow: t => ({
                         "--tw-shadow-color": X(t),
-                        "--tw-shadow": "var(--tw-shadow-colored)"
+                        "--tw-shadow": "let(--tw-shadow-colored)"
                     })
                 }, {
                     values: xe(e("boxShadowColor")),
@@ -11861,9 +11861,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 r({
                     ring: a => ({
                         "@defaults ring-width": {},
-                        "--tw-ring-offset-shadow": "var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color)",
-                        "--tw-ring-shadow": `var(--tw-ring-inset) 0 0 0 calc(${a} + var(--tw-ring-offset-width)) var(--tw-ring-color)`,
-                        "box-shadow": ["var(--tw-ring-offset-shadow)", "var(--tw-ring-shadow)", "var(--tw-shadow, 0 0 #0000)"].join(", ")
+                        "--tw-ring-offset-shadow": "let(--tw-ring-inset) 0 0 0 let(--tw-ring-offset-width) let(--tw-ring-offset-color)",
+                        "--tw-ring-shadow": `let(--tw-ring-inset) 0 0 0 calc(${a} + let(--tw-ring-offset-width)) let(--tw-ring-color)`,
+                        "box-shadow": ["let(--tw-ring-offset-shadow)", "let(--tw-ring-shadow)", "let(--tw-shadow, 0 0 #0000)"].join(", ")
                     })
                 }, {
                     values: i("ringWidth"),
@@ -11882,7 +11882,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     ring: i => t("ringOpacity") ? Ae({
                         color: i,
                         property: "--tw-ring-color",
-                        variable: "--tw-ring-opacity"
+                        letiable: "--tw-ring-opacity"
                     }) : {
                         "--tw-ring-color": X(i)
                     }
@@ -12213,7 +12213,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }),
             willChange: L("willChange", [["will-change", ["will-change"]]]),
             contain: ({addDefaults: r, addUtilities: e}) => {
-                let t = "var(--tw-contain-size) var(--tw-contain-layout) var(--tw-contain-paint) var(--tw-contain-style)";
+                let t = "let(--tw-contain-size) let(--tw-contain-layout) let(--tw-contain-paint) let(--tw-contain-style)";
                 r("contain", {
                     "--tw-contain-size": " ",
                     "--tw-contain-layout": " ",
@@ -12258,7 +12258,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 })
             }
             ,
-            content: L("content", [["content", ["--tw-content", ["content", "var(--tw-content)"]]]]),
+            content: L("content", [["content", ["--tw-content", ["content", "let(--tw-content)"]]]]),
             forcedColorAdjust: ({addUtilities: r}) => {
                 r({
                     ".forced-color-adjust-auto": {
@@ -12284,7 +12284,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         let e = r.split(",").map(t => t.split(":")[0]);
         return e.includes("-tailwindcss") ? !1 : !!e.includes("tailwindcss")
     }
-    var Ze, wh, vh, es, No, gt, Ti, It = P( () => {
+    let Ze, wh, vh, es, No, gt, Ti, It = P( () => {
         u();
         Ze = typeof m != "undefined" ? {
             NODE_ENV: "production",
@@ -12321,7 +12321,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
         return !(e.length > 0)
     }
-    var xh, kh, m_, Bo = P( () => {
+    let xh, kh, m_, Bo = P( () => {
         u();
         xh = new Map([["{", "}"], ["[", "]"], ["(", ")"]]),
         kh = new Map(Array.from(xh.entries()).map( ([r,e]) => [e, r])),
@@ -12364,7 +12364,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function jo(r) {
         return Fo[r.value] ?? Fo.__default__
     }
-    var Fo, ts = P( () => {
+    let Fo, ts = P( () => {
         u();
         Fo = {
             "::after": ["terminal", "jumpable"],
@@ -12532,7 +12532,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ),
         [r, e]
     }
-    var st, Ch, zo, Vo = P( () => {
+    let st, Ch, zo, Vo = P( () => {
         u();
         st = pe(it()),
         Ch = pe(Pn());
@@ -12556,7 +12556,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ),
         `${e} ${t.toString()}`
     }
-    var Ho, Wo = P( () => {
+    let Ho, Wo = P( () => {
         u();
         Ho = pe(it());
         ts()
@@ -12644,7 +12644,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             let[n,...s] = ve(r, "/");
             if (s.length > 1 && (n = n + "/" + s.slice(0, -1).join("/"),
             s = s.slice(-1)),
-            s.length && !t.variantMap.has(r) && (r = n,
+            s.length && !t.letiantMap.has(r) && (r = n,
             i.modifier = s[0],
             !we(t.tailwindConfig, "generalizedModifiers")))
                 return []
@@ -12661,8 +12661,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 i.value = o
             }
         }
-        if (Ko(r) && !t.variantMap.has(r)) {
-            let n = t.offsets.recordVariant(r)
+        if (Ko(r) && !t.letiantMap.has(r)) {
+            let n = t.offsets.recordletiant(r)
               , s = K(r.slice(1, -1))
               , a = ve(s, ",");
             if (a.length > 1)
@@ -12670,12 +12670,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             if (!a.every(ls))
                 return [];
             let o = a.map( (l, c) => [t.offsets.applyParallelOffset(n, c), Ri(l.trim())]);
-            t.variantMap.set(r, o)
+            t.letiantMap.set(r, o)
         }
-        if (t.variantMap.has(r)) {
+        if (t.letiantMap.has(r)) {
             let n = Ko(r)
-              , s = t.variantOptions.get(r)?.[Pt] ?? {}
-              , a = t.variantMap.get(r).slice()
+              , s = t.letiantOptions.get(r)?.[Pt] ?? {}
+              , a = t.letiantMap.get(r).slice()
               , o = []
               , l = ( () => !(n || s.respectPrefix === !1))();
             for (let[c,f] of e) {
@@ -12764,7 +12764,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     };
                     let E = [{
                         ...c,
-                        sort: t.offsets.applyVariantOffset(c.sort, p, Object.assign(i, t.variantOptions.get(r))),
+                        sort: t.offsets.applyletiantOffset(c.sort, p, Object.assign(i, t.letiantOptions.get(r))),
                         collectedFormats: (c.collectedFormats ?? []).concat(y)
                     }, v.nodes[0]];
                     o.push(E)
@@ -13053,7 +13053,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function Ko(r) {
         return r.startsWith("[") && r.endsWith("]")
     }
-    var ns, v_, C_, os = P( () => {
+    let ns, v_, C_, os = P( () => {
         u();
         Ot();
         ns = pe(it());
@@ -13076,7 +13076,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         C_ = /^[a-z_-]/
     }
     );
-    var Th, Rh = P( () => {
+    let Th, Rh = P( () => {
         u();
         Th = {}
     }
@@ -13098,7 +13098,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         return No.set(r, n),
         s
     }
-    var Ih = P( () => {
+    let Ih = P( () => {
         u();
         Rh();
         It()
@@ -13107,7 +13107,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function us(r) {
         return (r > 0n) - (r < 0n)
     }
-    var Dh = P( () => {
+    let Dh = P( () => {
         u()
     }
     );
@@ -13119,7 +13119,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             i = i | s);
         return r & ~t | i
     }
-    var $h = P( () => {
+    let $h = P( () => {
         u()
     }
     );
@@ -13141,7 +13141,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
         return t - i
     }
-    var Xo, Mh = P( () => {
+    let Xo, Mh = P( () => {
         u();
         Dh();
         $h();
@@ -13152,7 +13152,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     base: 0n,
                     components: 0n,
                     utilities: 0n,
-                    variants: 0n,
+                    letiants: 0n,
                     user: 0n
                 },
                 this.layerPositions = {
@@ -13161,17 +13161,17 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     components: 2n,
                     utilities: 3n,
                     user: 4n,
-                    variants: 5n
+                    letiants: 5n
                 },
-                this.reservedVariantBits = 0n,
-                this.variantOffsets = new Map
+                this.reservedletiantBits = 0n,
+                this.letiantOffsets = new Map
             }
             create(e) {
                 return {
                     layer: e,
                     parentLayer: e,
                     arbitrary: 0n,
-                    variants: 0n,
+                    letiants: 0n,
                     parallelIndex: 0n,
                     index: this.offsets[e]++,
                     propertyOffset: 0n,
@@ -13186,22 +13186,22 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     property: e
                 }
             }
-            forVariant(e, t=0) {
-                let i = this.variantOffsets.get(e);
+            forletiant(e, t=0) {
+                let i = this.letiantOffsets.get(e);
                 if (i === void 0)
-                    throw new Error(`Cannot find offset for unknown variant ${e}`);
+                    throw new Error(`Cannot find offset for unknown letiant ${e}`);
                 return {
-                    ...this.create("variants"),
-                    variants: i << BigInt(t)
+                    ...this.create("letiants"),
+                    letiants: i << BigInt(t)
                 }
             }
-            applyVariantOffset(e, t, i) {
-                return i.variant = t.variants,
+            applyletiantOffset(e, t, i) {
+                return i.letiant = t.letiants,
                 {
                     ...e,
-                    layer: "variants",
-                    parentLayer: e.layer === "variants" ? e.parentLayer : e.layer,
-                    variants: e.variants | t.variants,
+                    layer: "letiants",
+                    parentLayer: e.layer === "letiants" ? e.parentLayer : e.layer,
+                    letiants: e.letiants | t.letiants,
                     options: i.sort ? [].concat(i, e.options) : e.options,
                     parallelIndex: Lh([e.parallelIndex, t.parallelIndex])
                 }
@@ -13212,16 +13212,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     parallelIndex: BigInt(t)
                 }
             }
-            recordVariants(e, t) {
+            recordletiants(e, t) {
                 for (let i of e)
-                    this.recordVariant(i, t(i))
+                    this.recordletiant(i, t(i))
             }
-            recordVariant(e, t=1) {
-                return this.variantOffsets.set(e, 1n << this.reservedVariantBits),
-                this.reservedVariantBits += BigInt(t),
+            recordletiant(e, t=1) {
+                return this.letiantOffsets.set(e, 1n << this.reservedletiantBits),
+                this.reservedletiantBits += BigInt(t),
                 {
-                    ...this.create("variants"),
-                    variants: this.variantOffsets.get(e)
+                    ...this.create("letiants"),
+                    letiants: this.letiantOffsets.get(e)
                 }
             }
             compare(e, t) {
@@ -13233,10 +13233,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     for (let n of t.options) {
                         if (i.id !== n.id || !i.sort || !n.sort)
                             continue;
-                        let s = Lh([i.variant, n.variant]) ?? 0n
+                        let s = Lh([i.letiant, n.letiant]) ?? 0n
                           , a = ~(s | s - 1n)
-                          , o = e.variants & a
-                          , l = t.variants & a;
+                          , o = e.letiants & a
+                          , l = t.letiants & a;
                         if (o !== l)
                             continue;
                         let c = i.sort({
@@ -13249,20 +13249,20 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         if (c !== 0)
                             return c
                     }
-                return e.variants !== t.variants ? e.variants - t.variants : e.parallelIndex !== t.parallelIndex ? e.parallelIndex - t.parallelIndex : e.arbitrary !== t.arbitrary ? e.arbitrary - t.arbitrary : e.propertyOffset !== t.propertyOffset ? e.propertyOffset - t.propertyOffset : e.index - t.index
+                return e.letiants !== t.letiants ? e.letiants - t.letiants : e.parallelIndex !== t.parallelIndex ? e.parallelIndex - t.parallelIndex : e.arbitrary !== t.arbitrary ? e.arbitrary - t.arbitrary : e.propertyOffset !== t.propertyOffset ? e.propertyOffset - t.propertyOffset : e.index - t.index
             }
-            recalculateVariantOffsets() {
-                let e = Array.from(this.variantOffsets.entries()).filter( ([n]) => n.startsWith("[")).sort( ([n], [s]) => $_(n, s))
+            recalculateletiantOffsets() {
+                let e = Array.from(this.letiantOffsets.entries()).filter( ([n]) => n.startsWith("[")).sort( ([n], [s]) => $_(n, s))
                   , t = e.map( ([,n]) => n).sort( (n, s) => us(n - s));
                 return e.map( ([,n], s) => [n, t[s]]).filter( ([n,s]) => n !== s)
             }
-            remapArbitraryVariantOffsets(e) {
-                let t = this.recalculateVariantOffsets();
+            remapArbitraryletiantOffsets(e) {
+                let t = this.recalculateletiantOffsets();
                 return t.length === 0 ? e : e.map(i => {
                     let[n,s] = i;
                     return n = {
                         ...n,
-                        variants: qh(n.variants, t)
+                        letiants: qh(n.letiants, t)
                     },
                     [n, s]
                 }
@@ -13290,7 +13290,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 )
             }
             sort(e) {
-                return e = this.remapArbitraryVariantOffsets(e),
+                return e = this.remapArbitraryletiantOffsets(e),
                 e = this.sortArbitraryProperties(e),
                 e.sort( ([t], [i]) => us(this.compare(t, i)))
             }
@@ -13417,7 +13417,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 i(t)
         }
     }
-    function j_(r, e, {variantList: t, variantMap: i, offsets: n, classList: s}) {
+    function j_(r, e, {letiantList: t, letiantMap: i, offsets: n, classList: s}) {
         function a(p, h) {
             return p ? (0,
             Nh.default)(r, p, h) : r
@@ -13441,7 +13441,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             config: a,
             theme: c,
             corePlugins: p => Array.isArray(r.corePlugins) ? r.corePlugins.includes(p) : a(["corePlugins", p], !0),
-            variants: () => [],
+            letiants: () => [],
             addBase(p) {
                 for (let[h,b] of fs(p)) {
                     let v = l(h, {})
@@ -13590,7 +13590,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     e.candidateRuleMap.get(w).push(E)
                 }
             },
-            addVariant(p, h, b={}) {
+            addletiant(p, h, b={}) {
                 h = [].concat(h).map(v => {
                     if (typeof v != "string")
                         return (y={}) => {
@@ -13599,31 +13599,31 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                                 modifySelectors: k,
                                 container: S,
                                 separator: E
-                            }, b.type === Jo.MatchVariant && {
+                            }, b.type === Jo.Matchletiant && {
                                 args: w,
                                 wrap: T,
                                 format: B
                             }));
                             if (typeof N == "string" && !ls(N))
-                                throw new Error(`Your custom variant \`${p}\` has an invalid format string. Make sure it's an at-rule or contains a \`&\` placeholder.`);
+                                throw new Error(`Your custom letiant \`${p}\` has an invalid format string. Make sure it's an at-rule or contains a \`&\` placeholder.`);
                             return Array.isArray(N) ? N.filter(R => typeof R == "string").map(R => Ri(R)) : N && typeof N == "string" && Ri(N)(y)
                         }
                         ;
                     if (!ls(v))
-                        throw new Error(`Your custom variant \`${p}\` has an invalid format string. Make sure it's an at-rule or contains a \`&\` placeholder.`);
+                        throw new Error(`Your custom letiant \`${p}\` has an invalid format string. Make sure it's an at-rule or contains a \`&\` placeholder.`);
                     return Ri(v)
                 }
                 ),
                 M_(t, p, b),
                 i.set(p, h),
-                e.variantOptions.set(p, b)
+                e.letiantOptions.set(p, b)
             },
-            matchVariant(p, h, b) {
+            matchletiant(p, h, b) {
                 let v = b?.id ?? ++f
                   , y = p === "@"
                   , w = we(r, "generalizedModifiers");
                 for (let[S,E] of Object.entries(b?.values ?? {}))
-                    S !== "DEFAULT" && d.addVariant(y ? `${p}${S}` : `${p}-${S}`, ({args: T, container: B}) => h(E, w ? {
+                    S !== "DEFAULT" && d.addletiant(y ? `${p}${S}` : `${p}-${S}`, ({args: T, container: B}) => h(E, w ? {
                         modifier: T?.modifier,
                         container: B
                     } : {
@@ -13632,11 +13632,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                         ...b,
                         value: E,
                         id: v,
-                        type: Jo.MatchVariant,
-                        variantInfo: el.Base
+                        type: Jo.Matchletiant,
+                        letiantInfo: el.Base
                     });
                 let k = "DEFAULT"in (b?.values ?? {});
-                d.addVariant(p, ({args: S, container: E}) => S?.value === Ti && !k ? null : h(S?.value === Ti ? b.values.DEFAULT : S?.value ?? (typeof S == "string" ? S : ""), w ? {
+                d.addletiant(p, ({args: S, container: E}) => S?.value === Ti && !k ? null : h(S?.value === Ti ? b.values.DEFAULT : S?.value ?? (typeof S == "string" ? S : ""), w ? {
                     modifier: S?.modifier,
                     container: E
                 } : {
@@ -13644,8 +13644,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 }), {
                     ...b,
                     id: v,
-                    type: Jo.MatchVariant,
-                    variantInfo: el.Dynamic
+                    type: Jo.Matchletiant,
+                    letiantInfo: el.Dynamic
                 })
             }
         };
@@ -13674,7 +13674,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     }
     function zh(r) {
         r.walkAtRules(e => {
-            ["responsive", "variants"].includes(e.name) && (zh(e),
+            ["responsive", "letiants"].includes(e.name) && (zh(e),
             e.before(e.nodes),
             e.remove())
         }
@@ -13683,7 +13683,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function z_(r) {
         let e = [];
         return r.each(t => {
-            t.type === "atrule" && ["responsive", "variants"].includes(t.name) && (t.name = "layer",
+            t.type === "atrule" && ["responsive", "letiants"].includes(t.name) && (t.name = "layer",
             t.params = "utilities")
         }
         ),
@@ -13728,21 +13728,21 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           , i = r.tailwindConfig.plugins.map(l => (l.__isOptionsFunction && (l = l()),
         typeof l == "function" ? l : l.handler))
           , n = z_(e)
-          , s = [se.childVariant, se.pseudoElementVariants, se.pseudoClassVariants, se.hasVariants, se.ariaVariants, se.dataVariants]
-          , a = [se.supportsVariants, se.reducedMotionVariants, se.prefersContrastVariants, se.screenVariants, se.orientationVariants, se.directionVariants, se.darkVariants, se.forcedColorsVariants, se.printVariant];
-        return (r.tailwindConfig.darkMode === "class" || Array.isArray(r.tailwindConfig.darkMode) && r.tailwindConfig.darkMode[0] === "class") && (a = [se.supportsVariants, se.reducedMotionVariants, se.prefersContrastVariants, se.darkVariants, se.screenVariants, se.orientationVariants, se.directionVariants, se.forcedColorsVariants, se.printVariant]),
+          , s = [se.childletiant, se.pseudoElementletiants, se.pseudoClassletiants, se.hasletiants, se.arialetiants, se.dataletiants]
+          , a = [se.supportsletiants, se.reducedMotionletiants, se.prefersContrastletiants, se.screenletiants, se.orientationletiants, se.directionletiants, se.darkletiants, se.forcedColorsletiants, se.printletiant];
+        return (r.tailwindConfig.darkMode === "class" || Array.isArray(r.tailwindConfig.darkMode) && r.tailwindConfig.darkMode[0] === "class") && (a = [se.supportsletiants, se.reducedMotionletiants, se.prefersContrastletiants, se.darkletiants, se.screenletiants, se.orientationletiants, se.directionletiants, se.forcedColorsletiants, se.printletiant]),
         [...t, ...s, ...i, ...a, ...n]
     }
     function V_(r, e) {
         let t = []
           , i = new Map;
-        e.variantMap = i;
+        e.letiantMap = i;
         let n = new Xo;
         e.offsets = n;
         let s = new Set
           , a = j_(e.tailwindConfig, e, {
-            variantList: t,
-            variantMap: i,
+            letiantList: t,
+            letiantMap: i,
             offsets: n,
             classList: s
         });
@@ -13752,9 +13752,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     d(a);
             else
                 f?.(a);
-        n.recordVariants(t, f => i.get(f).length);
+        n.recordletiants(t, f => i.get(f).length);
         for (let[f,d] of i.entries())
-            e.variantMap.set(f, d.map( (p, h) => [n.forVariant(f, h), p]));
+            e.letiantMap.set(f, d.map( (p, h) => [n.forletiant(f, h), p]));
         let o = (e.tailwindConfig.safelist ?? []).filter(Boolean);
         if (o.length > 0) {
             let f = [];
@@ -13788,7 +13788,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     }
                     )() : [b];
                     for (let y of v)
-                        for (let {pattern: w, variants: k=[]} of f)
+                        for (let {pattern: w, letiants: k=[]} of f)
                             if (w.lastIndex = 0,
                             d.has(w) || d.set(w, 0),
                             !!w.test(y)) {
@@ -13857,13 +13857,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             return p
         }
         ,
-        e.getVariants = function() {
+        e.getletiants = function() {
             let d = Math.random().toString(36).substring(7).toUpperCase()
               , p = [];
-            for (let[h,b] of e.variantOptions.entries())
-                b.variantInfo !== el.Base && p.push({
+            for (let[h,b] of e.letiantOptions.entries())
+                b.letiantInfo !== el.Base && p.push({
                     name: h,
-                    isArbitrary: b.type === Symbol.for("MATCH_VARIANT"),
+                    isArbitrary: b.type === Symbol.for("MATCH_letIANT"),
                     values: Object.keys(b.values ?? {}),
                     hasDash: h !== "@",
                     selectors({modifier: v, value: y}={}) {
@@ -13875,7 +13875,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                             nodes: [k.clone()]
                         })
                           , E = S.toString()
-                          , T = (e.variantMap.get(h) ?? []).flatMap( ([le,A]) => A)
+                          , T = (e.letiantMap.get(h) ?? []).flatMap( ([le,A]) => A)
                           , B = [];
                         for (let le of T) {
                             let A = []
@@ -13983,9 +13983,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             candidateRuleMap: new Map,
             tailwindConfig: r,
             changedContent: e,
-            variantMap: new Map,
+            letiantMap: new Map,
             stylesheetCache: null,
-            variantOptions: new Map,
+            letiantOptions: new Map,
             markInvalidUtilityCandidate: s => Uh(i, s),
             markInvalidUtilityNode: s => H_(i, s)
         }
@@ -14035,7 +14035,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Dt.get(f).add(a),
         [f, !0, d]
     }
-    var Nh, Zo, Pt, Jo, el, rl, hr, Pi, Dt, Oi = P( () => {
+    let Nh, Zo, Pt, Jo, el, rl, hr, Pi, Dt, Oi = P( () => {
         u();
         ft();
         la();
@@ -14063,8 +14063,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Vo();
         Pt = Symbol(),
         Jo = {
-            AddVariant: Symbol.for("ADD_VARIANT"),
-            MatchVariant: Symbol.for("MATCH_VARIANT")
+            Addletiant: Symbol.for("ADD_letIANT"),
+            Matchletiant: Symbol.for("MATCH_letIANT")
         },
         el = {
             Base: 1 << 0,
@@ -14089,7 +14089,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             file: r.base
         }]
     }
-    var Hh = P( () => {
+    let Hh = P( () => {
         u()
     }
     );
@@ -14099,7 +14099,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             config: e
         }
     }
-    var Gh, Qh = P( () => {
+    let Gh, Qh = P( () => {
         u();
         Wh.withOptions = function(r, e= () => ({})) {
             let t = function(i) {
@@ -14118,26 +14118,26 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Gh = Wh
     }
     );
-    var sl = {};
+    let sl = {};
     Ge(sl, {
         default: () => W_
     });
-    var W_, al = P( () => {
+    let W_, al = P( () => {
         u();
         Qh();
         W_ = Gh
     }
     );
-    var Kh = x( (z4, Yh) => {
+    let Kh = x( (z4, Yh) => {
         u();
-        var G_ = (al(),
+        let G_ = (al(),
         sl).default
           , Q_ = {
             overflow: "hidden",
             display: "-webkit-box",
             "-webkit-box-orient": "vertical"
         }
-          , Y_ = G_(function({matchUtilities: r, addUtilities: e, theme: t, variants: i}) {
+          , Y_ = G_(function({matchUtilities: r, addUtilities: e, theme: t, letiants: i}) {
             let n = t("lineClamp");
             r({
                 "line-clamp": s => ({
@@ -14163,7 +14163,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     6: "6"
                 }
             },
-            variants: {
+            letiants: {
                 lineClamp: ["responsive"]
             }
         });
@@ -14179,17 +14179,17 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         } catch {}
         return r
     }
-    var Xh = P( () => {
+    let Xh = P( () => {
         u();
         Be()
     }
     );
-    var Zh, Jh = P( () => {
+    let Zh, Jh = P( () => {
         u();
         Zh = () => !1
     }
     );
-    var ps, em = P( () => {
+    let ps, em = P( () => {
         u();
         ps = {
             sync: r => [].concat(r),
@@ -14204,12 +14204,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var ll, tm = P( () => {
+    let ll, tm = P( () => {
         u();
         ll = r => r
     }
     );
-    var rm, im = P( () => {
+    let rm, im = P( () => {
         u();
         rm = () => ""
     }
@@ -14225,12 +14225,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             glob: e
         }
     }
-    var sm = P( () => {
+    let sm = P( () => {
         u();
         im()
     }
     );
-    var ds = x(Ve => {
+    let ds = x(Ve => {
         u();
         "use strict";
         Ve.isInteger = r => typeof r == "number" ? Number.isInteger(r) : typeof r == "string" && r.trim() !== "" ? Number.isInteger(Number(r)) : !1;
@@ -14269,10 +14269,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var hs = x( (Z4, om) => {
+    let hs = x( (Z4, om) => {
         u();
         "use strict";
-        var am = ds();
+        let am = ds();
         om.exports = (r, e={}) => {
             let t = (i, n={}) => {
                 let s = e.escapeInvalid && am.isInvalidBrace(n)
@@ -14292,7 +14292,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var um = x( (J4, lm) => {
+    let um = x( (J4, lm) => {
         u();
         "use strict";
         lm.exports = function(r) {
@@ -14300,10 +14300,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var bm = x( (e6, ym) => {
+    let bm = x( (e6, ym) => {
         u();
         "use strict";
-        var fm = um()
+        let fm = um()
           , Wt = (r, e, t) => {
             if (fm(r) === !1)
                 throw new TypeError("toRegexRange: expected the first argument to be a number");
@@ -14478,10 +14478,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ym.exports = Wt
     }
     );
-    var pl = x( (t6, Cm) => {
+    let pl = x( (t6, Cm) => {
         u();
         "use strict";
-        var iE = (Fn(),
+        let iE = (Fn(),
         Bn)
           , wm = bm()
           , vm = r => r !== null && typeof r == "object" && !Array.isArray(r)
@@ -14635,10 +14635,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Cm.exports = gs
     }
     );
-    var Om = x( (r6, Em) => {
+    let Om = x( (r6, Em) => {
         u();
         "use strict";
-        var cE = pl()
+        let cE = pl()
           , _m = ds()
           , pE = (r, e={}) => {
             let t = (i, n={}) => {
@@ -14683,10 +14683,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Em.exports = pE
     }
     );
-    var Pm = x( (i6, Rm) => {
+    let Pm = x( (i6, Rm) => {
         u();
         "use strict";
-        var dE = pl()
+        let dE = pl()
           , Tm = hs()
           , mr = ds()
           , Gt = (r="", e="", t=!1) => {
@@ -14766,7 +14766,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Rm.exports = hE
     }
     );
-    var Dm = x( (n6, Im) => {
+    let Dm = x( (n6, Im) => {
         u();
         "use strict";
         Im.exports = {
@@ -14819,10 +14819,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Nm = x( (s6, Mm) => {
+    let Nm = x( (s6, Mm) => {
         u();
         "use strict";
-        var mE = hs()
+        let mE = hs()
           , {MAX_LENGTH: qm, CHAR_BACKSLASH: dl, CHAR_BACKTICK: gE, CHAR_COMMA: yE, CHAR_DOT: bE, CHAR_LEFT_PARENTHESES: wE, CHAR_RIGHT_PARENTHESES: vE, CHAR_LEFT_CURLY_BRACE: xE, CHAR_RIGHT_CURLY_BRACE: kE, CHAR_LEFT_SQUARE_BRACKET: $m, CHAR_RIGHT_SQUARE_BRACKET: Lm, CHAR_DOUBLE_QUOTE: SE, CHAR_SINGLE_QUOTE: AE, CHAR_NO_BREAK_SPACE: CE, CHAR_ZERO_WIDTH_NOBREAK_SPACE: _E} = Dm()
           , EE = (r, e={}) => {
             if (typeof r != "string")
@@ -15059,10 +15059,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Mm.exports = EE
     }
     );
-    var jm = x( (a6, Fm) => {
+    let jm = x( (a6, Fm) => {
         u();
         "use strict";
-        var Bm = hs()
+        let Bm = hs()
           , OE = Om()
           , TE = Pm()
           , RE = Nm()
@@ -15095,10 +15095,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Fm.exports = Le
     }
     );
-    var Di = x( (o6, Wm) => {
+    let Di = x( (o6, Wm) => {
         u();
         "use strict";
-        var PE = (et(),
+        let PE = (et(),
         Ur)
           , at = "\\\\/"
           , zm = `[^${at}]`
@@ -15257,10 +15257,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var qi = x(Re => {
+    let qi = x(Re => {
         u();
         "use strict";
-        var UE = (et(),
+        let UE = (et(),
         Ur)
           , VE = m.platform === "win32"
           , {REGEX_BACKSLASH: HE, REGEX_REMOVE_BACKSLASH: WE, REGEX_SPECIAL_CHARS: GE, REGEX_SPECIAL_CHARS_GLOBAL: QE} = Di();
@@ -15297,10 +15297,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var eg = x( (u6, Jm) => {
+    let eg = x( (u6, Jm) => {
         u();
         "use strict";
-        var Gm = qi()
+        let Gm = qi()
           , {CHAR_ASTERISK: gl, CHAR_AT: YE, CHAR_BACKWARD_SLASH: $i, CHAR_COMMA: KE, CHAR_DOT: yl, CHAR_EXCLAMATION_MARK: bl, CHAR_FORWARD_SLASH: Qm, CHAR_LEFT_CURLY_BRACE: wl, CHAR_LEFT_PARENTHESES: vl, CHAR_LEFT_SQUARE_BRACKET: XE, CHAR_PLUS: ZE, CHAR_QUESTION_MARK: Ym, CHAR_RIGHT_CURLY_BRACE: JE, CHAR_RIGHT_PARENTHESES: Km, CHAR_RIGHT_SQUARE_BRACKET: e2} = Di()
           , Xm = r => r === Qm || r === $i
           , Zm = r => {
@@ -15523,10 +15523,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Jm.exports = t2
     }
     );
-    var ig = x( (f6, rg) => {
+    let ig = x( (f6, rg) => {
         u();
         "use strict";
-        var bs = Di()
+        let bs = Di()
           , Me = qi()
           , {MAX_LENGTH: ws, POSIX_REGEX_SOURCE: r2, REGEX_NON_SPECIAL_CHARS: i2, REGEX_SPECIAL_CHARS_BACKREF: n2, REPLACEMENTS: tg} = bs
           , s2 = (r, e) => {
@@ -16273,10 +16273,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         rg.exports = xl
     }
     );
-    var sg = x( (c6, ng) => {
+    let sg = x( (c6, ng) => {
         u();
         "use strict";
-        var a2 = (et(),
+        let a2 = (et(),
         Ur)
           , o2 = eg()
           , kl = ig()
@@ -16409,16 +16409,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ng.exports = de
     }
     );
-    var og = x( (p6, ag) => {
+    let og = x( (p6, ag) => {
         u();
         "use strict";
         ag.exports = sg()
     }
     );
-    var dg = x( (d6, pg) => {
+    let dg = x( (d6, pg) => {
         u();
         "use strict";
-        var lg = (Fn(),
+        let lg = (Fn(),
         Bn)
           , ug = jm()
           , ot = og()
@@ -16687,7 +16687,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         return Ze.DEBUG && console.timeEnd("Finding changed files"),
         [s, i]
     }
-    var hg, bg, wg, vg = P( () => {
+    let hg, bg, wg, vg = P( () => {
         u();
         ft();
         et();
@@ -16703,7 +16703,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     }
     );
     function xg() {}
-    var kg = P( () => {
+    let kg = P( () => {
         u()
     }
     );
@@ -16735,7 +16735,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function Cl(r) {
         return r === null ? new Set : new Set(Sg(r, me.dirname(r), new Set))
     }
-    var m2, g2, y2, Ag = P( () => {
+    let m2, g2, y2, Ag = P( () => {
         u();
         ft();
         et();
@@ -16807,7 +16807,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             return f
         }
     }
-    var Cg, _g, _l, Eg = P( () => {
+    let Cg, _g, _l, Eg = P( () => {
         u();
         ft();
         Cg = pe(Fs());
@@ -16835,11 +16835,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             n.name === "import" && (n.params === '"tailwindcss/base"' || n.params === "'tailwindcss/base'" ? (n.name = "tailwind",
             n.params = "base") : n.params === '"tailwindcss/components"' || n.params === "'tailwindcss/components'" ? (n.name = "tailwind",
             n.params = "components") : n.params === '"tailwindcss/utilities"' || n.params === "'tailwindcss/utilities'" ? (n.name = "tailwind",
-            n.params = "utilities") : (n.params === '"tailwindcss/screens"' || n.params === "'tailwindcss/screens'" || n.params === '"tailwindcss/variants"' || n.params === "'tailwindcss/variants'") && (n.name = "tailwind",
-            n.params = "variants")),
-            n.name === "tailwind" && (n.params === "screens" && (n.params = "variants"),
+            n.params = "utilities") : (n.params === '"tailwindcss/screens"' || n.params === "'tailwindcss/screens'" || n.params === '"tailwindcss/letiants"' || n.params === "'tailwindcss/letiants'") && (n.name = "tailwind",
+            n.params = "letiants")),
+            n.name === "tailwind" && (n.params === "screens" && (n.params = "letiants"),
             e.add(n.params)),
-            ["layer", "responsive", "variants"].includes(n.name) && (["responsive", "variants"].includes(n.name) && G.warn(`${n.name}-at-rule-deprecated`, [`The \`@${n.name}\` directive has been deprecated in Tailwind CSS v3.0.`, "Use `@layer utilities` or `@layer components` instead.", "https://tailwindcss.com/docs/upgrade-guide#replace-variants-with-layer"]),
+            ["layer", "responsive", "letiants"].includes(n.name) && (["responsive", "letiants"].includes(n.name) && G.warn(`${n.name}-at-rule-deprecated`, [`The \`@${n.name}\` directive has been deprecated in Tailwind CSS v3.0.`, "Use `@layer utilities` or `@layer components` instead.", "https://tailwindcss.com/docs/upgrade-guide#replace-letiants-with-layer"]),
             t.add(n))
         }
         ),
@@ -16851,15 +16851,15 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 } else if (n.name === "responsive") {
                     if (!e.has("utilities"))
                         throw n.error("`@responsive` is used but `@tailwind utilities` is missing.")
-                } else if (n.name === "variants" && !e.has("utilities"))
-                    throw n.error("`@variants` is used but `@tailwind utilities` is missing.")
+                } else if (n.name === "letiants" && !e.has("utilities"))
+                    throw n.error("`@letiants` is used but `@tailwind utilities` is missing.")
         }
         return {
             tailwindDirectives: e,
             applyDirectives: i
         }
     }
-    var Og = P( () => {
+    let Og = P( () => {
         u();
         Be()
     }
@@ -16884,7 +16884,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function Tg(r, e) {
         e(r) !== !1 && r.each?.(t => Tg(t, e))
     }
-    var Rg = P( () => {
+    let Rg = P( () => {
         u()
     }
     );
@@ -16905,7 +16905,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function Ig(r) {
         return r && x2.test(r) ? r.replace(Pg, "\\$&") : r || ""
     }
-    var Pg, x2, Dg = P( () => {
+    let Pg, x2, Dg = P( () => {
         u();
         Pg = /[\\^$.*+?()[\]{}|]/g,
         x2 = RegExp(Pg.source)
@@ -16976,7 +16976,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
         return r
     }
-    var S2, A2, $g = P( () => {
+    let S2, A2, $g = P( () => {
         u();
         Dg();
         zt();
@@ -17019,7 +17019,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             defaults: new Set,
             components: new Set,
             utilities: new Set,
-            variants: new Set
+            letiants: new Set
         };
         for (let[n,s] of t)
             i[n.layer].add(s);
@@ -17031,7 +17031,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 base: null,
                 components: null,
                 utilities: null,
-                variants: null
+                letiants: null
             };
             if (e.walkAtRules(y => {
                 y.name === "tailwind" && Object.keys(t).includes(y.params) && (t[y.params] = y)
@@ -17071,7 +17071,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             bt.DEBUG && console.time("Build stylesheet"),
             (r.stylesheetCache === null || r.classCache.size !== o) && (r.stylesheetCache = T2([...r.ruleCache], r)),
             bt.DEBUG && console.timeEnd("Build stylesheet");
-            let {defaults: c, base: f, components: d, utilities: p, variants: h} = r.stylesheetCache;
+            let {defaults: c, base: f, components: d, utilities: p, letiants: h} = r.stylesheetCache;
             t.base && (t.base.before(Qt([...c, ...f], t.base.source, {
                 layer: "base"
             })),
@@ -17089,11 +17089,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 return w === "components" ? t.components !== null : w === "utilities" ? t.utilities !== null : !0
             }
             );
-            t.variants ? (t.variants.before(Qt(b, t.variants.source, {
-                layer: "variants"
+            t.letiants ? (t.letiants.before(Qt(b, t.letiants.source, {
+                layer: "letiants"
             })),
-            t.variants.remove()) : b.length > 0 && e.append(Qt(b, e.source, {
-                layer: "variants"
+            t.letiants.remove()) : b.length > 0 && e.append(Qt(b, e.source, {
+                layer: "letiants"
             })),
             e.source.end = e.source.end ?? e.source.start;
             let v = b.some(y => y.raws.tailwind?.parentLayer === "utilities");
@@ -17107,7 +17107,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             )
         }
     }
-    var Lg, bt, Mg, Ng, Li, Bg = P( () => {
+    let Lg, bt, Mg, Ng, Li, Bg = P( () => {
         u();
         ft();
         Lg = pe(Fs());
@@ -17370,7 +17370,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             Vg(e, r, t)
         }
     }
-    var vs, R2, Hg = P( () => {
+    let vs, R2, Hg = P( () => {
         u();
         Ot();
         vs = pe(it());
@@ -17382,7 +17382,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         vs.default)()
     }
     );
-    var Wg = x( (nq, ks) => {
+    let Wg = x( (nq, ks) => {
         u();
         (function() {
             "use strict";
@@ -17390,9 +17390,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 if (!i)
                     return null;
                 r.caseSensitive || (i = i.toLowerCase());
-                var a = r.threshold === null ? null : r.threshold * i.length, o = r.thresholdAbsolute, l;
+                let a = r.threshold === null ? null : r.threshold * i.length, o = r.thresholdAbsolute, l;
                 a !== null && o !== null ? l = Math.min(a, o) : a !== null ? l = a : o !== null ? l = o : l = null;
-                var c, f, d, p, h, b = n.length;
+                let c, f, d, p, h, b = n.length;
                 for (h = 0; h < b; h++)
                     if (f = n[h],
                     s && (f = f[s]),
@@ -17411,10 +17411,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             r.returnWinningObject = null,
             r.returnFirstMatch = !1,
             typeof ks != "undefined" && ks.exports ? ks.exports = r : window.didYouMean = r;
-            var e = Math.pow(2, 32) - 1;
+            let e = Math.pow(2, 32) - 1;
             function t(i, n, s) {
                 s = s || s === 0 ? s : e;
-                var a = i.length
+                let a = i.length
                   , o = n.length;
                 if (a === 0)
                     return Math.min(s + 1, o);
@@ -17422,7 +17422,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                     return Math.min(s + 1, a);
                 if (Math.abs(a - o) > s)
                     return s + 1;
-                var l = [], c, f, d, p, h;
+                let l = [], c, f, d, p, h;
                 for (c = 0; c <= o; c++)
                     l[c] = [c];
                 for (f = 0; f <= a; f++)
@@ -17445,9 +17445,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         )()
     }
     );
-    var Qg = x( (sq, Gg) => {
+    let Qg = x( (sq, Gg) => {
         u();
-        var ql = "(".charCodeAt(0)
+        let ql = "(".charCodeAt(0)
           , $l = ")".charCodeAt(0)
           , Ss = "'".charCodeAt(0)
           , Ll = '"'.charCodeAt(0)
@@ -17461,7 +17461,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           , B2 = "+".charCodeAt(0)
           , F2 = /^[a-f0-9?-]+$/i;
         Gg.exports = function(r) {
-            for (var e = [], t = r, i, n, s, a, o, l, c, f, d = 0, p = t.charCodeAt(d), h = t.length, b = [{
+            for (let e = [], t = r, i, n, s, a, o, l, c, f, d = 0, p = t.charCodeAt(d), h = t.length, b = [{
                 nodes: e
             }], v = 0, y, w = "", k = "", S = ""; d < h; )
                 if (p <= 32) {
@@ -17642,10 +17642,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Kg = x( (aq, Yg) => {
+    let Kg = x( (aq, Yg) => {
         u();
         Yg.exports = function r(e, t, i) {
-            var n, s, a, o;
+            let n, s, a, o;
             for (n = 0,
             s = e.length; n < s; n += 1)
                 a = e[n],
@@ -17655,16 +17655,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var ey = x( (oq, Jg) => {
+    let ey = x( (oq, Jg) => {
         u();
         function Xg(r, e) {
-            var t = r.type, i = r.value, n, s;
+            let t = r.type, i = r.value, n, s;
             return e && (s = e(r)) !== void 0 ? s : t === "word" || t === "space" ? i : t === "string" ? (n = r.quote || "",
             n + i + (r.unclosed ? "" : n)) : t === "comment" ? "/*" + i + (r.unclosed ? "" : "*/") : t === "div" ? (r.before || "") + i + (r.after || "") : Array.isArray(r.nodes) ? (n = Zg(r.nodes, e),
             t !== "function" ? n : i + "(" + (r.before || "") + n + (r.after || "") + (r.unclosed ? "" : ")")) : i
         }
         function Zg(r, e) {
-            var t, i;
+            let t, i;
             if (Array.isArray(r)) {
                 for (t = "",
                 i = r.length - 1; ~i; i -= 1)
@@ -17676,27 +17676,27 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Jg.exports = Zg
     }
     );
-    var ry = x( (lq, ty) => {
+    let ry = x( (lq, ty) => {
         u();
-        var Cs = "-".charCodeAt(0)
+        let Cs = "-".charCodeAt(0)
           , _s = "+".charCodeAt(0)
           , Fl = ".".charCodeAt(0)
           , j2 = "e".charCodeAt(0)
           , z2 = "E".charCodeAt(0);
         function U2(r) {
-            var e = r.charCodeAt(0), t;
+            let e = r.charCodeAt(0), t;
             if (e === _s || e === Cs) {
                 if (t = r.charCodeAt(1),
                 t >= 48 && t <= 57)
                     return !0;
-                var i = r.charCodeAt(2);
+                let i = r.charCodeAt(2);
                 return t === Fl && i >= 48 && i <= 57
             }
             return e === Fl ? (t = r.charCodeAt(1),
             t >= 48 && t <= 57) : e >= 48 && e <= 57
         }
         ty.exports = function(r) {
-            var e = 0, t = r.length, i, n, s;
+            let e = 0, t = r.length, i, n, s;
             if (t === 0 || !U2(r))
                 return !1;
             for (i = r.charCodeAt(e),
@@ -17723,9 +17723,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var ay = x( (uq, sy) => {
+    let ay = x( (uq, sy) => {
         u();
-        var V2 = Qg()
+        let V2 = Qg()
           , iy = Kg()
           , ny = ey();
         function $t(r) {
@@ -17893,7 +17893,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             )
         }
     }
-    var Mi, oy, jl, Q2, py = P( () => {
+    let Mi, oy, jl, Q2, py = P( () => {
         u();
         Mi = pe(Ra()),
         oy = pe(Wg());
@@ -17924,7 +17924,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             )
         }
     }
-    var hy = P( () => {
+    let hy = P( () => {
         u();
         Zn();
         Yn()
@@ -18004,7 +18004,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
         }
     }
-    var Es, my, Z2, Vl, gy = P( () => {
+    let Es, my, Z2, Vl, gy = P( () => {
         u();
         Ot();
         Es = pe(it());
@@ -18054,7 +18054,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             r(e)
         }
     }
-    var yy, eO, by = P( () => {
+    let yy, eO, by = P( () => {
         u();
         yy = {
             atrule: ["name", "params"],
@@ -18108,7 +18108,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         let e = /^-?\d*.?\d+([\w%]+)?$/g.exec(r);
         return e ? e[1] ?? tO : null
     }
-    var tO, wy = P( () => {
+    let tO, wy = P( () => {
         u();
         tO = Symbol("unitless-number")
     }
@@ -18147,7 +18147,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             iO(r)
         }
     }
-    var vy = P( () => {
+    let vy = P( () => {
         u()
     }
     );
@@ -18182,7 +18182,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             Gl(s)(e, t)
         }
     }
-    var xy = P( () => {
+    let xy = P( () => {
         u();
         Og();
         Bg();
@@ -18220,13 +18220,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ),
         t || null
     }
-    var Sy = P( () => {
+    let Sy = P( () => {
         u();
         ft();
         et()
     }
     );
-    var Ay = x( (Wq, Ql) => {
+    let Ay = x( (Wq, Ql) => {
         u();
         Eg();
         xy();
@@ -18265,17 +18265,17 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Ql.exports.postcss = !0
     }
     );
-    var _y = x( (Gq, Cy) => {
+    let _y = x( (Gq, Cy) => {
         u();
         Cy.exports = Ay()
     }
     );
-    var Yl = x( (Qq, Ey) => {
+    let Yl = x( (Qq, Ey) => {
         u();
         Ey.exports = () => ["and_chr 114", "and_uc 15.5", "chrome 114", "chrome 113", "chrome 109", "edge 114", "firefox 114", "ios_saf 16.5", "ios_saf 16.4", "ios_saf 16.3", "ios_saf 16.1", "opera 99", "safari 16.5", "samsung 21"]
     }
     );
-    var Rs = {};
+    let Rs = {};
     Ge(Rs, {
         agents: () => nO,
         feature: () => sO
@@ -18820,7 +18820,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
         }
     }
-    var nO, Ps = P( () => {
+    let nO, Ps = P( () => {
         u();
         nO = {
             ie: {
@@ -18911,13 +18911,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Oy = x( () => {
+    let Oy = x( () => {
         u()
     }
     );
-    var _e = x( (Xq, Lt) => {
+    let _e = x( (Xq, Lt) => {
         u();
-        var {list: Kl} = $e();
+        let {list: Kl} = $e();
         Lt.exports.error = function(r) {
             let e = new Error(r);
             throw e.autoprefixer = !0,
@@ -18956,9 +18956,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Mt = x( (Zq, Py) => {
+    let Mt = x( (Zq, Py) => {
         u();
-        var aO = Yl()
+        let aO = Yl()
           , Ty = (Ps(),
         Rs).agents
           , oO = _e()
@@ -19004,7 +19004,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Py.exports = Ry
     }
     );
-    var Ni = x( (Jq, Iy) => {
+    let Ni = x( (Jq, Iy) => {
         u();
         Iy.exports = {
             prefix(r) {
@@ -19017,9 +19017,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var wr = x( (e$, qy) => {
+    let wr = x( (e$, qy) => {
         u();
-        var lO = Mt()
+        let lO = Mt()
           , Dy = Ni()
           , uO = _e();
         function Xl(r, e) {
@@ -19031,7 +19031,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             }
             return t
         }
-        var Is = class {
+        let Is = class {
             static hack(e) {
                 return this.hacks || (this.hacks = {}),
                 e.names.map(t => (this.hacks[t] = e,
@@ -19077,9 +19077,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         qy.exports = Is
     }
     );
-    var j = x( (t$, My) => {
+    let j = x( (t$, My) => {
         u();
-        var fO = wr()
+        let fO = wr()
           , cO = Mt()
           , $y = _e()
           , Ly = class extends fO {
@@ -19171,7 +19171,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         My.exports = Ly
     }
     );
-    var By = x( (r$, Ny) => {
+    let By = x( (r$, Ny) => {
         u();
         Ny.exports = function r(e) {
             return {
@@ -19183,9 +19183,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var zy = x( (i$, jy) => {
+    let zy = x( (i$, jy) => {
         u();
-        var pO = By()
+        let pO = By()
           , dO = wr()
           , Zl = _e()
           , hO = /(min|max)-resolution\s*:\s*\d*\.?\d+(dppx|dpcm|dpi|x)/gi
@@ -19238,9 +19238,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         jy.exports = Fy
     }
     );
-    var Vy = x( (n$, Uy) => {
+    let Vy = x( (n$, Uy) => {
         u();
-        var Jl = "(".charCodeAt(0)
+        let Jl = "(".charCodeAt(0)
           , eu = ")".charCodeAt(0)
           , Ds = "'".charCodeAt(0)
           , tu = '"'.charCodeAt(0)
@@ -19254,7 +19254,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           , bO = "+".charCodeAt(0)
           , wO = /^[a-f0-9?-]+$/i;
         Uy.exports = function(r) {
-            for (var e = [], t = r, i, n, s, a, o, l, c, f, d = 0, p = t.charCodeAt(d), h = t.length, b = [{
+            for (let e = [], t = r, i, n, s, a, o, l, c, f, d = 0, p = t.charCodeAt(d), h = t.length, b = [{
                 nodes: e
             }], v = 0, y, w = "", k = "", S = ""; d < h; )
                 if (p <= 32) {
@@ -19435,10 +19435,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Wy = x( (s$, Hy) => {
+    let Wy = x( (s$, Hy) => {
         u();
         Hy.exports = function r(e, t, i) {
-            var n, s, a, o;
+            let n, s, a, o;
             for (n = 0,
             s = e.length; n < s; n += 1)
                 a = e[n],
@@ -19448,16 +19448,16 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Ky = x( (a$, Yy) => {
+    let Ky = x( (a$, Yy) => {
         u();
         function Gy(r, e) {
-            var t = r.type, i = r.value, n, s;
+            let t = r.type, i = r.value, n, s;
             return e && (s = e(r)) !== void 0 ? s : t === "word" || t === "space" ? i : t === "string" ? (n = r.quote || "",
             n + i + (r.unclosed ? "" : n)) : t === "comment" ? "/*" + i + (r.unclosed ? "" : "*/") : t === "div" ? (r.before || "") + i + (r.after || "") : Array.isArray(r.nodes) ? (n = Qy(r.nodes, e),
             t !== "function" ? n : i + "(" + (r.before || "") + n + (r.after || "") + (r.unclosed ? "" : ")")) : i
         }
         function Qy(r, e) {
-            var t, i;
+            let t, i;
             if (Array.isArray(r)) {
                 for (t = "",
                 i = r.length - 1; ~i; i -= 1)
@@ -19469,27 +19469,27 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Yy.exports = Qy
     }
     );
-    var Zy = x( (o$, Xy) => {
+    let Zy = x( (o$, Xy) => {
         u();
-        var $s = "-".charCodeAt(0)
+        let $s = "-".charCodeAt(0)
           , Ls = "+".charCodeAt(0)
           , su = ".".charCodeAt(0)
           , vO = "e".charCodeAt(0)
           , xO = "E".charCodeAt(0);
         function kO(r) {
-            var e = r.charCodeAt(0), t;
+            let e = r.charCodeAt(0), t;
             if (e === Ls || e === $s) {
                 if (t = r.charCodeAt(1),
                 t >= 48 && t <= 57)
                     return !0;
-                var i = r.charCodeAt(2);
+                let i = r.charCodeAt(2);
                 return t === su && i >= 48 && i <= 57
             }
             return e === su ? (t = r.charCodeAt(1),
             t >= 48 && t <= 57) : e >= 48 && e <= 57
         }
         Xy.exports = function(r) {
-            var e = 0, t = r.length, i, n, s;
+            let e = 0, t = r.length, i, n, s;
             if (t === 0 || !kO(r))
                 return !1;
             for (i = r.charCodeAt(e),
@@ -19516,9 +19516,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Ms = x( (l$, tb) => {
+    let Ms = x( (l$, tb) => {
         u();
-        var SO = Vy()
+        let SO = Vy()
           , Jy = Wy()
           , eb = Ky();
         function Nt(r) {
@@ -19540,9 +19540,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         tb.exports = Nt
     }
     );
-    var ab = x( (u$, sb) => {
+    let ab = x( (u$, sb) => {
         u();
-        var {list: AO} = $e()
+        let {list: AO} = $e()
           , rb = Ms()
           , CO = Mt()
           , ib = Ni()
@@ -19735,9 +19735,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         sb.exports = nb
     }
     );
-    var xr = x( (f$, lb) => {
+    let xr = x( (f$, lb) => {
         u();
-        var _O = _e()
+        let _O = _e()
           , ob = class {
             constructor(e, t, i, n) {
                 this.unprefixed = e,
@@ -19753,9 +19753,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         lb.exports = ob
     }
     );
-    var He = x( (c$, fb) => {
+    let He = x( (c$, fb) => {
         u();
-        var EO = wr()
+        let EO = wr()
           , OO = xr()
           , TO = Ni()
           , RO = _e()
@@ -19826,14 +19826,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         fb.exports = ub
     }
     );
-    var Bt = x( (p$, cb) => {
+    let Bt = x( (p$, cb) => {
         u();
         cb.exports = {}
     }
     );
-    var ou = x( (d$, hb) => {
+    let ou = x( (d$, hb) => {
         u();
-        var pb = Ms()
+        let pb = Ms()
           , PO = He()
           , IO = Bt().insertAreas
           , DO = /(^|[^-])linear-gradient\(\s*(top|left|right|bottom)/i
@@ -19849,7 +19849,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
               , t = r.parent.some(i => i.prop === "grid-template-columns");
             return e && t
         }
-        var db = class {
+        let db = class {
             constructor(e) {
                 this.prefixes = e
             }
@@ -20213,7 +20213,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         hb.exports = db
     }
     );
-    var gb = x( (h$, mb) => {
+    let gb = x( (h$, mb) => {
         u();
         mb.exports = {
             A: {
@@ -20287,12 +20287,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var vb = x( (m$, wb) => {
+    let vb = x( (m$, wb) => {
         u();
         function yb(r) {
             return r[r.length - 1]
         }
-        var bb = {
+        let bb = {
             parse(r) {
                 let e = [""]
                   , t = [e];
@@ -20328,9 +20328,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         wb.exports = bb
     }
     );
-    var Cb = x( (g$, Ab) => {
+    let Cb = x( (g$, Ab) => {
         u();
-        var BO = gb()
+        let BO = gb()
           , {feature: FO} = (Ps(),
         Rs)
           , {parse: jO} = $e()
@@ -20347,7 +20347,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 /y/.test(i) && kb.push(r + " " + t)
             }
         }
-        var Sb = class {
+        let Sb = class {
             constructor(e, t) {
                 this.Prefixes = e,
                 this.all = t
@@ -20491,9 +20491,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Ab.exports = Sb
     }
     );
-    var Ob = x( (y$, Eb) => {
+    let Ob = x( (y$, Eb) => {
         u();
-        var _b = class {
+        let _b = class {
             constructor(e, t) {
                 this.prefix = t,
                 this.prefixed = e.prefixed(this.prefix),
@@ -20531,9 +20531,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Eb.exports = _b
     }
     );
-    var kr = x( (b$, Rb) => {
+    let kr = x( (b$, Rb) => {
         u();
-        var {list: HO} = $e()
+        let {list: HO} = $e()
           , WO = Ob()
           , GO = wr()
           , QO = Mt()
@@ -20618,9 +20618,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Rb.exports = Tb
     }
     );
-    var Db = x( (w$, Ib) => {
+    let Db = x( (w$, Ib) => {
         u();
-        var KO = wr()
+        let KO = wr()
           , Pb = class extends KO {
             add(e, t) {
                 let i = t + e.name;
@@ -20641,9 +20641,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Ib.exports = Pb
     }
     );
-    var $b = x( (v$, qb) => {
+    let $b = x( (v$, qb) => {
         u();
-        var XO = kr()
+        let XO = kr()
           , uu = class extends XO {
             prefixed(e) {
                 return e === "-webkit-" ? ":-webkit-full-screen" : e === "-moz-" ? ":-moz-full-screen" : `:${e}fullscreen`
@@ -20654,9 +20654,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         qb.exports = uu
     }
     );
-    var Mb = x( (x$, Lb) => {
+    let Mb = x( (x$, Lb) => {
         u();
-        var ZO = kr()
+        let ZO = kr()
           , fu = class extends ZO {
             possible() {
                 return super.possible().concat(["-moz- old", "-ms- old"])
@@ -20670,9 +20670,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Lb.exports = fu
     }
     );
-    var Bb = x( (k$, Nb) => {
+    let Bb = x( (k$, Nb) => {
         u();
-        var JO = kr()
+        let JO = kr()
           , cu = class extends JO {
             prefixed(e) {
                 return e === "-ms-" ? ":-ms-input-placeholder" : `:${e}placeholder-shown`
@@ -20683,9 +20683,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Nb.exports = cu
     }
     );
-    var jb = x( (S$, Fb) => {
+    let jb = x( (S$, Fb) => {
         u();
-        var eT = kr()
+        let eT = kr()
           , tT = _e()
           , pu = class extends eT {
             constructor(e, t, i) {
@@ -20701,7 +20701,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Fb.exports = pu
     }
     );
-    var Pe = x( (A$, zb) => {
+    let Pe = x( (A$, zb) => {
         u();
         zb.exports = function(r) {
             let e;
@@ -20711,9 +20711,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var Wb = x( (C$, Hb) => {
+    let Wb = x( (C$, Hb) => {
         u();
-        var Ub = $e().list
+        let Ub = $e().list
           , Vb = Pe()
           , rT = j()
           , Sr = class extends rT {
@@ -20747,9 +20747,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Hb.exports = Sr
     }
     );
-    var Yb = x( (_$, Qb) => {
+    let Yb = x( (_$, Qb) => {
         u();
-        var Gb = Pe()
+        let Gb = Pe()
           , iT = j()
           , du = class extends iT {
             prefixed(e, t) {
@@ -20770,9 +20770,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Qb.exports = du
     }
     );
-    var Xb = x( (E$, Kb) => {
+    let Xb = x( (E$, Kb) => {
         u();
-        var nT = j()
+        let nT = j()
           , hu = class extends nT {
             check(e) {
                 let t = e.value;
@@ -20784,9 +20784,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Kb.exports = hu
     }
     );
-    var Jb = x( (O$, Zb) => {
+    let Jb = x( (O$, Zb) => {
         u();
-        var sT = j()
+        let sT = j()
           , mu = class extends sT {
             insert(e, t, i, n) {
                 if (t !== "-ms-")
@@ -20819,9 +20819,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Zb.exports = mu
     }
     );
-    var tw = x( (T$, ew) => {
+    let tw = x( (T$, ew) => {
         u();
-        var aT = j()
+        let aT = j()
           , gu = class extends aT {
             check(e) {
                 return !e.value.split(/\s+/).some(t => {
@@ -20836,9 +20836,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ew.exports = gu
     }
     );
-    var iw = x( (R$, rw) => {
+    let iw = x( (R$, rw) => {
         u();
-        var oT = Pe()
+        let oT = Pe()
           , lT = j()
           , yu = class extends lT {
             insert(e, t, i) {
@@ -20869,9 +20869,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         rw.exports = yu
     }
     );
-    var sw = x( (P$, nw) => {
+    let sw = x( (P$, nw) => {
         u();
-        var uT = Pe()
+        let uT = Pe()
           , fT = j()
           , bu = class extends fT {
             normalize() {
@@ -20888,9 +20888,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         nw.exports = bu
     }
     );
-    var ow = x( (I$, aw) => {
+    let ow = x( (I$, aw) => {
         u();
-        var cT = Pe()
+        let cT = Pe()
           , pT = j()
           , wu = class extends pT {
             set(e, t) {
@@ -20903,9 +20903,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         aw.exports = wu
     }
     );
-    var uw = x( (D$, lw) => {
+    let uw = x( (D$, lw) => {
         u();
-        var dT = j()
+        let dT = j()
           , Ar = Bt()
           , vu = class extends dT {
             insert(e, t, i, n) {
@@ -20927,9 +20927,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         lw.exports = vu
     }
     );
-    var cw = x( (q$, fw) => {
+    let cw = x( (q$, fw) => {
         u();
-        var hT = j()
+        let hT = j()
           , Bi = Bt()
           , xu = class extends hT {
             insert(e, t, i) {
@@ -20948,9 +20948,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         fw.exports = xu
     }
     );
-    var dw = x( ($$, pw) => {
+    let dw = x( ($$, pw) => {
         u();
-        var mT = j()
+        let mT = j()
           , ku = class extends mT {
             check(e) {
                 let t = e.value;
@@ -20970,9 +20970,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         pw.exports = ku
     }
     );
-    var gw = x( (L$, mw) => {
+    let gw = x( (L$, mw) => {
         u();
-        var hw = Pe()
+        let hw = Pe()
           , gT = j()
           , Cr = class extends gT {
             check(e) {
@@ -21004,9 +21004,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         mw.exports = Cr
     }
     );
-    var bw = x( (M$, yw) => {
+    let bw = x( (M$, yw) => {
         u();
-        var yT = j()
+        let yT = j()
           , bT = _e()
           , Su = class extends yT {
             constructor(e, t, i) {
@@ -21019,9 +21019,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         yw.exports = Su
     }
     );
-    var xw = x( (N$, vw) => {
+    let xw = x( (N$, vw) => {
         u();
-        var ww = Pe()
+        let ww = Pe()
           , wT = j()
           , Au = class extends wT {
             normalize() {
@@ -21044,9 +21044,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         vw.exports = Au
     }
     );
-    var Sw = x( (B$, kw) => {
+    let Sw = x( (B$, kw) => {
         u();
-        var vT = j()
+        let vT = j()
           , Cu = class extends vT {
             normalize() {
                 return this.name.replace("box-image", "border")
@@ -21062,9 +21062,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         kw.exports = Cu
     }
     );
-    var Cw = x( (F$, Aw) => {
+    let Cw = x( (F$, Aw) => {
         u();
-        var xT = j()
+        let xT = j()
           , lt = class extends xT {
             insert(e, t, i) {
                 let n = e.prop === "mask-composite", s;
@@ -21099,9 +21099,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Aw.exports = lt
     }
     );
-    var Ow = x( (j$, Ew) => {
+    let Ow = x( (j$, Ew) => {
         u();
-        var _w = Pe()
+        let _w = Pe()
           , kT = j()
           , _r = class extends kT {
             prefixed(e, t) {
@@ -21127,9 +21127,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Ew.exports = _r
     }
     );
-    var Rw = x( (z$, Tw) => {
+    let Rw = x( (z$, Tw) => {
         u();
-        var ST = j()
+        let ST = j()
           , _u = class extends ST {
             set(e, t) {
                 return t === "-ms-" && e.value === "contain" && (e.value = "element"),
@@ -21145,9 +21145,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Tw.exports = _u
     }
     );
-    var Dw = x( (U$, Iw) => {
+    let Dw = x( (U$, Iw) => {
         u();
-        var Pw = Pe()
+        let Pw = Pe()
           , AT = j()
           , Eu = class extends AT {
             normalize() {
@@ -21170,9 +21170,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Iw.exports = Eu
     }
     );
-    var $w = x( (V$, qw) => {
+    let $w = x( (V$, qw) => {
         u();
-        var CT = j()
+        let CT = j()
           , Ou = class extends CT {
             prefixed(e, t) {
                 return `${t}column-${e}`
@@ -21196,9 +21196,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         qw.exports = Ou
     }
     );
-    var Mw = x( (H$, Lw) => {
+    let Mw = x( (H$, Lw) => {
         u();
-        var _T = j()
+        let _T = j()
           , Tu = class extends _T {
             prefixed(e, t) {
                 return t + "print-color-adjust"
@@ -21212,9 +21212,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Lw.exports = Tu
     }
     );
-    var Bw = x( (W$, Nw) => {
+    let Bw = x( (W$, Nw) => {
         u();
-        var ET = j()
+        let ET = j()
           , Er = class extends ET {
             insert(e, t, i) {
                 if (t === "-ms-") {
@@ -21248,9 +21248,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Nw.exports = Er
     }
     );
-    var jw = x( (G$, Fw) => {
+    let jw = x( (G$, Fw) => {
         u();
-        var OT = j()
+        let OT = j()
           , Ru = class extends OT {
             set(e, t) {
                 return e.value = e.value.replace(/\s+fill(\s)/, "$1"),
@@ -21262,9 +21262,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Fw.exports = Ru
     }
     );
-    var Vw = x( (Q$, Uw) => {
+    let Vw = x( (Q$, Uw) => {
         u();
-        var zw = Pe()
+        let zw = Pe()
           , TT = j()
           , Or = class extends TT {
             prefixed(e, t) {
@@ -21295,9 +21295,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Uw.exports = Or
     }
     );
-    var Ww = x( (Y$, Hw) => {
+    let Ww = x( (Y$, Hw) => {
         u();
-        var RT = j()
+        let RT = j()
           , We = class extends RT {
             prefixed(e, t) {
                 return t === "-moz-" ? t + (We.toMozilla[e] || e) : super.prefixed(e, t)
@@ -21322,9 +21322,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Hw.exports = We
     }
     );
-    var Qw = x( (K$, Gw) => {
+    let Qw = x( (K$, Gw) => {
         u();
-        var PT = j()
+        let PT = j()
           , Pu = class extends PT {
             prefixed(e, t) {
                 return e.includes("-start") ? t + e.replace("-block-start", "-before") : t + e.replace("-block-end", "-after")
@@ -21338,9 +21338,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Gw.exports = Pu
     }
     );
-    var Kw = x( (X$, Yw) => {
+    let Kw = x( (X$, Yw) => {
         u();
-        var IT = j()
+        let IT = j()
           , {parseTemplate: DT, warnMissedAreas: qT, getGridGap: $T, warnGridGap: LT, inheritGridGap: MT} = Bt()
           , Iu = class extends IT {
             insert(e, t, i, n) {
@@ -21382,9 +21382,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Yw.exports = Iu
     }
     );
-    var Zw = x( (Z$, Xw) => {
+    let Zw = x( (Z$, Xw) => {
         u();
-        var NT = j()
+        let NT = j()
           , Du = class extends NT {
             prefixed(e, t) {
                 return t + e.replace("-inline", "")
@@ -21398,9 +21398,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Xw.exports = Du
     }
     );
-    var e0 = x( (J$, Jw) => {
+    let e0 = x( (J$, Jw) => {
         u();
-        var BT = j()
+        let BT = j()
           , qu = class extends BT {
             check(e) {
                 return !e.value.includes("flex-") && e.value !== "baseline"
@@ -21417,9 +21417,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Jw.exports = qu
     }
     );
-    var r0 = x( (eL, t0) => {
+    let r0 = x( (eL, t0) => {
         u();
-        var FT = j()
+        let FT = j()
           , Tr = class extends FT {
             keyframeParents(e) {
                 let {parent: t} = e;
@@ -21460,9 +21460,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         t0.exports = Tr
     }
     );
-    var s0 = x( (tL, n0) => {
+    let s0 = x( (tL, n0) => {
         u();
-        var i0 = Pe()
+        let i0 = Pe()
           , jT = j()
           , $u = class extends jT {
             normalize() {
@@ -21501,9 +21501,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         n0.exports = $u
     }
     );
-    var o0 = x( (rL, a0) => {
+    let o0 = x( (rL, a0) => {
         u();
-        var zT = j()
+        let zT = j()
           , Lu = class extends zT {
             check(e) {
                 return e.value === "pixelated"
@@ -21528,9 +21528,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         a0.exports = Lu
     }
     );
-    var u0 = x( (iL, l0) => {
+    let u0 = x( (iL, l0) => {
         u();
-        var UT = j()
+        let UT = j()
           , VT = _e()
           , Mu = class extends UT {
             constructor(e, t, i) {
@@ -21543,9 +21543,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         l0.exports = Mu
     }
     );
-    var c0 = x( (nL, f0) => {
+    let c0 = x( (nL, f0) => {
         u();
-        var HT = j()
+        let HT = j()
           , WT = _e()
           , Nu = class extends HT {
             constructor(e, t, i) {
@@ -21561,9 +21561,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         f0.exports = Nu
     }
     );
-    var d0 = x( (sL, p0) => {
+    let d0 = x( (sL, p0) => {
         u();
-        var GT = j()
+        let GT = j()
           , QT = ["none", "underline", "overline", "line-through", "blink", "inherit", "initial", "unset"]
           , Bu = class extends GT {
             check(e) {
@@ -21575,9 +21575,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         p0.exports = Bu
     }
     );
-    var g0 = x( (aL, m0) => {
+    let g0 = x( (aL, m0) => {
         u();
-        var h0 = Pe()
+        let h0 = Pe()
           , YT = j()
           , Rr = class extends YT {
             prefixed(e, t) {
@@ -21610,9 +21610,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         m0.exports = Rr
     }
     );
-    var b0 = x( (oL, y0) => {
+    let b0 = x( (oL, y0) => {
         u();
-        var KT = j()
+        let KT = j()
           , Fu = class extends KT {
             set(e, t) {
                 let i = e.value.toLowerCase();
@@ -21625,9 +21625,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         y0.exports = Fu
     }
     );
-    var v0 = x( (lL, w0) => {
+    let v0 = x( (lL, w0) => {
         u();
-        var XT = j()
+        let XT = j()
           , ju = Bt()
           , zu = class extends XT {
             insert(e, t, i) {
@@ -21647,9 +21647,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         w0.exports = zu
     }
     );
-    var S0 = x( (uL, k0) => {
+    let S0 = x( (uL, k0) => {
         u();
-        var ZT = j()
+        let ZT = j()
           , {prefixTrackProp: x0, prefixTrackValue: JT, autoplaceGridItems: eR, getGridGap: tR, inheritGridGap: rR} = Bt()
           , iR = ou()
           , Uu = class extends ZT {
@@ -21711,9 +21711,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         k0.exports = Uu
     }
     );
-    var C0 = x( (fL, A0) => {
+    let C0 = x( (fL, A0) => {
         u();
-        var nR = j()
+        let nR = j()
           , Vu = class extends nR {
             check(e) {
                 return !e.value.includes("flex-") && e.value !== "baseline"
@@ -21730,9 +21730,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         A0.exports = Vu
     }
     );
-    var E0 = x( (cL, _0) => {
+    let E0 = x( (cL, _0) => {
         u();
-        var sR = j()
+        let sR = j()
           , Hu = class extends sR {
             prefixed(e, t) {
                 return t + "scroll-chaining"
@@ -21750,14 +21750,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         _0.exports = Hu
     }
     );
-    var R0 = x( (pL, T0) => {
+    let R0 = x( (pL, T0) => {
         u();
-        var aR = j()
+        let aR = j()
           , {parseGridAreas: oR, warnMissedAreas: lR, prefixTrackProp: uR, prefixTrackValue: O0, getGridGap: fR, warnGridGap: cR, inheritGridGap: pR} = Bt();
         function dR(r) {
             return r.trim().slice(1, -1).split(/["']\s*["']?/g)
         }
-        var Wu = class extends aR {
+        let Wu = class extends aR {
             insert(e, t, i, n) {
                 if (t !== "-ms-")
                     return super.insert(e, t, i);
@@ -21813,9 +21813,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         T0.exports = Wu
     }
     );
-    var I0 = x( (dL, P0) => {
+    let I0 = x( (dL, P0) => {
         u();
-        var hR = j()
+        let hR = j()
           , Gu = class extends hR {
             set(e, t) {
                 return t === "-webkit-" && (e.value = e.value.replace(/\s*(right|left)\s*/i, "")),
@@ -21827,9 +21827,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         P0.exports = Gu
     }
     );
-    var q0 = x( (hL, D0) => {
+    let q0 = x( (hL, D0) => {
         u();
-        var mR = j()
+        let mR = j()
           , Qu = class extends mR {
             set(e, t) {
                 return e.prop === "text-decoration-skip-ink" && e.value === "auto" ? (e.prop = t + "text-decoration-skip",
@@ -21842,7 +21842,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         D0.exports = Qu
     }
     );
-    var F0 = x( (mL, B0) => {
+    let F0 = x( (mL, B0) => {
         u();
         "use strict";
         B0.exports = {
@@ -21854,7 +21854,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             name: N0
         };
         function $0(r, e, t) {
-            var i = e - r;
+            let i = e - r;
             return ((t - r) % i + i) % i + r
         }
         function L0(r, e, t) {
@@ -21872,7 +21872,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             return (t ? "(" : "[") + r + "," + e + (i ? ")" : "]")
         }
         function gR(r, e, t, i) {
-            var n = N0.bind(null, r, e, t, i);
+            let n = N0.bind(null, r, e, t, i);
             return {
                 wrap: $0.bind(null, r, e),
                 limit: L0.bind(null, r, e),
@@ -21888,9 +21888,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var U0 = x( (gL, z0) => {
+    let U0 = x( (gL, z0) => {
         u();
-        var Ku = Ms()
+        let Ku = Ms()
           , yR = F0()
           , bR = xr()
           , wR = He()
@@ -22133,14 +22133,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         z0.exports = wt
     }
     );
-    var W0 = x( (yL, H0) => {
+    let W0 = x( (yL, H0) => {
         u();
-        var xR = xr()
+        let xR = xr()
           , kR = He();
         function V0(r) {
             return new RegExp(`(^|[\\s,(])(${r}($|[\\s),]))`,"gi")
         }
-        var Xu = class extends kR {
+        let Xu = class extends kR {
             regexp() {
                 return this.regexpCache || (this.regexpCache = V0(this.name)),
                 this.regexpCache
@@ -22166,9 +22166,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         H0.exports = Xu
     }
     );
-    var Y0 = x( (bL, Q0) => {
+    let Y0 = x( (bL, Q0) => {
         u();
-        var G0 = xr()
+        let G0 = xr()
           , SR = He()
           , Zu = class extends SR {
             replace(e, t) {
@@ -22183,9 +22183,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Q0.exports = Zu
     }
     );
-    var X0 = x( (wL, K0) => {
+    let X0 = x( (wL, K0) => {
         u();
-        var AR = He()
+        let AR = He()
           , Ju = class extends AR {
             replace(e, t) {
                 let i = super.replace(e, t);
@@ -22198,9 +22198,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         K0.exports = Ju
     }
     );
-    var J0 = x( (vL, Z0) => {
+    let J0 = x( (vL, Z0) => {
         u();
-        var CR = $e().list
+        let CR = $e().list
           , _R = He()
           , ef = class extends _R {
             replace(e, t) {
@@ -22225,9 +22225,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         Z0.exports = ef
     }
     );
-    var tv = x( (xL, ev) => {
+    let tv = x( (xL, ev) => {
         u();
-        var ER = Pe()
+        let ER = Pe()
           , OR = xr()
           , TR = He()
           , tf = class extends TR {
@@ -22258,9 +22258,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ev.exports = tf
     }
     );
-    var iv = x( (kL, rv) => {
+    let iv = x( (kL, rv) => {
         u();
-        var RR = He()
+        let RR = He()
           , rf = class extends RR {
             constructor(e, t) {
                 super(e, t);
@@ -22275,9 +22275,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         rv.exports = rf
     }
     );
-    var sv = x( (SL, nv) => {
+    let sv = x( (SL, nv) => {
         u();
-        var PR = He()
+        let PR = He()
           , nf = class extends PR {
             constructor(e, t) {
                 super(e, t);
@@ -22289,9 +22289,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         nv.exports = nf
     }
     );
-    var uv = x( (AL, lv) => {
+    let uv = x( (AL, lv) => {
         u();
-        var av = Ni()
+        let av = Ni()
           , z = j()
           , ov = zy()
           , IR = ab()
@@ -22414,7 +22414,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         ut.hack($5);
         ut.hack(L5);
         ut.hack(M5);
-        var af = new Map
+        let af = new Map
           , Fi = class {
             constructor(e, t, i={}) {
                 this.data = e,
@@ -22611,7 +22611,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         lv.exports = Fi
     }
     );
-    var cv = x( (CL, fv) => {
+    let cv = x( (CL, fv) => {
         u();
         fv.exports = {
             "backdrop-filter": {
@@ -22774,14 +22774,14 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         }
     }
     );
-    var dv = x( (_L, pv) => {
+    let dv = x( (_L, pv) => {
         u();
         pv.exports = {}
     }
     );
-    var yv = x( (EL, gv) => {
+    let yv = x( (EL, gv) => {
         u();
-        var N5 = Yl()
+        let N5 = Yl()
           , {agents: B5} = (Ps(),
         Rs)
           , of = Oy()
@@ -22810,7 +22810,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         function V5(r) {
             return Object.prototype.toString.apply(r) === "[object Object]"
         }
-        var lf = new Map;
+        let lf = new Map;
         function H5(r, e) {
             e.browsers.selected.length !== 0 && (e.add.selectors.length > 0 || Object.keys(e.add).length > 2 || r.warn(`Autoprefixer target browsers do not need any prefixes.You do not need Autoprefixer anymore.
 Check your Browserslist config to be sure that your targets are set up correctly.
@@ -22876,31 +22876,31 @@ Check your Browserslist config to be sure that your targets are set up correctly
         Dr.info = () => Dr().info()
     }
     );
-    var bv = {};
+    let bv = {};
     Ge(bv, {
         default: () => W5
     });
-    var W5, wv = P( () => {
+    let W5, wv = P( () => {
         u();
         W5 = []
     }
     );
-    var xv = {};
+    let xv = {};
     Ge(xv, {
         default: () => G5
     });
-    var vv, G5, kv = P( () => {
+    let vv, G5, kv = P( () => {
         u();
         Xi();
         vv = pe(rn()),
         G5 = St(vv.default.theme)
     }
     );
-    var Av = {};
+    let Av = {};
     Ge(Av, {
         default: () => Q5
     });
-    var Sv, Q5, Cv = P( () => {
+    let Sv, Q5, Cv = P( () => {
         u();
         Xi();
         Sv = pe(rn()),
@@ -22909,7 +22909,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
     );
     u();
     "use strict";
-    var Y5 = vt(_y())
+    let Y5 = vt(_y())
       , K5 = vt($e())
       , X5 = vt(yv())
       , Z5 = vt((wv(),
@@ -22930,7 +22930,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
         }
     }
     console.warn("cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation");
-    var Ns = "tailwind", uf = "text/tailwindcss", _v = "/template.html", Yt, Ev = !0, Ov = 0, ff = new Set, cf, Tv = "", Rv = (r=!1) => ({
+    let Ns = "tailwind", uf = "text/tailwindcss", _v = "/template.html", Yt, Ev = !0, Ov = 0, ff = new Set, cf, Tv = "", Rv = (r=!1) => ({
         get(e, t) {
             return (!r || t === "config") && typeof e[t] == "object" && e[t] !== null ? new Proxy(e[t],Rv()) : e[t]
         },
